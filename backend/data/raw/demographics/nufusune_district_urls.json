@@ -1,0 +1,4867 @@
+[
+  {
+    "url": "https://www.nufusune.com/aladag-ilce-nufusu-adana",
+    "province_slug": "adana",
+    "district_slug": "aladag"
+  },
+  {
+    "url": "https://www.nufusune.com/ceyhan-ilce-nufusu-adana",
+    "province_slug": "adana",
+    "district_slug": "ceyhan"
+  },
+  {
+    "url": "https://www.nufusune.com/cukurova-ilce-nufusu-adana",
+    "province_slug": "adana",
+    "district_slug": "cukurova"
+  },
+  {
+    "url": "https://www.nufusune.com/feke-ilce-nufusu-adana",
+    "province_slug": "adana",
+    "district_slug": "feke"
+  },
+  {
+    "url": "https://www.nufusune.com/imamoglu-ilce-nufusu-adana",
+    "province_slug": "adana",
+    "district_slug": "imamoglu"
+  },
+  {
+    "url": "https://www.nufusune.com/karaisali-ilce-nufusu-adana",
+    "province_slug": "adana",
+    "district_slug": "karaisali"
+  },
+  {
+    "url": "https://www.nufusune.com/karatas-ilce-nufusu-adana",
+    "province_slug": "adana",
+    "district_slug": "karatas"
+  },
+  {
+    "url": "https://www.nufusune.com/kozan-ilce-nufusu-adana",
+    "province_slug": "adana",
+    "district_slug": "kozan"
+  },
+  {
+    "url": "https://www.nufusune.com/pozanti-ilce-nufusu-adana",
+    "province_slug": "adana",
+    "district_slug": "pozanti"
+  },
+  {
+    "url": "https://www.nufusune.com/saimbeyli-ilce-nufusu-adana",
+    "province_slug": "adana",
+    "district_slug": "saimbeyli"
+  },
+  {
+    "url": "https://www.nufusune.com/saricam-ilce-nufusu-adana",
+    "province_slug": "adana",
+    "district_slug": "saricam"
+  },
+  {
+    "url": "https://www.nufusune.com/seyhan-ilce-nufusu-adana",
+    "province_slug": "adana",
+    "district_slug": "seyhan"
+  },
+  {
+    "url": "https://www.nufusune.com/tufanbeyli-ilce-nufusu-adana",
+    "province_slug": "adana",
+    "district_slug": "tufanbeyli"
+  },
+  {
+    "url": "https://www.nufusune.com/yumurtalik-ilce-nufusu-adana",
+    "province_slug": "adana",
+    "district_slug": "yumurtalik"
+  },
+  {
+    "url": "https://www.nufusune.com/yuregir-ilce-nufusu-adana",
+    "province_slug": "adana",
+    "district_slug": "yuregir"
+  },
+  {
+    "url": "https://www.nufusune.com/besni-ilce-nufusu-adiyaman",
+    "province_slug": "adiyaman",
+    "district_slug": "besni"
+  },
+  {
+    "url": "https://www.nufusune.com/celikhan-ilce-nufusu-adiyaman",
+    "province_slug": "adiyaman",
+    "district_slug": "celikhan"
+  },
+  {
+    "url": "https://www.nufusune.com/gerger-ilce-nufusu-adiyaman",
+    "province_slug": "adiyaman",
+    "district_slug": "gerger"
+  },
+  {
+    "url": "https://www.nufusune.com/golbasi-ilce-nufusu-adiyaman",
+    "province_slug": "adiyaman",
+    "district_slug": "golbasi"
+  },
+  {
+    "url": "https://www.nufusune.com/kahta-ilce-nufusu-adiyaman",
+    "province_slug": "adiyaman",
+    "district_slug": "kahta"
+  },
+  {
+    "url": "https://www.nufusune.com/merkez-ilce-nufusu-adiyaman",
+    "province_slug": "adiyaman",
+    "district_slug": "merkez"
+  },
+  {
+    "url": "https://www.nufusune.com/samsat-ilce-nufusu-adiyaman",
+    "province_slug": "adiyaman",
+    "district_slug": "samsat"
+  },
+  {
+    "url": "https://www.nufusune.com/sincik-ilce-nufusu-adiyaman",
+    "province_slug": "adiyaman",
+    "district_slug": "sincik"
+  },
+  {
+    "url": "https://www.nufusune.com/tut-ilce-nufusu-adiyaman",
+    "province_slug": "adiyaman",
+    "district_slug": "tut"
+  },
+  {
+    "url": "https://www.nufusune.com/basmakci-ilce-nufusu-afyonkarahisar",
+    "province_slug": "afyonkarahisar",
+    "district_slug": "basmakci"
+  },
+  {
+    "url": "https://www.nufusune.com/bayat-ilce-nufusu-afyonkarahisar",
+    "province_slug": "afyonkarahisar",
+    "district_slug": "bayat"
+  },
+  {
+    "url": "https://www.nufusune.com/bolvadin-ilce-nufusu-afyonkarahisar",
+    "province_slug": "afyonkarahisar",
+    "district_slug": "bolvadin"
+  },
+  {
+    "url": "https://www.nufusune.com/cay-ilce-nufusu-afyonkarahisar",
+    "province_slug": "afyonkarahisar",
+    "district_slug": "cay"
+  },
+  {
+    "url": "https://www.nufusune.com/cobanlar-ilce-nufusu-afyonkarahisar",
+    "province_slug": "afyonkarahisar",
+    "district_slug": "cobanlar"
+  },
+  {
+    "url": "https://www.nufusune.com/dazkiri-ilce-nufusu-afyonkarahisar",
+    "province_slug": "afyonkarahisar",
+    "district_slug": "dazkiri"
+  },
+  {
+    "url": "https://www.nufusune.com/dinar-ilce-nufusu-afyonkarahisar",
+    "province_slug": "afyonkarahisar",
+    "district_slug": "dinar"
+  },
+  {
+    "url": "https://www.nufusune.com/emirdag-ilce-nufusu-afyonkarahisar",
+    "province_slug": "afyonkarahisar",
+    "district_slug": "emirdag"
+  },
+  {
+    "url": "https://www.nufusune.com/evciler-ilce-nufusu-afyonkarahisar",
+    "province_slug": "afyonkarahisar",
+    "district_slug": "evciler"
+  },
+  {
+    "url": "https://www.nufusune.com/hocalar-ilce-nufusu-afyonkarahisar",
+    "province_slug": "afyonkarahisar",
+    "district_slug": "hocalar"
+  },
+  {
+    "url": "https://www.nufusune.com/ihsaniye-ilce-nufusu-afyonkarahisar",
+    "province_slug": "afyonkarahisar",
+    "district_slug": "ihsaniye"
+  },
+  {
+    "url": "https://www.nufusune.com/iscehisar-ilce-nufusu-afyonkarahisar",
+    "province_slug": "afyonkarahisar",
+    "district_slug": "iscehisar"
+  },
+  {
+    "url": "https://www.nufusune.com/kiziloren-ilce-nufusu-afyonkarahisar",
+    "province_slug": "afyonkarahisar",
+    "district_slug": "kiziloren"
+  },
+  {
+    "url": "https://www.nufusune.com/merkez-ilce-nufusu-afyonkarahisar",
+    "province_slug": "afyonkarahisar",
+    "district_slug": "merkez"
+  },
+  {
+    "url": "https://www.nufusune.com/sandikli-ilce-nufusu-afyonkarahisar",
+    "province_slug": "afyonkarahisar",
+    "district_slug": "sandikli"
+  },
+  {
+    "url": "https://www.nufusune.com/sinanpasa-ilce-nufusu-afyonkarahisar",
+    "province_slug": "afyonkarahisar",
+    "district_slug": "sinanpasa"
+  },
+  {
+    "url": "https://www.nufusune.com/suhut-ilce-nufusu-afyonkarahisar",
+    "province_slug": "afyonkarahisar",
+    "district_slug": "suhut"
+  },
+  {
+    "url": "https://www.nufusune.com/sultandagi-ilce-nufusu-afyonkarahisar",
+    "province_slug": "afyonkarahisar",
+    "district_slug": "sultandagi"
+  },
+  {
+    "url": "https://www.nufusune.com/diyadin-ilce-nufusu-agri",
+    "province_slug": "agri",
+    "district_slug": "diyadin"
+  },
+  {
+    "url": "https://www.nufusune.com/dogubayazit-ilce-nufusu-agri",
+    "province_slug": "agri",
+    "district_slug": "dogubayazit"
+  },
+  {
+    "url": "https://www.nufusune.com/eleskirt-ilce-nufusu-agri",
+    "province_slug": "agri",
+    "district_slug": "eleskirt"
+  },
+  {
+    "url": "https://www.nufusune.com/hamur-ilce-nufusu-agri",
+    "province_slug": "agri",
+    "district_slug": "hamur"
+  },
+  {
+    "url": "https://www.nufusune.com/merkez-ilce-nufusu-agri",
+    "province_slug": "agri",
+    "district_slug": "merkez"
+  },
+  {
+    "url": "https://www.nufusune.com/patnos-ilce-nufusu-agri",
+    "province_slug": "agri",
+    "district_slug": "patnos"
+  },
+  {
+    "url": "https://www.nufusune.com/taslicay-ilce-nufusu-agri",
+    "province_slug": "agri",
+    "district_slug": "taslicay"
+  },
+  {
+    "url": "https://www.nufusune.com/tutak-ilce-nufusu-agri",
+    "province_slug": "agri",
+    "district_slug": "tutak"
+  },
+  {
+    "url": "https://www.nufusune.com/agacoren-ilce-nufusu-aksaray",
+    "province_slug": "aksaray",
+    "district_slug": "agacoren"
+  },
+  {
+    "url": "https://www.nufusune.com/eskil-ilce-nufusu-aksaray",
+    "province_slug": "aksaray",
+    "district_slug": "eskil"
+  },
+  {
+    "url": "https://www.nufusune.com/gulagac-ilce-nufusu-aksaray",
+    "province_slug": "aksaray",
+    "district_slug": "gulagac"
+  },
+  {
+    "url": "https://www.nufusune.com/guzelyurt-ilce-nufusu-aksaray",
+    "province_slug": "aksaray",
+    "district_slug": "guzelyurt"
+  },
+  {
+    "url": "https://www.nufusune.com/merkez-ilce-nufusu-aksaray",
+    "province_slug": "aksaray",
+    "district_slug": "merkez"
+  },
+  {
+    "url": "https://www.nufusune.com/ortakoy-ilce-nufusu-aksaray",
+    "province_slug": "aksaray",
+    "district_slug": "ortakoy"
+  },
+  {
+    "url": "https://www.nufusune.com/sariyahsi-ilce-nufusu-aksaray",
+    "province_slug": "aksaray",
+    "district_slug": "sariyahsi"
+  },
+  {
+    "url": "https://www.nufusune.com/sultanhani-ilce-nufusu-aksaray",
+    "province_slug": "aksaray",
+    "district_slug": "sultanhani"
+  },
+  {
+    "url": "https://www.nufusune.com/goynucek-ilce-nufusu-amasya",
+    "province_slug": "amasya",
+    "district_slug": "goynucek"
+  },
+  {
+    "url": "https://www.nufusune.com/gumushacikoy-ilce-nufusu-amasya",
+    "province_slug": "amasya",
+    "district_slug": "gumushacikoy"
+  },
+  {
+    "url": "https://www.nufusune.com/hamamozu-ilce-nufusu-amasya",
+    "province_slug": "amasya",
+    "district_slug": "hamamozu"
+  },
+  {
+    "url": "https://www.nufusune.com/merkez-ilce-nufusu-amasya",
+    "province_slug": "amasya",
+    "district_slug": "merkez"
+  },
+  {
+    "url": "https://www.nufusune.com/merzifon-ilce-nufusu-amasya",
+    "province_slug": "amasya",
+    "district_slug": "merzifon"
+  },
+  {
+    "url": "https://www.nufusune.com/suluova-ilce-nufusu-amasya",
+    "province_slug": "amasya",
+    "district_slug": "suluova"
+  },
+  {
+    "url": "https://www.nufusune.com/tasova-ilce-nufusu-amasya",
+    "province_slug": "amasya",
+    "district_slug": "tasova"
+  },
+  {
+    "url": "https://www.nufusune.com/akyurt-ilce-nufusu-ankara",
+    "province_slug": "ankara",
+    "district_slug": "akyurt"
+  },
+  {
+    "url": "https://www.nufusune.com/altindag-ilce-nufusu-ankara",
+    "province_slug": "ankara",
+    "district_slug": "altindag"
+  },
+  {
+    "url": "https://www.nufusune.com/ayas-ilce-nufusu-ankara",
+    "province_slug": "ankara",
+    "district_slug": "ayas"
+  },
+  {
+    "url": "https://www.nufusune.com/bala-ilce-nufusu-ankara",
+    "province_slug": "ankara",
+    "district_slug": "bala"
+  },
+  {
+    "url": "https://www.nufusune.com/beypazari-ilce-nufusu-ankara",
+    "province_slug": "ankara",
+    "district_slug": "beypazari"
+  },
+  {
+    "url": "https://www.nufusune.com/camlidere-ilce-nufusu-ankara",
+    "province_slug": "ankara",
+    "district_slug": "camlidere"
+  },
+  {
+    "url": "https://www.nufusune.com/cankaya-ilce-nufusu-ankara",
+    "province_slug": "ankara",
+    "district_slug": "cankaya"
+  },
+  {
+    "url": "https://www.nufusune.com/cubuk-ilce-nufusu-ankara",
+    "province_slug": "ankara",
+    "district_slug": "cubuk"
+  },
+  {
+    "url": "https://www.nufusune.com/elmadag-ilce-nufusu-ankara",
+    "province_slug": "ankara",
+    "district_slug": "elmadag"
+  },
+  {
+    "url": "https://www.nufusune.com/etimesgut-ilce-nufusu-ankara",
+    "province_slug": "ankara",
+    "district_slug": "etimesgut"
+  },
+  {
+    "url": "https://www.nufusune.com/evren-ilce-nufusu-ankara",
+    "province_slug": "ankara",
+    "district_slug": "evren"
+  },
+  {
+    "url": "https://www.nufusune.com/golbasi-ilce-nufusu-ankara",
+    "province_slug": "ankara",
+    "district_slug": "golbasi"
+  },
+  {
+    "url": "https://www.nufusune.com/gudul-ilce-nufusu-ankara",
+    "province_slug": "ankara",
+    "district_slug": "gudul"
+  },
+  {
+    "url": "https://www.nufusune.com/haymana-ilce-nufusu-ankara",
+    "province_slug": "ankara",
+    "district_slug": "haymana"
+  },
+  {
+    "url": "https://www.nufusune.com/kahramankazan-ilce-nufusu-ankara",
+    "province_slug": "ankara",
+    "district_slug": "kahramankazan"
+  },
+  {
+    "url": "https://www.nufusune.com/kalecik-ilce-nufusu-ankara",
+    "province_slug": "ankara",
+    "district_slug": "kalecik"
+  },
+  {
+    "url": "https://www.nufusune.com/kecioren-ilce-nufusu-ankara",
+    "province_slug": "ankara",
+    "district_slug": "kecioren"
+  },
+  {
+    "url": "https://www.nufusune.com/kizilcahamam-ilce-nufusu-ankara",
+    "province_slug": "ankara",
+    "district_slug": "kizilcahamam"
+  },
+  {
+    "url": "https://www.nufusune.com/mamak-ilce-nufusu-ankara",
+    "province_slug": "ankara",
+    "district_slug": "mamak"
+  },
+  {
+    "url": "https://www.nufusune.com/nallihan-ilce-nufusu-ankara",
+    "province_slug": "ankara",
+    "district_slug": "nallihan"
+  },
+  {
+    "url": "https://www.nufusune.com/polatli-ilce-nufusu-ankara",
+    "province_slug": "ankara",
+    "district_slug": "polatli"
+  },
+  {
+    "url": "https://www.nufusune.com/pursaklar-ilce-nufusu-ankara",
+    "province_slug": "ankara",
+    "district_slug": "pursaklar"
+  },
+  {
+    "url": "https://www.nufusune.com/sereflikochisar-ilce-nufusu-ankara",
+    "province_slug": "ankara",
+    "district_slug": "sereflikochisar"
+  },
+  {
+    "url": "https://www.nufusune.com/sincan-ilce-nufusu-ankara",
+    "province_slug": "ankara",
+    "district_slug": "sincan"
+  },
+  {
+    "url": "https://www.nufusune.com/yenimahalle-ilce-nufusu-ankara",
+    "province_slug": "ankara",
+    "district_slug": "yenimahalle"
+  },
+  {
+    "url": "https://www.nufusune.com/akseki-ilce-nufusu-antalya",
+    "province_slug": "antalya",
+    "district_slug": "akseki"
+  },
+  {
+    "url": "https://www.nufusune.com/aksu-ilce-nufusu-antalya",
+    "province_slug": "antalya",
+    "district_slug": "aksu"
+  },
+  {
+    "url": "https://www.nufusune.com/alanya-ilce-nufusu-antalya",
+    "province_slug": "antalya",
+    "district_slug": "alanya"
+  },
+  {
+    "url": "https://www.nufusune.com/demre-ilce-nufusu-antalya",
+    "province_slug": "antalya",
+    "district_slug": "demre"
+  },
+  {
+    "url": "https://www.nufusune.com/dosemealti-ilce-nufusu-antalya",
+    "province_slug": "antalya",
+    "district_slug": "dosemealti"
+  },
+  {
+    "url": "https://www.nufusune.com/elmali-ilce-nufusu-antalya",
+    "province_slug": "antalya",
+    "district_slug": "elmali"
+  },
+  {
+    "url": "https://www.nufusune.com/finike-ilce-nufusu-antalya",
+    "province_slug": "antalya",
+    "district_slug": "finike"
+  },
+  {
+    "url": "https://www.nufusune.com/gazipasa-ilce-nufusu-antalya",
+    "province_slug": "antalya",
+    "district_slug": "gazipasa"
+  },
+  {
+    "url": "https://www.nufusune.com/gundogmus-ilce-nufusu-antalya",
+    "province_slug": "antalya",
+    "district_slug": "gundogmus"
+  },
+  {
+    "url": "https://www.nufusune.com/ibradi-ilce-nufusu-antalya",
+    "province_slug": "antalya",
+    "district_slug": "ibradi"
+  },
+  {
+    "url": "https://www.nufusune.com/kas-ilce-nufusu-antalya",
+    "province_slug": "antalya",
+    "district_slug": "kas"
+  },
+  {
+    "url": "https://www.nufusune.com/kemer-ilce-nufusu-antalya",
+    "province_slug": "antalya",
+    "district_slug": "kemer"
+  },
+  {
+    "url": "https://www.nufusune.com/kepez-ilce-nufusu-antalya",
+    "province_slug": "antalya",
+    "district_slug": "kepez"
+  },
+  {
+    "url": "https://www.nufusune.com/konyaalti-ilce-nufusu-antalya",
+    "province_slug": "antalya",
+    "district_slug": "konyaalti"
+  },
+  {
+    "url": "https://www.nufusune.com/korkuteli-ilce-nufusu-antalya",
+    "province_slug": "antalya",
+    "district_slug": "korkuteli"
+  },
+  {
+    "url": "https://www.nufusune.com/kumluca-ilce-nufusu-antalya",
+    "province_slug": "antalya",
+    "district_slug": "kumluca"
+  },
+  {
+    "url": "https://www.nufusune.com/manavgat-ilce-nufusu-antalya",
+    "province_slug": "antalya",
+    "district_slug": "manavgat"
+  },
+  {
+    "url": "https://www.nufusune.com/muratpasa-ilce-nufusu-antalya",
+    "province_slug": "antalya",
+    "district_slug": "muratpasa"
+  },
+  {
+    "url": "https://www.nufusune.com/serik-ilce-nufusu-antalya",
+    "province_slug": "antalya",
+    "district_slug": "serik"
+  },
+  {
+    "url": "https://www.nufusune.com/cildir-ilce-nufusu-ardahan",
+    "province_slug": "ardahan",
+    "district_slug": "cildir"
+  },
+  {
+    "url": "https://www.nufusune.com/damal-ilce-nufusu-ardahan",
+    "province_slug": "ardahan",
+    "district_slug": "damal"
+  },
+  {
+    "url": "https://www.nufusune.com/gole-ilce-nufusu-ardahan",
+    "province_slug": "ardahan",
+    "district_slug": "gole"
+  },
+  {
+    "url": "https://www.nufusune.com/hanak-ilce-nufusu-ardahan",
+    "province_slug": "ardahan",
+    "district_slug": "hanak"
+  },
+  {
+    "url": "https://www.nufusune.com/merkez-ilce-nufusu-ardahan",
+    "province_slug": "ardahan",
+    "district_slug": "merkez"
+  },
+  {
+    "url": "https://www.nufusune.com/posof-ilce-nufusu-ardahan",
+    "province_slug": "ardahan",
+    "district_slug": "posof"
+  },
+  {
+    "url": "https://www.nufusune.com/ardanuc-ilce-nufusu-artvin",
+    "province_slug": "artvin",
+    "district_slug": "ardanuc"
+  },
+  {
+    "url": "https://www.nufusune.com/arhavi-ilce-nufusu-artvin",
+    "province_slug": "artvin",
+    "district_slug": "arhavi"
+  },
+  {
+    "url": "https://www.nufusune.com/borcka-ilce-nufusu-artvin",
+    "province_slug": "artvin",
+    "district_slug": "borcka"
+  },
+  {
+    "url": "https://www.nufusune.com/hopa-ilce-nufusu-artvin",
+    "province_slug": "artvin",
+    "district_slug": "hopa"
+  },
+  {
+    "url": "https://www.nufusune.com/kemalpasa-ilce-nufusu-artvin",
+    "province_slug": "artvin",
+    "district_slug": "kemalpasa"
+  },
+  {
+    "url": "https://www.nufusune.com/merkez-ilce-nufusu-artvin",
+    "province_slug": "artvin",
+    "district_slug": "merkez"
+  },
+  {
+    "url": "https://www.nufusune.com/murgul-ilce-nufusu-artvin",
+    "province_slug": "artvin",
+    "district_slug": "murgul"
+  },
+  {
+    "url": "https://www.nufusune.com/savsat-ilce-nufusu-artvin",
+    "province_slug": "artvin",
+    "district_slug": "savsat"
+  },
+  {
+    "url": "https://www.nufusune.com/yusufeli-ilce-nufusu-artvin",
+    "province_slug": "artvin",
+    "district_slug": "yusufeli"
+  },
+  {
+    "url": "https://www.nufusune.com/bozdogan-ilce-nufusu-aydin",
+    "province_slug": "aydin",
+    "district_slug": "bozdogan"
+  },
+  {
+    "url": "https://www.nufusune.com/buharkent-ilce-nufusu-aydin",
+    "province_slug": "aydin",
+    "district_slug": "buharkent"
+  },
+  {
+    "url": "https://www.nufusune.com/cine-ilce-nufusu-aydin",
+    "province_slug": "aydin",
+    "district_slug": "cine"
+  },
+  {
+    "url": "https://www.nufusune.com/didim-ilce-nufusu-aydin",
+    "province_slug": "aydin",
+    "district_slug": "didim"
+  },
+  {
+    "url": "https://www.nufusune.com/efeler-ilce-nufusu-aydin",
+    "province_slug": "aydin",
+    "district_slug": "efeler"
+  },
+  {
+    "url": "https://www.nufusune.com/germencik-ilce-nufusu-aydin",
+    "province_slug": "aydin",
+    "district_slug": "germencik"
+  },
+  {
+    "url": "https://www.nufusune.com/incirliova-ilce-nufusu-aydin",
+    "province_slug": "aydin",
+    "district_slug": "incirliova"
+  },
+  {
+    "url": "https://www.nufusune.com/karacasu-ilce-nufusu-aydin",
+    "province_slug": "aydin",
+    "district_slug": "karacasu"
+  },
+  {
+    "url": "https://www.nufusune.com/karpuzlu-ilce-nufusu-aydin",
+    "province_slug": "aydin",
+    "district_slug": "karpuzlu"
+  },
+  {
+    "url": "https://www.nufusune.com/kocarli-ilce-nufusu-aydin",
+    "province_slug": "aydin",
+    "district_slug": "kocarli"
+  },
+  {
+    "url": "https://www.nufusune.com/kosk-ilce-nufusu-aydin",
+    "province_slug": "aydin",
+    "district_slug": "kosk"
+  },
+  {
+    "url": "https://www.nufusune.com/kusadasi-ilce-nufusu-aydin",
+    "province_slug": "aydin",
+    "district_slug": "kusadasi"
+  },
+  {
+    "url": "https://www.nufusune.com/kuyucak-ilce-nufusu-aydin",
+    "province_slug": "aydin",
+    "district_slug": "kuyucak"
+  },
+  {
+    "url": "https://www.nufusune.com/nazilli-ilce-nufusu-aydin",
+    "province_slug": "aydin",
+    "district_slug": "nazilli"
+  },
+  {
+    "url": "https://www.nufusune.com/soke-ilce-nufusu-aydin",
+    "province_slug": "aydin",
+    "district_slug": "soke"
+  },
+  {
+    "url": "https://www.nufusune.com/sultanhisar-ilce-nufusu-aydin",
+    "province_slug": "aydin",
+    "district_slug": "sultanhisar"
+  },
+  {
+    "url": "https://www.nufusune.com/yenipazar-ilce-nufusu-aydin",
+    "province_slug": "aydin",
+    "district_slug": "yenipazar"
+  },
+  {
+    "url": "https://www.nufusune.com/altieylul-ilce-nufusu-balikesir",
+    "province_slug": "balikesir",
+    "district_slug": "altieylul"
+  },
+  {
+    "url": "https://www.nufusune.com/ayvalik-ilce-nufusu-balikesir",
+    "province_slug": "balikesir",
+    "district_slug": "ayvalik"
+  },
+  {
+    "url": "https://www.nufusune.com/balya-ilce-nufusu-balikesir",
+    "province_slug": "balikesir",
+    "district_slug": "balya"
+  },
+  {
+    "url": "https://www.nufusune.com/bandirma-ilce-nufusu-balikesir",
+    "province_slug": "balikesir",
+    "district_slug": "bandirma"
+  },
+  {
+    "url": "https://www.nufusune.com/bigadic-ilce-nufusu-balikesir",
+    "province_slug": "balikesir",
+    "district_slug": "bigadic"
+  },
+  {
+    "url": "https://www.nufusune.com/burhaniye-ilce-nufusu-balikesir",
+    "province_slug": "balikesir",
+    "district_slug": "burhaniye"
+  },
+  {
+    "url": "https://www.nufusune.com/dursunbey-ilce-nufusu-balikesir",
+    "province_slug": "balikesir",
+    "district_slug": "dursunbey"
+  },
+  {
+    "url": "https://www.nufusune.com/edremit-ilce-nufusu-balikesir",
+    "province_slug": "balikesir",
+    "district_slug": "edremit"
+  },
+  {
+    "url": "https://www.nufusune.com/erdek-ilce-nufusu-balikesir",
+    "province_slug": "balikesir",
+    "district_slug": "erdek"
+  },
+  {
+    "url": "https://www.nufusune.com/gomec-ilce-nufusu-balikesir",
+    "province_slug": "balikesir",
+    "district_slug": "gomec"
+  },
+  {
+    "url": "https://www.nufusune.com/gonen-ilce-nufusu-balikesir",
+    "province_slug": "balikesir",
+    "district_slug": "gonen"
+  },
+  {
+    "url": "https://www.nufusune.com/havran-ilce-nufusu-balikesir",
+    "province_slug": "balikesir",
+    "district_slug": "havran"
+  },
+  {
+    "url": "https://www.nufusune.com/ivrindi-ilce-nufusu-balikesir",
+    "province_slug": "balikesir",
+    "district_slug": "ivrindi"
+  },
+  {
+    "url": "https://www.nufusune.com/karesi-ilce-nufusu-balikesir",
+    "province_slug": "balikesir",
+    "district_slug": "karesi"
+  },
+  {
+    "url": "https://www.nufusune.com/kepsut-ilce-nufusu-balikesir",
+    "province_slug": "balikesir",
+    "district_slug": "kepsut"
+  },
+  {
+    "url": "https://www.nufusune.com/manyas-ilce-nufusu-balikesir",
+    "province_slug": "balikesir",
+    "district_slug": "manyas"
+  },
+  {
+    "url": "https://www.nufusune.com/marmara-ilce-nufusu-balikesir",
+    "province_slug": "balikesir",
+    "district_slug": "marmara"
+  },
+  {
+    "url": "https://www.nufusune.com/savastepe-ilce-nufusu-balikesir",
+    "province_slug": "balikesir",
+    "district_slug": "savastepe"
+  },
+  {
+    "url": "https://www.nufusune.com/sindirgi-ilce-nufusu-balikesir",
+    "province_slug": "balikesir",
+    "district_slug": "sindirgi"
+  },
+  {
+    "url": "https://www.nufusune.com/susurluk-ilce-nufusu-balikesir",
+    "province_slug": "balikesir",
+    "district_slug": "susurluk"
+  },
+  {
+    "url": "https://www.nufusune.com/amasra-ilce-nufusu-bartin",
+    "province_slug": "bartin",
+    "district_slug": "amasra"
+  },
+  {
+    "url": "https://www.nufusune.com/kurucasile-ilce-nufusu-bartin",
+    "province_slug": "bartin",
+    "district_slug": "kurucasile"
+  },
+  {
+    "url": "https://www.nufusune.com/merkez-ilce-nufusu-bartin",
+    "province_slug": "bartin",
+    "district_slug": "merkez"
+  },
+  {
+    "url": "https://www.nufusune.com/ulus-ilce-nufusu-bartin",
+    "province_slug": "bartin",
+    "district_slug": "ulus"
+  },
+  {
+    "url": "https://www.nufusune.com/besiri-ilce-nufusu-batman",
+    "province_slug": "batman",
+    "district_slug": "besiri"
+  },
+  {
+    "url": "https://www.nufusune.com/gercus-ilce-nufusu-batman",
+    "province_slug": "batman",
+    "district_slug": "gercus"
+  },
+  {
+    "url": "https://www.nufusune.com/hasankeyf-ilce-nufusu-batman",
+    "province_slug": "batman",
+    "district_slug": "hasankeyf"
+  },
+  {
+    "url": "https://www.nufusune.com/kozluk-ilce-nufusu-batman",
+    "province_slug": "batman",
+    "district_slug": "kozluk"
+  },
+  {
+    "url": "https://www.nufusune.com/merkez-ilce-nufusu-batman",
+    "province_slug": "batman",
+    "district_slug": "merkez"
+  },
+  {
+    "url": "https://www.nufusune.com/sason-ilce-nufusu-batman",
+    "province_slug": "batman",
+    "district_slug": "sason"
+  },
+  {
+    "url": "https://www.nufusune.com/aydintepe-ilce-nufusu-bayburt",
+    "province_slug": "bayburt",
+    "district_slug": "aydintepe"
+  },
+  {
+    "url": "https://www.nufusune.com/demirozu-ilce-nufusu-bayburt",
+    "province_slug": "bayburt",
+    "district_slug": "demirozu"
+  },
+  {
+    "url": "https://www.nufusune.com/merkez-ilce-nufusu-bayburt",
+    "province_slug": "bayburt",
+    "district_slug": "merkez"
+  },
+  {
+    "url": "https://www.nufusune.com/bozuyuk-ilce-nufusu-bilecik",
+    "province_slug": "bilecik",
+    "district_slug": "bozuyuk"
+  },
+  {
+    "url": "https://www.nufusune.com/golpazari-ilce-nufusu-bilecik",
+    "province_slug": "bilecik",
+    "district_slug": "golpazari"
+  },
+  {
+    "url": "https://www.nufusune.com/inhisar-ilce-nufusu-bilecik",
+    "province_slug": "bilecik",
+    "district_slug": "inhisar"
+  },
+  {
+    "url": "https://www.nufusune.com/merkez-ilce-nufusu-bilecik",
+    "province_slug": "bilecik",
+    "district_slug": "merkez"
+  },
+  {
+    "url": "https://www.nufusune.com/osmaneli-ilce-nufusu-bilecik",
+    "province_slug": "bilecik",
+    "district_slug": "osmaneli"
+  },
+  {
+    "url": "https://www.nufusune.com/pazaryeri-ilce-nufusu-bilecik",
+    "province_slug": "bilecik",
+    "district_slug": "pazaryeri"
+  },
+  {
+    "url": "https://www.nufusune.com/sogut-ilce-nufusu-bilecik",
+    "province_slug": "bilecik",
+    "district_slug": "sogut"
+  },
+  {
+    "url": "https://www.nufusune.com/yenipazar-ilce-nufusu-bilecik",
+    "province_slug": "bilecik",
+    "district_slug": "yenipazar"
+  },
+  {
+    "url": "https://www.nufusune.com/adakli-ilce-nufusu-bingol",
+    "province_slug": "bingol",
+    "district_slug": "adakli"
+  },
+  {
+    "url": "https://www.nufusune.com/genc-ilce-nufusu-bingol",
+    "province_slug": "bingol",
+    "district_slug": "genc"
+  },
+  {
+    "url": "https://www.nufusune.com/karliova-ilce-nufusu-bingol",
+    "province_slug": "bingol",
+    "district_slug": "karliova"
+  },
+  {
+    "url": "https://www.nufusune.com/kigi-ilce-nufusu-bingol",
+    "province_slug": "bingol",
+    "district_slug": "kigi"
+  },
+  {
+    "url": "https://www.nufusune.com/merkez-ilce-nufusu-bingol",
+    "province_slug": "bingol",
+    "district_slug": "merkez"
+  },
+  {
+    "url": "https://www.nufusune.com/solhan-ilce-nufusu-bingol",
+    "province_slug": "bingol",
+    "district_slug": "solhan"
+  },
+  {
+    "url": "https://www.nufusune.com/yayladere-ilce-nufusu-bingol",
+    "province_slug": "bingol",
+    "district_slug": "yayladere"
+  },
+  {
+    "url": "https://www.nufusune.com/yedisu-ilce-nufusu-bingol",
+    "province_slug": "bingol",
+    "district_slug": "yedisu"
+  },
+  {
+    "url": "https://www.nufusune.com/adilcevaz-ilce-nufusu-bitlis",
+    "province_slug": "bitlis",
+    "district_slug": "adilcevaz"
+  },
+  {
+    "url": "https://www.nufusune.com/ahlat-ilce-nufusu-bitlis",
+    "province_slug": "bitlis",
+    "district_slug": "ahlat"
+  },
+  {
+    "url": "https://www.nufusune.com/guroymak-ilce-nufusu-bitlis",
+    "province_slug": "bitlis",
+    "district_slug": "guroymak"
+  },
+  {
+    "url": "https://www.nufusune.com/hizan-ilce-nufusu-bitlis",
+    "province_slug": "bitlis",
+    "district_slug": "hizan"
+  },
+  {
+    "url": "https://www.nufusune.com/merkez-ilce-nufusu-bitlis",
+    "province_slug": "bitlis",
+    "district_slug": "merkez"
+  },
+  {
+    "url": "https://www.nufusune.com/mutki-ilce-nufusu-bitlis",
+    "province_slug": "bitlis",
+    "district_slug": "mutki"
+  },
+  {
+    "url": "https://www.nufusune.com/tatvan-ilce-nufusu-bitlis",
+    "province_slug": "bitlis",
+    "district_slug": "tatvan"
+  },
+  {
+    "url": "https://www.nufusune.com/dortdivan-ilce-nufusu-bolu",
+    "province_slug": "bolu",
+    "district_slug": "dortdivan"
+  },
+  {
+    "url": "https://www.nufusune.com/gerede-ilce-nufusu-bolu",
+    "province_slug": "bolu",
+    "district_slug": "gerede"
+  },
+  {
+    "url": "https://www.nufusune.com/goynuk-ilce-nufusu-bolu",
+    "province_slug": "bolu",
+    "district_slug": "goynuk"
+  },
+  {
+    "url": "https://www.nufusune.com/kibriscik-ilce-nufusu-bolu",
+    "province_slug": "bolu",
+    "district_slug": "kibriscik"
+  },
+  {
+    "url": "https://www.nufusune.com/mengen-ilce-nufusu-bolu",
+    "province_slug": "bolu",
+    "district_slug": "mengen"
+  },
+  {
+    "url": "https://www.nufusune.com/merkez-ilce-nufusu-bolu",
+    "province_slug": "bolu",
+    "district_slug": "merkez"
+  },
+  {
+    "url": "https://www.nufusune.com/mudurnu-ilce-nufusu-bolu",
+    "province_slug": "bolu",
+    "district_slug": "mudurnu"
+  },
+  {
+    "url": "https://www.nufusune.com/seben-ilce-nufusu-bolu",
+    "province_slug": "bolu",
+    "district_slug": "seben"
+  },
+  {
+    "url": "https://www.nufusune.com/yenicaga-ilce-nufusu-bolu",
+    "province_slug": "bolu",
+    "district_slug": "yenicaga"
+  },
+  {
+    "url": "https://www.nufusune.com/aglasun-ilce-nufusu-burdur",
+    "province_slug": "burdur",
+    "district_slug": "aglasun"
+  },
+  {
+    "url": "https://www.nufusune.com/altinyayla-ilce-nufusu-burdur",
+    "province_slug": "burdur",
+    "district_slug": "altinyayla"
+  },
+  {
+    "url": "https://www.nufusune.com/bucak-ilce-nufusu-burdur",
+    "province_slug": "burdur",
+    "district_slug": "bucak"
+  },
+  {
+    "url": "https://www.nufusune.com/cavdir-ilce-nufusu-burdur",
+    "province_slug": "burdur",
+    "district_slug": "cavdir"
+  },
+  {
+    "url": "https://www.nufusune.com/celtikci-ilce-nufusu-burdur",
+    "province_slug": "burdur",
+    "district_slug": "celtikci"
+  },
+  {
+    "url": "https://www.nufusune.com/golhisar-ilce-nufusu-burdur",
+    "province_slug": "burdur",
+    "district_slug": "golhisar"
+  },
+  {
+    "url": "https://www.nufusune.com/karamanli-ilce-nufusu-burdur",
+    "province_slug": "burdur",
+    "district_slug": "karamanli"
+  },
+  {
+    "url": "https://www.nufusune.com/kemer-ilce-nufusu-burdur",
+    "province_slug": "burdur",
+    "district_slug": "kemer"
+  },
+  {
+    "url": "https://www.nufusune.com/merkez-ilce-nufusu-burdur",
+    "province_slug": "burdur",
+    "district_slug": "merkez"
+  },
+  {
+    "url": "https://www.nufusune.com/tefenni-ilce-nufusu-burdur",
+    "province_slug": "burdur",
+    "district_slug": "tefenni"
+  },
+  {
+    "url": "https://www.nufusune.com/yesilova-ilce-nufusu-burdur",
+    "province_slug": "burdur",
+    "district_slug": "yesilova"
+  },
+  {
+    "url": "https://www.nufusune.com/buyukorhan-ilce-nufusu-bursa",
+    "province_slug": "bursa",
+    "district_slug": "buyukorhan"
+  },
+  {
+    "url": "https://www.nufusune.com/gemlik-ilce-nufusu-bursa",
+    "province_slug": "bursa",
+    "district_slug": "gemlik"
+  },
+  {
+    "url": "https://www.nufusune.com/gursu-ilce-nufusu-bursa",
+    "province_slug": "bursa",
+    "district_slug": "gursu"
+  },
+  {
+    "url": "https://www.nufusune.com/harmancik-ilce-nufusu-bursa",
+    "province_slug": "bursa",
+    "district_slug": "harmancik"
+  },
+  {
+    "url": "https://www.nufusune.com/inegol-ilce-nufusu-bursa",
+    "province_slug": "bursa",
+    "district_slug": "inegol"
+  },
+  {
+    "url": "https://www.nufusune.com/iznik-ilce-nufusu-bursa",
+    "province_slug": "bursa",
+    "district_slug": "iznik"
+  },
+  {
+    "url": "https://www.nufusune.com/karacabey-ilce-nufusu-bursa",
+    "province_slug": "bursa",
+    "district_slug": "karacabey"
+  },
+  {
+    "url": "https://www.nufusune.com/keles-ilce-nufusu-bursa",
+    "province_slug": "bursa",
+    "district_slug": "keles"
+  },
+  {
+    "url": "https://www.nufusune.com/kestel-ilce-nufusu-bursa",
+    "province_slug": "bursa",
+    "district_slug": "kestel"
+  },
+  {
+    "url": "https://www.nufusune.com/mudanya-ilce-nufusu-bursa",
+    "province_slug": "bursa",
+    "district_slug": "mudanya"
+  },
+  {
+    "url": "https://www.nufusune.com/mustafakemalpasa-ilce-nufusu-bursa",
+    "province_slug": "bursa",
+    "district_slug": "mustafakemalpasa"
+  },
+  {
+    "url": "https://www.nufusune.com/nilufer-ilce-nufusu-bursa",
+    "province_slug": "bursa",
+    "district_slug": "nilufer"
+  },
+  {
+    "url": "https://www.nufusune.com/orhaneli-ilce-nufusu-bursa",
+    "province_slug": "bursa",
+    "district_slug": "orhaneli"
+  },
+  {
+    "url": "https://www.nufusune.com/orhangazi-ilce-nufusu-bursa",
+    "province_slug": "bursa",
+    "district_slug": "orhangazi"
+  },
+  {
+    "url": "https://www.nufusune.com/osmangazi-ilce-nufusu-bursa",
+    "province_slug": "bursa",
+    "district_slug": "osmangazi"
+  },
+  {
+    "url": "https://www.nufusune.com/yenisehir-ilce-nufusu-bursa",
+    "province_slug": "bursa",
+    "district_slug": "yenisehir"
+  },
+  {
+    "url": "https://www.nufusune.com/yildirim-ilce-nufusu-bursa",
+    "province_slug": "bursa",
+    "district_slug": "yildirim"
+  },
+  {
+    "url": "https://www.nufusune.com/ayvacik-ilce-nufusu-canakkale",
+    "province_slug": "canakkale",
+    "district_slug": "ayvacik"
+  },
+  {
+    "url": "https://www.nufusune.com/bayramic-ilce-nufusu-canakkale",
+    "province_slug": "canakkale",
+    "district_slug": "bayramic"
+  },
+  {
+    "url": "https://www.nufusune.com/biga-ilce-nufusu-canakkale",
+    "province_slug": "canakkale",
+    "district_slug": "biga"
+  },
+  {
+    "url": "https://www.nufusune.com/bozcaada-ilce-nufusu-canakkale",
+    "province_slug": "canakkale",
+    "district_slug": "bozcaada"
+  },
+  {
+    "url": "https://www.nufusune.com/can-ilce-nufusu-canakkale",
+    "province_slug": "canakkale",
+    "district_slug": "can"
+  },
+  {
+    "url": "https://www.nufusune.com/eceabat-ilce-nufusu-canakkale",
+    "province_slug": "canakkale",
+    "district_slug": "eceabat"
+  },
+  {
+    "url": "https://www.nufusune.com/ezine-ilce-nufusu-canakkale",
+    "province_slug": "canakkale",
+    "district_slug": "ezine"
+  },
+  {
+    "url": "https://www.nufusune.com/gelibolu-ilce-nufusu-canakkale",
+    "province_slug": "canakkale",
+    "district_slug": "gelibolu"
+  },
+  {
+    "url": "https://www.nufusune.com/gokceada-ilce-nufusu-canakkale",
+    "province_slug": "canakkale",
+    "district_slug": "gokceada"
+  },
+  {
+    "url": "https://www.nufusune.com/lapseki-ilce-nufusu-canakkale",
+    "province_slug": "canakkale",
+    "district_slug": "lapseki"
+  },
+  {
+    "url": "https://www.nufusune.com/merkez-ilce-nufusu-canakkale",
+    "province_slug": "canakkale",
+    "district_slug": "merkez"
+  },
+  {
+    "url": "https://www.nufusune.com/yenice-ilce-nufusu-canakkale",
+    "province_slug": "canakkale",
+    "district_slug": "yenice"
+  },
+  {
+    "url": "https://www.nufusune.com/atkaracalar-ilce-nufusu-cankiri",
+    "province_slug": "cankiri",
+    "district_slug": "atkaracalar"
+  },
+  {
+    "url": "https://www.nufusune.com/bayramoren-ilce-nufusu-cankiri",
+    "province_slug": "cankiri",
+    "district_slug": "bayramoren"
+  },
+  {
+    "url": "https://www.nufusune.com/cerkes-ilce-nufusu-cankiri",
+    "province_slug": "cankiri",
+    "district_slug": "cerkes"
+  },
+  {
+    "url": "https://www.nufusune.com/eldivan-ilce-nufusu-cankiri",
+    "province_slug": "cankiri",
+    "district_slug": "eldivan"
+  },
+  {
+    "url": "https://www.nufusune.com/ilgaz-ilce-nufusu-cankiri",
+    "province_slug": "cankiri",
+    "district_slug": "ilgaz"
+  },
+  {
+    "url": "https://www.nufusune.com/kizilirmak-ilce-nufusu-cankiri",
+    "province_slug": "cankiri",
+    "district_slug": "kizilirmak"
+  },
+  {
+    "url": "https://www.nufusune.com/korgun-ilce-nufusu-cankiri",
+    "province_slug": "cankiri",
+    "district_slug": "korgun"
+  },
+  {
+    "url": "https://www.nufusune.com/kursunlu-ilce-nufusu-cankiri",
+    "province_slug": "cankiri",
+    "district_slug": "kursunlu"
+  },
+  {
+    "url": "https://www.nufusune.com/merkez-ilce-nufusu-cankiri",
+    "province_slug": "cankiri",
+    "district_slug": "merkez"
+  },
+  {
+    "url": "https://www.nufusune.com/orta-ilce-nufusu-cankiri",
+    "province_slug": "cankiri",
+    "district_slug": "orta"
+  },
+  {
+    "url": "https://www.nufusune.com/sabanozu-ilce-nufusu-cankiri",
+    "province_slug": "cankiri",
+    "district_slug": "sabanozu"
+  },
+  {
+    "url": "https://www.nufusune.com/yaprakli-ilce-nufusu-cankiri",
+    "province_slug": "cankiri",
+    "district_slug": "yaprakli"
+  },
+  {
+    "url": "https://www.nufusune.com/alaca-ilce-nufusu-corum",
+    "province_slug": "corum",
+    "district_slug": "alaca"
+  },
+  {
+    "url": "https://www.nufusune.com/bayat-ilce-nufusu-corum",
+    "province_slug": "corum",
+    "district_slug": "bayat"
+  },
+  {
+    "url": "https://www.nufusune.com/bogazkale-ilce-nufusu-corum",
+    "province_slug": "corum",
+    "district_slug": "bogazkale"
+  },
+  {
+    "url": "https://www.nufusune.com/dodurga-ilce-nufusu-corum",
+    "province_slug": "corum",
+    "district_slug": "dodurga"
+  },
+  {
+    "url": "https://www.nufusune.com/iskilip-ilce-nufusu-corum",
+    "province_slug": "corum",
+    "district_slug": "iskilip"
+  },
+  {
+    "url": "https://www.nufusune.com/kargi-ilce-nufusu-corum",
+    "province_slug": "corum",
+    "district_slug": "kargi"
+  },
+  {
+    "url": "https://www.nufusune.com/lacin-ilce-nufusu-corum",
+    "province_slug": "corum",
+    "district_slug": "lacin"
+  },
+  {
+    "url": "https://www.nufusune.com/mecitozu-ilce-nufusu-corum",
+    "province_slug": "corum",
+    "district_slug": "mecitozu"
+  },
+  {
+    "url": "https://www.nufusune.com/merkez-ilce-nufusu-corum",
+    "province_slug": "corum",
+    "district_slug": "merkez"
+  },
+  {
+    "url": "https://www.nufusune.com/oguzlar-ilce-nufusu-corum",
+    "province_slug": "corum",
+    "district_slug": "oguzlar"
+  },
+  {
+    "url": "https://www.nufusune.com/ortakoy-ilce-nufusu-corum",
+    "province_slug": "corum",
+    "district_slug": "ortakoy"
+  },
+  {
+    "url": "https://www.nufusune.com/osmancik-ilce-nufusu-corum",
+    "province_slug": "corum",
+    "district_slug": "osmancik"
+  },
+  {
+    "url": "https://www.nufusune.com/sungurlu-ilce-nufusu-corum",
+    "province_slug": "corum",
+    "district_slug": "sungurlu"
+  },
+  {
+    "url": "https://www.nufusune.com/ugurludag-ilce-nufusu-corum",
+    "province_slug": "corum",
+    "district_slug": "ugurludag"
+  },
+  {
+    "url": "https://www.nufusune.com/acipayam-ilce-nufusu-denizli",
+    "province_slug": "denizli",
+    "district_slug": "acipayam"
+  },
+  {
+    "url": "https://www.nufusune.com/babadag-ilce-nufusu-denizli",
+    "province_slug": "denizli",
+    "district_slug": "babadag"
+  },
+  {
+    "url": "https://www.nufusune.com/baklan-ilce-nufusu-denizli",
+    "province_slug": "denizli",
+    "district_slug": "baklan"
+  },
+  {
+    "url": "https://www.nufusune.com/bekilli-ilce-nufusu-denizli",
+    "province_slug": "denizli",
+    "district_slug": "bekilli"
+  },
+  {
+    "url": "https://www.nufusune.com/beyagac-ilce-nufusu-denizli",
+    "province_slug": "denizli",
+    "district_slug": "beyagac"
+  },
+  {
+    "url": "https://www.nufusune.com/bozkurt-ilce-nufusu-denizli",
+    "province_slug": "denizli",
+    "district_slug": "bozkurt"
+  },
+  {
+    "url": "https://www.nufusune.com/buldan-ilce-nufusu-denizli",
+    "province_slug": "denizli",
+    "district_slug": "buldan"
+  },
+  {
+    "url": "https://www.nufusune.com/cal-ilce-nufusu-denizli",
+    "province_slug": "denizli",
+    "district_slug": "cal"
+  },
+  {
+    "url": "https://www.nufusune.com/cameli-ilce-nufusu-denizli",
+    "province_slug": "denizli",
+    "district_slug": "cameli"
+  },
+  {
+    "url": "https://www.nufusune.com/cardak-ilce-nufusu-denizli",
+    "province_slug": "denizli",
+    "district_slug": "cardak"
+  },
+  {
+    "url": "https://www.nufusune.com/civril-ilce-nufusu-denizli",
+    "province_slug": "denizli",
+    "district_slug": "civril"
+  },
+  {
+    "url": "https://www.nufusune.com/guney-ilce-nufusu-denizli",
+    "province_slug": "denizli",
+    "district_slug": "guney"
+  },
+  {
+    "url": "https://www.nufusune.com/honaz-ilce-nufusu-denizli",
+    "province_slug": "denizli",
+    "district_slug": "honaz"
+  },
+  {
+    "url": "https://www.nufusune.com/kale-ilce-nufusu-denizli",
+    "province_slug": "denizli",
+    "district_slug": "kale"
+  },
+  {
+    "url": "https://www.nufusune.com/merkezefendi-ilce-nufusu-denizli",
+    "province_slug": "denizli",
+    "district_slug": "merkezefendi"
+  },
+  {
+    "url": "https://www.nufusune.com/pamukkale-ilce-nufusu-denizli",
+    "province_slug": "denizli",
+    "district_slug": "pamukkale"
+  },
+  {
+    "url": "https://www.nufusune.com/saraykoy-ilce-nufusu-denizli",
+    "province_slug": "denizli",
+    "district_slug": "saraykoy"
+  },
+  {
+    "url": "https://www.nufusune.com/serinhisar-ilce-nufusu-denizli",
+    "province_slug": "denizli",
+    "district_slug": "serinhisar"
+  },
+  {
+    "url": "https://www.nufusune.com/tavas-ilce-nufusu-denizli",
+    "province_slug": "denizli",
+    "district_slug": "tavas"
+  },
+  {
+    "url": "https://www.nufusune.com/baglar-ilce-nufusu-diyarbakir",
+    "province_slug": "diyarbakir",
+    "district_slug": "baglar"
+  },
+  {
+    "url": "https://www.nufusune.com/bismil-ilce-nufusu-diyarbakir",
+    "province_slug": "diyarbakir",
+    "district_slug": "bismil"
+  },
+  {
+    "url": "https://www.nufusune.com/cermik-ilce-nufusu-diyarbakir",
+    "province_slug": "diyarbakir",
+    "district_slug": "cermik"
+  },
+  {
+    "url": "https://www.nufusune.com/cinar-ilce-nufusu-diyarbakir",
+    "province_slug": "diyarbakir",
+    "district_slug": "cinar"
+  },
+  {
+    "url": "https://www.nufusune.com/cungus-ilce-nufusu-diyarbakir",
+    "province_slug": "diyarbakir",
+    "district_slug": "cungus"
+  },
+  {
+    "url": "https://www.nufusune.com/dicle-ilce-nufusu-diyarbakir",
+    "province_slug": "diyarbakir",
+    "district_slug": "dicle"
+  },
+  {
+    "url": "https://www.nufusune.com/egil-ilce-nufusu-diyarbakir",
+    "province_slug": "diyarbakir",
+    "district_slug": "egil"
+  },
+  {
+    "url": "https://www.nufusune.com/ergani-ilce-nufusu-diyarbakir",
+    "province_slug": "diyarbakir",
+    "district_slug": "ergani"
+  },
+  {
+    "url": "https://www.nufusune.com/hani-ilce-nufusu-diyarbakir",
+    "province_slug": "diyarbakir",
+    "district_slug": "hani"
+  },
+  {
+    "url": "https://www.nufusune.com/hazro-ilce-nufusu-diyarbakir",
+    "province_slug": "diyarbakir",
+    "district_slug": "hazro"
+  },
+  {
+    "url": "https://www.nufusune.com/kayapinar-ilce-nufusu-diyarbakir",
+    "province_slug": "diyarbakir",
+    "district_slug": "kayapinar"
+  },
+  {
+    "url": "https://www.nufusune.com/kocakoy-ilce-nufusu-diyarbakir",
+    "province_slug": "diyarbakir",
+    "district_slug": "kocakoy"
+  },
+  {
+    "url": "https://www.nufusune.com/kulp-ilce-nufusu-diyarbakir",
+    "province_slug": "diyarbakir",
+    "district_slug": "kulp"
+  },
+  {
+    "url": "https://www.nufusune.com/lice-ilce-nufusu-diyarbakir",
+    "province_slug": "diyarbakir",
+    "district_slug": "lice"
+  },
+  {
+    "url": "https://www.nufusune.com/silvan-ilce-nufusu-diyarbakir",
+    "province_slug": "diyarbakir",
+    "district_slug": "silvan"
+  },
+  {
+    "url": "https://www.nufusune.com/sur-ilce-nufusu-diyarbakir",
+    "province_slug": "diyarbakir",
+    "district_slug": "sur"
+  },
+  {
+    "url": "https://www.nufusune.com/yenisehir-ilce-nufusu-diyarbakir",
+    "province_slug": "diyarbakir",
+    "district_slug": "yenisehir"
+  },
+  {
+    "url": "https://www.nufusune.com/akcakoca-ilce-nufusu-duzce",
+    "province_slug": "duzce",
+    "district_slug": "akcakoca"
+  },
+  {
+    "url": "https://www.nufusune.com/cilimli-ilce-nufusu-duzce",
+    "province_slug": "duzce",
+    "district_slug": "cilimli"
+  },
+  {
+    "url": "https://www.nufusune.com/cumayeri-ilce-nufusu-duzce",
+    "province_slug": "duzce",
+    "district_slug": "cumayeri"
+  },
+  {
+    "url": "https://www.nufusune.com/golyaka-ilce-nufusu-duzce",
+    "province_slug": "duzce",
+    "district_slug": "golyaka"
+  },
+  {
+    "url": "https://www.nufusune.com/gumusova-ilce-nufusu-duzce",
+    "province_slug": "duzce",
+    "district_slug": "gumusova"
+  },
+  {
+    "url": "https://www.nufusune.com/kaynasli-ilce-nufusu-duzce",
+    "province_slug": "duzce",
+    "district_slug": "kaynasli"
+  },
+  {
+    "url": "https://www.nufusune.com/merkez-ilce-nufusu-duzce",
+    "province_slug": "duzce",
+    "district_slug": "merkez"
+  },
+  {
+    "url": "https://www.nufusune.com/yigilca-ilce-nufusu-duzce",
+    "province_slug": "duzce",
+    "district_slug": "yigilca"
+  },
+  {
+    "url": "https://www.nufusune.com/enez-ilce-nufusu-edirne",
+    "province_slug": "edirne",
+    "district_slug": "enez"
+  },
+  {
+    "url": "https://www.nufusune.com/havsa-ilce-nufusu-edirne",
+    "province_slug": "edirne",
+    "district_slug": "havsa"
+  },
+  {
+    "url": "https://www.nufusune.com/ipsala-ilce-nufusu-edirne",
+    "province_slug": "edirne",
+    "district_slug": "ipsala"
+  },
+  {
+    "url": "https://www.nufusune.com/kesan-ilce-nufusu-edirne",
+    "province_slug": "edirne",
+    "district_slug": "kesan"
+  },
+  {
+    "url": "https://www.nufusune.com/lalapasa-ilce-nufusu-edirne",
+    "province_slug": "edirne",
+    "district_slug": "lalapasa"
+  },
+  {
+    "url": "https://www.nufusune.com/meric-ilce-nufusu-edirne",
+    "province_slug": "edirne",
+    "district_slug": "meric"
+  },
+  {
+    "url": "https://www.nufusune.com/merkez-ilce-nufusu-edirne",
+    "province_slug": "edirne",
+    "district_slug": "merkez"
+  },
+  {
+    "url": "https://www.nufusune.com/suloglu-ilce-nufusu-edirne",
+    "province_slug": "edirne",
+    "district_slug": "suloglu"
+  },
+  {
+    "url": "https://www.nufusune.com/uzunkopru-ilce-nufusu-edirne",
+    "province_slug": "edirne",
+    "district_slug": "uzunkopru"
+  },
+  {
+    "url": "https://www.nufusune.com/agin-ilce-nufusu-elazig",
+    "province_slug": "elazig",
+    "district_slug": "agin"
+  },
+  {
+    "url": "https://www.nufusune.com/alacakaya-ilce-nufusu-elazig",
+    "province_slug": "elazig",
+    "district_slug": "alacakaya"
+  },
+  {
+    "url": "https://www.nufusune.com/aricak-ilce-nufusu-elazig",
+    "province_slug": "elazig",
+    "district_slug": "aricak"
+  },
+  {
+    "url": "https://www.nufusune.com/baskil-ilce-nufusu-elazig",
+    "province_slug": "elazig",
+    "district_slug": "baskil"
+  },
+  {
+    "url": "https://www.nufusune.com/karakocan-ilce-nufusu-elazig",
+    "province_slug": "elazig",
+    "district_slug": "karakocan"
+  },
+  {
+    "url": "https://www.nufusune.com/keban-ilce-nufusu-elazig",
+    "province_slug": "elazig",
+    "district_slug": "keban"
+  },
+  {
+    "url": "https://www.nufusune.com/kovancilar-ilce-nufusu-elazig",
+    "province_slug": "elazig",
+    "district_slug": "kovancilar"
+  },
+  {
+    "url": "https://www.nufusune.com/maden-ilce-nufusu-elazig",
+    "province_slug": "elazig",
+    "district_slug": "maden"
+  },
+  {
+    "url": "https://www.nufusune.com/merkez-ilce-nufusu-elazig",
+    "province_slug": "elazig",
+    "district_slug": "merkez"
+  },
+  {
+    "url": "https://www.nufusune.com/palu-ilce-nufusu-elazig",
+    "province_slug": "elazig",
+    "district_slug": "palu"
+  },
+  {
+    "url": "https://www.nufusune.com/sivrice-ilce-nufusu-elazig",
+    "province_slug": "elazig",
+    "district_slug": "sivrice"
+  },
+  {
+    "url": "https://www.nufusune.com/cayirli-ilce-nufusu-erzincan",
+    "province_slug": "erzincan",
+    "district_slug": "cayirli"
+  },
+  {
+    "url": "https://www.nufusune.com/ilic-ilce-nufusu-erzincan",
+    "province_slug": "erzincan",
+    "district_slug": "ilic"
+  },
+  {
+    "url": "https://www.nufusune.com/kemah-ilce-nufusu-erzincan",
+    "province_slug": "erzincan",
+    "district_slug": "kemah"
+  },
+  {
+    "url": "https://www.nufusune.com/kemaliye-ilce-nufusu-erzincan",
+    "province_slug": "erzincan",
+    "district_slug": "kemaliye"
+  },
+  {
+    "url": "https://www.nufusune.com/merkez-ilce-nufusu-erzincan",
+    "province_slug": "erzincan",
+    "district_slug": "merkez"
+  },
+  {
+    "url": "https://www.nufusune.com/otlukbeli-ilce-nufusu-erzincan",
+    "province_slug": "erzincan",
+    "district_slug": "otlukbeli"
+  },
+  {
+    "url": "https://www.nufusune.com/refahiye-ilce-nufusu-erzincan",
+    "province_slug": "erzincan",
+    "district_slug": "refahiye"
+  },
+  {
+    "url": "https://www.nufusune.com/tercan-ilce-nufusu-erzincan",
+    "province_slug": "erzincan",
+    "district_slug": "tercan"
+  },
+  {
+    "url": "https://www.nufusune.com/uzumlu-ilce-nufusu-erzincan",
+    "province_slug": "erzincan",
+    "district_slug": "uzumlu"
+  },
+  {
+    "url": "https://www.nufusune.com/askale-ilce-nufusu-erzurum",
+    "province_slug": "erzurum",
+    "district_slug": "askale"
+  },
+  {
+    "url": "https://www.nufusune.com/aziziye-ilce-nufusu-erzurum",
+    "province_slug": "erzurum",
+    "district_slug": "aziziye"
+  },
+  {
+    "url": "https://www.nufusune.com/cat-ilce-nufusu-erzurum",
+    "province_slug": "erzurum",
+    "district_slug": "cat"
+  },
+  {
+    "url": "https://www.nufusune.com/hinis-ilce-nufusu-erzurum",
+    "province_slug": "erzurum",
+    "district_slug": "hinis"
+  },
+  {
+    "url": "https://www.nufusune.com/horasan-ilce-nufusu-erzurum",
+    "province_slug": "erzurum",
+    "district_slug": "horasan"
+  },
+  {
+    "url": "https://www.nufusune.com/ispir-ilce-nufusu-erzurum",
+    "province_slug": "erzurum",
+    "district_slug": "ispir"
+  },
+  {
+    "url": "https://www.nufusune.com/karacoban-ilce-nufusu-erzurum",
+    "province_slug": "erzurum",
+    "district_slug": "karacoban"
+  },
+  {
+    "url": "https://www.nufusune.com/karayazi-ilce-nufusu-erzurum",
+    "province_slug": "erzurum",
+    "district_slug": "karayazi"
+  },
+  {
+    "url": "https://www.nufusune.com/koprukoy-ilce-nufusu-erzurum",
+    "province_slug": "erzurum",
+    "district_slug": "koprukoy"
+  },
+  {
+    "url": "https://www.nufusune.com/narman-ilce-nufusu-erzurum",
+    "province_slug": "erzurum",
+    "district_slug": "narman"
+  },
+  {
+    "url": "https://www.nufusune.com/oltu-ilce-nufusu-erzurum",
+    "province_slug": "erzurum",
+    "district_slug": "oltu"
+  },
+  {
+    "url": "https://www.nufusune.com/olur-ilce-nufusu-erzurum",
+    "province_slug": "erzurum",
+    "district_slug": "olur"
+  },
+  {
+    "url": "https://www.nufusune.com/palandoken-ilce-nufusu-erzurum",
+    "province_slug": "erzurum",
+    "district_slug": "palandoken"
+  },
+  {
+    "url": "https://www.nufusune.com/pasinler-ilce-nufusu-erzurum",
+    "province_slug": "erzurum",
+    "district_slug": "pasinler"
+  },
+  {
+    "url": "https://www.nufusune.com/pazaryolu-ilce-nufusu-erzurum",
+    "province_slug": "erzurum",
+    "district_slug": "pazaryolu"
+  },
+  {
+    "url": "https://www.nufusune.com/senkaya-ilce-nufusu-erzurum",
+    "province_slug": "erzurum",
+    "district_slug": "senkaya"
+  },
+  {
+    "url": "https://www.nufusune.com/tekman-ilce-nufusu-erzurum",
+    "province_slug": "erzurum",
+    "district_slug": "tekman"
+  },
+  {
+    "url": "https://www.nufusune.com/tortum-ilce-nufusu-erzurum",
+    "province_slug": "erzurum",
+    "district_slug": "tortum"
+  },
+  {
+    "url": "https://www.nufusune.com/uzundere-ilce-nufusu-erzurum",
+    "province_slug": "erzurum",
+    "district_slug": "uzundere"
+  },
+  {
+    "url": "https://www.nufusune.com/yakutiye-ilce-nufusu-erzurum",
+    "province_slug": "erzurum",
+    "district_slug": "yakutiye"
+  },
+  {
+    "url": "https://www.nufusune.com/alpu-ilce-nufusu-eskisehir",
+    "province_slug": "eskisehir",
+    "district_slug": "alpu"
+  },
+  {
+    "url": "https://www.nufusune.com/beylikova-ilce-nufusu-eskisehir",
+    "province_slug": "eskisehir",
+    "district_slug": "beylikova"
+  },
+  {
+    "url": "https://www.nufusune.com/cifteler-ilce-nufusu-eskisehir",
+    "province_slug": "eskisehir",
+    "district_slug": "cifteler"
+  },
+  {
+    "url": "https://www.nufusune.com/gunyuzu-ilce-nufusu-eskisehir",
+    "province_slug": "eskisehir",
+    "district_slug": "gunyuzu"
+  },
+  {
+    "url": "https://www.nufusune.com/han-ilce-nufusu-eskisehir",
+    "province_slug": "eskisehir",
+    "district_slug": "han"
+  },
+  {
+    "url": "https://www.nufusune.com/inonu-ilce-nufusu-eskisehir",
+    "province_slug": "eskisehir",
+    "district_slug": "inonu"
+  },
+  {
+    "url": "https://www.nufusune.com/mahmudiye-ilce-nufusu-eskisehir",
+    "province_slug": "eskisehir",
+    "district_slug": "mahmudiye"
+  },
+  {
+    "url": "https://www.nufusune.com/mihalgazi-ilce-nufusu-eskisehir",
+    "province_slug": "eskisehir",
+    "district_slug": "mihalgazi"
+  },
+  {
+    "url": "https://www.nufusune.com/mihaliccik-ilce-nufusu-eskisehir",
+    "province_slug": "eskisehir",
+    "district_slug": "mihaliccik"
+  },
+  {
+    "url": "https://www.nufusune.com/odunpazari-ilce-nufusu-eskisehir",
+    "province_slug": "eskisehir",
+    "district_slug": "odunpazari"
+  },
+  {
+    "url": "https://www.nufusune.com/saricakaya-ilce-nufusu-eskisehir",
+    "province_slug": "eskisehir",
+    "district_slug": "saricakaya"
+  },
+  {
+    "url": "https://www.nufusune.com/seyitgazi-ilce-nufusu-eskisehir",
+    "province_slug": "eskisehir",
+    "district_slug": "seyitgazi"
+  },
+  {
+    "url": "https://www.nufusune.com/sivrihisar-ilce-nufusu-eskisehir",
+    "province_slug": "eskisehir",
+    "district_slug": "sivrihisar"
+  },
+  {
+    "url": "https://www.nufusune.com/tepebasi-ilce-nufusu-eskisehir",
+    "province_slug": "eskisehir",
+    "district_slug": "tepebasi"
+  },
+  {
+    "url": "https://www.nufusune.com/araban-ilce-nufusu-gaziantep",
+    "province_slug": "gaziantep",
+    "district_slug": "araban"
+  },
+  {
+    "url": "https://www.nufusune.com/islahiye-ilce-nufusu-gaziantep",
+    "province_slug": "gaziantep",
+    "district_slug": "islahiye"
+  },
+  {
+    "url": "https://www.nufusune.com/karkamis-ilce-nufusu-gaziantep",
+    "province_slug": "gaziantep",
+    "district_slug": "karkamis"
+  },
+  {
+    "url": "https://www.nufusune.com/nizip-ilce-nufusu-gaziantep",
+    "province_slug": "gaziantep",
+    "district_slug": "nizip"
+  },
+  {
+    "url": "https://www.nufusune.com/nurdagi-ilce-nufusu-gaziantep",
+    "province_slug": "gaziantep",
+    "district_slug": "nurdagi"
+  },
+  {
+    "url": "https://www.nufusune.com/oguzeli-ilce-nufusu-gaziantep",
+    "province_slug": "gaziantep",
+    "district_slug": "oguzeli"
+  },
+  {
+    "url": "https://www.nufusune.com/sahinbey-ilce-nufusu-gaziantep",
+    "province_slug": "gaziantep",
+    "district_slug": "sahinbey"
+  },
+  {
+    "url": "https://www.nufusune.com/sehitkamil-ilce-nufusu-gaziantep",
+    "province_slug": "gaziantep",
+    "district_slug": "sehitkamil"
+  },
+  {
+    "url": "https://www.nufusune.com/yavuzeli-ilce-nufusu-gaziantep",
+    "province_slug": "gaziantep",
+    "district_slug": "yavuzeli"
+  },
+  {
+    "url": "https://www.nufusune.com/alucra-ilce-nufusu-giresun",
+    "province_slug": "giresun",
+    "district_slug": "alucra"
+  },
+  {
+    "url": "https://www.nufusune.com/bulancak-ilce-nufusu-giresun",
+    "province_slug": "giresun",
+    "district_slug": "bulancak"
+  },
+  {
+    "url": "https://www.nufusune.com/camoluk-ilce-nufusu-giresun",
+    "province_slug": "giresun",
+    "district_slug": "camoluk"
+  },
+  {
+    "url": "https://www.nufusune.com/canakci-ilce-nufusu-giresun",
+    "province_slug": "giresun",
+    "district_slug": "canakci"
+  },
+  {
+    "url": "https://www.nufusune.com/dereli-ilce-nufusu-giresun",
+    "province_slug": "giresun",
+    "district_slug": "dereli"
+  },
+  {
+    "url": "https://www.nufusune.com/dogankent-ilce-nufusu-giresun",
+    "province_slug": "giresun",
+    "district_slug": "dogankent"
+  },
+  {
+    "url": "https://www.nufusune.com/espiye-ilce-nufusu-giresun",
+    "province_slug": "giresun",
+    "district_slug": "espiye"
+  },
+  {
+    "url": "https://www.nufusune.com/eynesil-ilce-nufusu-giresun",
+    "province_slug": "giresun",
+    "district_slug": "eynesil"
+  },
+  {
+    "url": "https://www.nufusune.com/gorele-ilce-nufusu-giresun",
+    "province_slug": "giresun",
+    "district_slug": "gorele"
+  },
+  {
+    "url": "https://www.nufusune.com/guce-ilce-nufusu-giresun",
+    "province_slug": "giresun",
+    "district_slug": "guce"
+  },
+  {
+    "url": "https://www.nufusune.com/kesap-ilce-nufusu-giresun",
+    "province_slug": "giresun",
+    "district_slug": "kesap"
+  },
+  {
+    "url": "https://www.nufusune.com/merkez-ilce-nufusu-giresun",
+    "province_slug": "giresun",
+    "district_slug": "merkez"
+  },
+  {
+    "url": "https://www.nufusune.com/piraziz-ilce-nufusu-giresun",
+    "province_slug": "giresun",
+    "district_slug": "piraziz"
+  },
+  {
+    "url": "https://www.nufusune.com/sebinkarahisar-ilce-nufusu-giresun",
+    "province_slug": "giresun",
+    "district_slug": "sebinkarahisar"
+  },
+  {
+    "url": "https://www.nufusune.com/tirebolu-ilce-nufusu-giresun",
+    "province_slug": "giresun",
+    "district_slug": "tirebolu"
+  },
+  {
+    "url": "https://www.nufusune.com/yaglidere-ilce-nufusu-giresun",
+    "province_slug": "giresun",
+    "district_slug": "yaglidere"
+  },
+  {
+    "url": "https://www.nufusune.com/kelkit-ilce-nufusu-gumushane",
+    "province_slug": "gumushane",
+    "district_slug": "kelkit"
+  },
+  {
+    "url": "https://www.nufusune.com/kose-ilce-nufusu-gumushane",
+    "province_slug": "gumushane",
+    "district_slug": "kose"
+  },
+  {
+    "url": "https://www.nufusune.com/kurtun-ilce-nufusu-gumushane",
+    "province_slug": "gumushane",
+    "district_slug": "kurtun"
+  },
+  {
+    "url": "https://www.nufusune.com/merkez-ilce-nufusu-gumushane",
+    "province_slug": "gumushane",
+    "district_slug": "merkez"
+  },
+  {
+    "url": "https://www.nufusune.com/siran-ilce-nufusu-gumushane",
+    "province_slug": "gumushane",
+    "district_slug": "siran"
+  },
+  {
+    "url": "https://www.nufusune.com/torul-ilce-nufusu-gumushane",
+    "province_slug": "gumushane",
+    "district_slug": "torul"
+  },
+  {
+    "url": "https://www.nufusune.com/cukurca-ilce-nufusu-hakkari",
+    "province_slug": "hakkari",
+    "district_slug": "cukurca"
+  },
+  {
+    "url": "https://www.nufusune.com/derecik-ilce-nufusu-hakkari",
+    "province_slug": "hakkari",
+    "district_slug": "derecik"
+  },
+  {
+    "url": "https://www.nufusune.com/merkez-ilce-nufusu-hakkari",
+    "province_slug": "hakkari",
+    "district_slug": "merkez"
+  },
+  {
+    "url": "https://www.nufusune.com/semdinli-ilce-nufusu-hakkari",
+    "province_slug": "hakkari",
+    "district_slug": "semdinli"
+  },
+  {
+    "url": "https://www.nufusune.com/yuksekova-ilce-nufusu-hakkari",
+    "province_slug": "hakkari",
+    "district_slug": "yuksekova"
+  },
+  {
+    "url": "https://www.nufusune.com/altinozu-ilce-nufusu-hatay",
+    "province_slug": "hatay",
+    "district_slug": "altinozu"
+  },
+  {
+    "url": "https://www.nufusune.com/antakya-ilce-nufusu-hatay",
+    "province_slug": "hatay",
+    "district_slug": "antakya"
+  },
+  {
+    "url": "https://www.nufusune.com/arsuz-ilce-nufusu-hatay",
+    "province_slug": "hatay",
+    "district_slug": "arsuz"
+  },
+  {
+    "url": "https://www.nufusune.com/belen-ilce-nufusu-hatay",
+    "province_slug": "hatay",
+    "district_slug": "belen"
+  },
+  {
+    "url": "https://www.nufusune.com/defne-ilce-nufusu-hatay",
+    "province_slug": "hatay",
+    "district_slug": "defne"
+  },
+  {
+    "url": "https://www.nufusune.com/dortyol-ilce-nufusu-hatay",
+    "province_slug": "hatay",
+    "district_slug": "dortyol"
+  },
+  {
+    "url": "https://www.nufusune.com/erzin-ilce-nufusu-hatay",
+    "province_slug": "hatay",
+    "district_slug": "erzin"
+  },
+  {
+    "url": "https://www.nufusune.com/hassa-ilce-nufusu-hatay",
+    "province_slug": "hatay",
+    "district_slug": "hassa"
+  },
+  {
+    "url": "https://www.nufusune.com/iskenderun-ilce-nufusu-hatay",
+    "province_slug": "hatay",
+    "district_slug": "iskenderun"
+  },
+  {
+    "url": "https://www.nufusune.com/kirikhan-ilce-nufusu-hatay",
+    "province_slug": "hatay",
+    "district_slug": "kirikhan"
+  },
+  {
+    "url": "https://www.nufusune.com/kumlu-ilce-nufusu-hatay",
+    "province_slug": "hatay",
+    "district_slug": "kumlu"
+  },
+  {
+    "url": "https://www.nufusune.com/payas-ilce-nufusu-hatay",
+    "province_slug": "hatay",
+    "district_slug": "payas"
+  },
+  {
+    "url": "https://www.nufusune.com/reyhanli-ilce-nufusu-hatay",
+    "province_slug": "hatay",
+    "district_slug": "reyhanli"
+  },
+  {
+    "url": "https://www.nufusune.com/samandag-ilce-nufusu-hatay",
+    "province_slug": "hatay",
+    "district_slug": "samandag"
+  },
+  {
+    "url": "https://www.nufusune.com/yayladagi-ilce-nufusu-hatay",
+    "province_slug": "hatay",
+    "district_slug": "yayladagi"
+  },
+  {
+    "url": "https://www.nufusune.com/aralik-ilce-nufusu-igdir",
+    "province_slug": "igdir",
+    "district_slug": "aralik"
+  },
+  {
+    "url": "https://www.nufusune.com/karakoyunlu-ilce-nufusu-igdir",
+    "province_slug": "igdir",
+    "district_slug": "karakoyunlu"
+  },
+  {
+    "url": "https://www.nufusune.com/merkez-ilce-nufusu-igdir",
+    "province_slug": "igdir",
+    "district_slug": "merkez"
+  },
+  {
+    "url": "https://www.nufusune.com/tuzluca-ilce-nufusu-igdir",
+    "province_slug": "igdir",
+    "district_slug": "tuzluca"
+  },
+  {
+    "url": "https://www.nufusune.com/aksu-ilce-nufusu-isparta",
+    "province_slug": "isparta",
+    "district_slug": "aksu"
+  },
+  {
+    "url": "https://www.nufusune.com/atabey-ilce-nufusu-isparta",
+    "province_slug": "isparta",
+    "district_slug": "atabey"
+  },
+  {
+    "url": "https://www.nufusune.com/egirdir-ilce-nufusu-isparta",
+    "province_slug": "isparta",
+    "district_slug": "egirdir"
+  },
+  {
+    "url": "https://www.nufusune.com/gelendost-ilce-nufusu-isparta",
+    "province_slug": "isparta",
+    "district_slug": "gelendost"
+  },
+  {
+    "url": "https://www.nufusune.com/gonen-ilce-nufusu-isparta",
+    "province_slug": "isparta",
+    "district_slug": "gonen"
+  },
+  {
+    "url": "https://www.nufusune.com/keciborlu-ilce-nufusu-isparta",
+    "province_slug": "isparta",
+    "district_slug": "keciborlu"
+  },
+  {
+    "url": "https://www.nufusune.com/merkez-ilce-nufusu-isparta",
+    "province_slug": "isparta",
+    "district_slug": "merkez"
+  },
+  {
+    "url": "https://www.nufusune.com/sarkikaraagac-ilce-nufusu-isparta",
+    "province_slug": "isparta",
+    "district_slug": "sarkikaraagac"
+  },
+  {
+    "url": "https://www.nufusune.com/senirkent-ilce-nufusu-isparta",
+    "province_slug": "isparta",
+    "district_slug": "senirkent"
+  },
+  {
+    "url": "https://www.nufusune.com/sutculer-ilce-nufusu-isparta",
+    "province_slug": "isparta",
+    "district_slug": "sutculer"
+  },
+  {
+    "url": "https://www.nufusune.com/uluborlu-ilce-nufusu-isparta",
+    "province_slug": "isparta",
+    "district_slug": "uluborlu"
+  },
+  {
+    "url": "https://www.nufusune.com/yalvac-ilce-nufusu-isparta",
+    "province_slug": "isparta",
+    "district_slug": "yalvac"
+  },
+  {
+    "url": "https://www.nufusune.com/yenisarbademli-ilce-nufusu-isparta",
+    "province_slug": "isparta",
+    "district_slug": "yenisarbademli"
+  },
+  {
+    "url": "https://www.nufusune.com/adalar-ilce-nufusu-istanbul",
+    "province_slug": "istanbul",
+    "district_slug": "adalar"
+  },
+  {
+    "url": "https://www.nufusune.com/arnavutkoy-ilce-nufusu-istanbul",
+    "province_slug": "istanbul",
+    "district_slug": "arnavutkoy"
+  },
+  {
+    "url": "https://www.nufusune.com/atasehir-ilce-nufusu-istanbul",
+    "province_slug": "istanbul",
+    "district_slug": "atasehir"
+  },
+  {
+    "url": "https://www.nufusune.com/avcilar-ilce-nufusu-istanbul",
+    "province_slug": "istanbul",
+    "district_slug": "avcilar"
+  },
+  {
+    "url": "https://www.nufusune.com/bagcilar-ilce-nufusu-istanbul",
+    "province_slug": "istanbul",
+    "district_slug": "bagcilar"
+  },
+  {
+    "url": "https://www.nufusune.com/bahcelievler-ilce-nufusu-istanbul",
+    "province_slug": "istanbul",
+    "district_slug": "bahcelievler"
+  },
+  {
+    "url": "https://www.nufusune.com/bakirkoy-ilce-nufusu-istanbul",
+    "province_slug": "istanbul",
+    "district_slug": "bakirkoy"
+  },
+  {
+    "url": "https://www.nufusune.com/basaksehir-ilce-nufusu-istanbul",
+    "province_slug": "istanbul",
+    "district_slug": "basaksehir"
+  },
+  {
+    "url": "https://www.nufusune.com/bayrampasa-ilce-nufusu-istanbul",
+    "province_slug": "istanbul",
+    "district_slug": "bayrampasa"
+  },
+  {
+    "url": "https://www.nufusune.com/besiktas-ilce-nufusu-istanbul",
+    "province_slug": "istanbul",
+    "district_slug": "besiktas"
+  },
+  {
+    "url": "https://www.nufusune.com/beykoz-ilce-nufusu-istanbul",
+    "province_slug": "istanbul",
+    "district_slug": "beykoz"
+  },
+  {
+    "url": "https://www.nufusune.com/beylikduzu-ilce-nufusu-istanbul",
+    "province_slug": "istanbul",
+    "district_slug": "beylikduzu"
+  },
+  {
+    "url": "https://www.nufusune.com/beyoglu-ilce-nufusu-istanbul",
+    "province_slug": "istanbul",
+    "district_slug": "beyoglu"
+  },
+  {
+    "url": "https://www.nufusune.com/buyukcekmece-ilce-nufusu-istanbul",
+    "province_slug": "istanbul",
+    "district_slug": "buyukcekmece"
+  },
+  {
+    "url": "https://www.nufusune.com/catalca-ilce-nufusu-istanbul",
+    "province_slug": "istanbul",
+    "district_slug": "catalca"
+  },
+  {
+    "url": "https://www.nufusune.com/cekmekoy-ilce-nufusu-istanbul",
+    "province_slug": "istanbul",
+    "district_slug": "cekmekoy"
+  },
+  {
+    "url": "https://www.nufusune.com/esenler-ilce-nufusu-istanbul",
+    "province_slug": "istanbul",
+    "district_slug": "esenler"
+  },
+  {
+    "url": "https://www.nufusune.com/esenyurt-ilce-nufusu-istanbul",
+    "province_slug": "istanbul",
+    "district_slug": "esenyurt"
+  },
+  {
+    "url": "https://www.nufusune.com/eyupsultan-ilce-nufusu-istanbul",
+    "province_slug": "istanbul",
+    "district_slug": "eyupsultan"
+  },
+  {
+    "url": "https://www.nufusune.com/fatih-ilce-nufusu-istanbul",
+    "province_slug": "istanbul",
+    "district_slug": "fatih"
+  },
+  {
+    "url": "https://www.nufusune.com/gaziosmanpasa-ilce-nufusu-istanbul",
+    "province_slug": "istanbul",
+    "district_slug": "gaziosmanpasa"
+  },
+  {
+    "url": "https://www.nufusune.com/gungoren-ilce-nufusu-istanbul",
+    "province_slug": "istanbul",
+    "district_slug": "gungoren"
+  },
+  {
+    "url": "https://www.nufusune.com/kadikoy-ilce-nufusu-istanbul",
+    "province_slug": "istanbul",
+    "district_slug": "kadikoy"
+  },
+  {
+    "url": "https://www.nufusune.com/kagithane-ilce-nufusu-istanbul",
+    "province_slug": "istanbul",
+    "district_slug": "kagithane"
+  },
+  {
+    "url": "https://www.nufusune.com/kartal-ilce-nufusu-istanbul",
+    "province_slug": "istanbul",
+    "district_slug": "kartal"
+  },
+  {
+    "url": "https://www.nufusune.com/kucukcekmece-ilce-nufusu-istanbul",
+    "province_slug": "istanbul",
+    "district_slug": "kucukcekmece"
+  },
+  {
+    "url": "https://www.nufusune.com/maltepe-ilce-nufusu-istanbul",
+    "province_slug": "istanbul",
+    "district_slug": "maltepe"
+  },
+  {
+    "url": "https://www.nufusune.com/pendik-ilce-nufusu-istanbul",
+    "province_slug": "istanbul",
+    "district_slug": "pendik"
+  },
+  {
+    "url": "https://www.nufusune.com/sancaktepe-ilce-nufusu-istanbul",
+    "province_slug": "istanbul",
+    "district_slug": "sancaktepe"
+  },
+  {
+    "url": "https://www.nufusune.com/sariyer-ilce-nufusu-istanbul",
+    "province_slug": "istanbul",
+    "district_slug": "sariyer"
+  },
+  {
+    "url": "https://www.nufusune.com/sile-ilce-nufusu-istanbul",
+    "province_slug": "istanbul",
+    "district_slug": "sile"
+  },
+  {
+    "url": "https://www.nufusune.com/silivri-ilce-nufusu-istanbul",
+    "province_slug": "istanbul",
+    "district_slug": "silivri"
+  },
+  {
+    "url": "https://www.nufusune.com/sisli-ilce-nufusu-istanbul",
+    "province_slug": "istanbul",
+    "district_slug": "sisli"
+  },
+  {
+    "url": "https://www.nufusune.com/sultanbeyli-ilce-nufusu-istanbul",
+    "province_slug": "istanbul",
+    "district_slug": "sultanbeyli"
+  },
+  {
+    "url": "https://www.nufusune.com/sultangazi-ilce-nufusu-istanbul",
+    "province_slug": "istanbul",
+    "district_slug": "sultangazi"
+  },
+  {
+    "url": "https://www.nufusune.com/tuzla-ilce-nufusu-istanbul",
+    "province_slug": "istanbul",
+    "district_slug": "tuzla"
+  },
+  {
+    "url": "https://www.nufusune.com/umraniye-ilce-nufusu-istanbul",
+    "province_slug": "istanbul",
+    "district_slug": "umraniye"
+  },
+  {
+    "url": "https://www.nufusune.com/uskudar-ilce-nufusu-istanbul",
+    "province_slug": "istanbul",
+    "district_slug": "uskudar"
+  },
+  {
+    "url": "https://www.nufusune.com/zeytinburnu-ilce-nufusu-istanbul",
+    "province_slug": "istanbul",
+    "district_slug": "zeytinburnu"
+  },
+  {
+    "url": "https://www.nufusune.com/aliaga-ilce-nufusu-izmir",
+    "province_slug": "izmir",
+    "district_slug": "aliaga"
+  },
+  {
+    "url": "https://www.nufusune.com/balcova-ilce-nufusu-izmir",
+    "province_slug": "izmir",
+    "district_slug": "balcova"
+  },
+  {
+    "url": "https://www.nufusune.com/bayindir-ilce-nufusu-izmir",
+    "province_slug": "izmir",
+    "district_slug": "bayindir"
+  },
+  {
+    "url": "https://www.nufusune.com/bayrakli-ilce-nufusu-izmir",
+    "province_slug": "izmir",
+    "district_slug": "bayrakli"
+  },
+  {
+    "url": "https://www.nufusune.com/bergama-ilce-nufusu-izmir",
+    "province_slug": "izmir",
+    "district_slug": "bergama"
+  },
+  {
+    "url": "https://www.nufusune.com/beydag-ilce-nufusu-izmir",
+    "province_slug": "izmir",
+    "district_slug": "beydag"
+  },
+  {
+    "url": "https://www.nufusune.com/bornova-ilce-nufusu-izmir",
+    "province_slug": "izmir",
+    "district_slug": "bornova"
+  },
+  {
+    "url": "https://www.nufusune.com/buca-ilce-nufusu-izmir",
+    "province_slug": "izmir",
+    "district_slug": "buca"
+  },
+  {
+    "url": "https://www.nufusune.com/cesme-ilce-nufusu-izmir",
+    "province_slug": "izmir",
+    "district_slug": "cesme"
+  },
+  {
+    "url": "https://www.nufusune.com/cigli-ilce-nufusu-izmir",
+    "province_slug": "izmir",
+    "district_slug": "cigli"
+  },
+  {
+    "url": "https://www.nufusune.com/dikili-ilce-nufusu-izmir",
+    "province_slug": "izmir",
+    "district_slug": "dikili"
+  },
+  {
+    "url": "https://www.nufusune.com/foca-ilce-nufusu-izmir",
+    "province_slug": "izmir",
+    "district_slug": "foca"
+  },
+  {
+    "url": "https://www.nufusune.com/gaziemir-ilce-nufusu-izmir",
+    "province_slug": "izmir",
+    "district_slug": "gaziemir"
+  },
+  {
+    "url": "https://www.nufusune.com/guzelbahce-ilce-nufusu-izmir",
+    "province_slug": "izmir",
+    "district_slug": "guzelbahce"
+  },
+  {
+    "url": "https://www.nufusune.com/karabaglar-ilce-nufusu-izmir",
+    "province_slug": "izmir",
+    "district_slug": "karabaglar"
+  },
+  {
+    "url": "https://www.nufusune.com/karaburun-ilce-nufusu-izmir",
+    "province_slug": "izmir",
+    "district_slug": "karaburun"
+  },
+  {
+    "url": "https://www.nufusune.com/karsiyaka-ilce-nufusu-izmir",
+    "province_slug": "izmir",
+    "district_slug": "karsiyaka"
+  },
+  {
+    "url": "https://www.nufusune.com/kemalpasa-ilce-nufusu-izmir",
+    "province_slug": "izmir",
+    "district_slug": "kemalpasa"
+  },
+  {
+    "url": "https://www.nufusune.com/kinik-ilce-nufusu-izmir",
+    "province_slug": "izmir",
+    "district_slug": "kinik"
+  },
+  {
+    "url": "https://www.nufusune.com/kiraz-ilce-nufusu-izmir",
+    "province_slug": "izmir",
+    "district_slug": "kiraz"
+  },
+  {
+    "url": "https://www.nufusune.com/konak-ilce-nufusu-izmir",
+    "province_slug": "izmir",
+    "district_slug": "konak"
+  },
+  {
+    "url": "https://www.nufusune.com/menderes-ilce-nufusu-izmir",
+    "province_slug": "izmir",
+    "district_slug": "menderes"
+  },
+  {
+    "url": "https://www.nufusune.com/menemen-ilce-nufusu-izmir",
+    "province_slug": "izmir",
+    "district_slug": "menemen"
+  },
+  {
+    "url": "https://www.nufusune.com/narlidere-ilce-nufusu-izmir",
+    "province_slug": "izmir",
+    "district_slug": "narlidere"
+  },
+  {
+    "url": "https://www.nufusune.com/odemis-ilce-nufusu-izmir",
+    "province_slug": "izmir",
+    "district_slug": "odemis"
+  },
+  {
+    "url": "https://www.nufusune.com/seferihisar-ilce-nufusu-izmir",
+    "province_slug": "izmir",
+    "district_slug": "seferihisar"
+  },
+  {
+    "url": "https://www.nufusune.com/selcuk-ilce-nufusu-izmir",
+    "province_slug": "izmir",
+    "district_slug": "selcuk"
+  },
+  {
+    "url": "https://www.nufusune.com/tire-ilce-nufusu-izmir",
+    "province_slug": "izmir",
+    "district_slug": "tire"
+  },
+  {
+    "url": "https://www.nufusune.com/torbali-ilce-nufusu-izmir",
+    "province_slug": "izmir",
+    "district_slug": "torbali"
+  },
+  {
+    "url": "https://www.nufusune.com/urla-ilce-nufusu-izmir",
+    "province_slug": "izmir",
+    "district_slug": "urla"
+  },
+  {
+    "url": "https://www.nufusune.com/afsin-ilce-nufusu-kahramanmaras",
+    "province_slug": "kahramanmaras",
+    "district_slug": "afsin"
+  },
+  {
+    "url": "https://www.nufusune.com/andirin-ilce-nufusu-kahramanmaras",
+    "province_slug": "kahramanmaras",
+    "district_slug": "andirin"
+  },
+  {
+    "url": "https://www.nufusune.com/caglayancerit-ilce-nufusu-kahramanmaras",
+    "province_slug": "kahramanmaras",
+    "district_slug": "caglayancerit"
+  },
+  {
+    "url": "https://www.nufusune.com/dulkadiroglu-ilce-nufusu-kahramanmaras",
+    "province_slug": "kahramanmaras",
+    "district_slug": "dulkadiroglu"
+  },
+  {
+    "url": "https://www.nufusune.com/ekinozu-ilce-nufusu-kahramanmaras",
+    "province_slug": "kahramanmaras",
+    "district_slug": "ekinozu"
+  },
+  {
+    "url": "https://www.nufusune.com/elbistan-ilce-nufusu-kahramanmaras",
+    "province_slug": "kahramanmaras",
+    "district_slug": "elbistan"
+  },
+  {
+    "url": "https://www.nufusune.com/goksun-ilce-nufusu-kahramanmaras",
+    "province_slug": "kahramanmaras",
+    "district_slug": "goksun"
+  },
+  {
+    "url": "https://www.nufusune.com/nurhak-ilce-nufusu-kahramanmaras",
+    "province_slug": "kahramanmaras",
+    "district_slug": "nurhak"
+  },
+  {
+    "url": "https://www.nufusune.com/onikisubat-ilce-nufusu-kahramanmaras",
+    "province_slug": "kahramanmaras",
+    "district_slug": "onikisubat"
+  },
+  {
+    "url": "https://www.nufusune.com/pazarcik-ilce-nufusu-kahramanmaras",
+    "province_slug": "kahramanmaras",
+    "district_slug": "pazarcik"
+  },
+  {
+    "url": "https://www.nufusune.com/turkoglu-ilce-nufusu-kahramanmaras",
+    "province_slug": "kahramanmaras",
+    "district_slug": "turkoglu"
+  },
+  {
+    "url": "https://www.nufusune.com/eflani-ilce-nufusu-karabuk",
+    "province_slug": "karabuk",
+    "district_slug": "eflani"
+  },
+  {
+    "url": "https://www.nufusune.com/eskipazar-ilce-nufusu-karabuk",
+    "province_slug": "karabuk",
+    "district_slug": "eskipazar"
+  },
+  {
+    "url": "https://www.nufusune.com/merkez-ilce-nufusu-karabuk",
+    "province_slug": "karabuk",
+    "district_slug": "merkez"
+  },
+  {
+    "url": "https://www.nufusune.com/ovacik-ilce-nufusu-karabuk",
+    "province_slug": "karabuk",
+    "district_slug": "ovacik"
+  },
+  {
+    "url": "https://www.nufusune.com/safranbolu-ilce-nufusu-karabuk",
+    "province_slug": "karabuk",
+    "district_slug": "safranbolu"
+  },
+  {
+    "url": "https://www.nufusune.com/yenice-ilce-nufusu-karabuk",
+    "province_slug": "karabuk",
+    "district_slug": "yenice"
+  },
+  {
+    "url": "https://www.nufusune.com/ayranci-ilce-nufusu-karaman",
+    "province_slug": "karaman",
+    "district_slug": "ayranci"
+  },
+  {
+    "url": "https://www.nufusune.com/basyayla-ilce-nufusu-karaman",
+    "province_slug": "karaman",
+    "district_slug": "basyayla"
+  },
+  {
+    "url": "https://www.nufusune.com/ermenek-ilce-nufusu-karaman",
+    "province_slug": "karaman",
+    "district_slug": "ermenek"
+  },
+  {
+    "url": "https://www.nufusune.com/kazimkarabekir-ilce-nufusu-karaman",
+    "province_slug": "karaman",
+    "district_slug": "kazimkarabekir"
+  },
+  {
+    "url": "https://www.nufusune.com/merkez-ilce-nufusu-karaman",
+    "province_slug": "karaman",
+    "district_slug": "merkez"
+  },
+  {
+    "url": "https://www.nufusune.com/sariveliler-ilce-nufusu-karaman",
+    "province_slug": "karaman",
+    "district_slug": "sariveliler"
+  },
+  {
+    "url": "https://www.nufusune.com/akyaka-ilce-nufusu-kars",
+    "province_slug": "kars",
+    "district_slug": "akyaka"
+  },
+  {
+    "url": "https://www.nufusune.com/arpacay-ilce-nufusu-kars",
+    "province_slug": "kars",
+    "district_slug": "arpacay"
+  },
+  {
+    "url": "https://www.nufusune.com/digor-ilce-nufusu-kars",
+    "province_slug": "kars",
+    "district_slug": "digor"
+  },
+  {
+    "url": "https://www.nufusune.com/kagizman-ilce-nufusu-kars",
+    "province_slug": "kars",
+    "district_slug": "kagizman"
+  },
+  {
+    "url": "https://www.nufusune.com/merkez-ilce-nufusu-kars",
+    "province_slug": "kars",
+    "district_slug": "merkez"
+  },
+  {
+    "url": "https://www.nufusune.com/sarikamis-ilce-nufusu-kars",
+    "province_slug": "kars",
+    "district_slug": "sarikamis"
+  },
+  {
+    "url": "https://www.nufusune.com/selim-ilce-nufusu-kars",
+    "province_slug": "kars",
+    "district_slug": "selim"
+  },
+  {
+    "url": "https://www.nufusune.com/susuz-ilce-nufusu-kars",
+    "province_slug": "kars",
+    "district_slug": "susuz"
+  },
+  {
+    "url": "https://www.nufusune.com/abana-ilce-nufusu-kastamonu",
+    "province_slug": "kastamonu",
+    "district_slug": "abana"
+  },
+  {
+    "url": "https://www.nufusune.com/agli-ilce-nufusu-kastamonu",
+    "province_slug": "kastamonu",
+    "district_slug": "agli"
+  },
+  {
+    "url": "https://www.nufusune.com/arac-ilce-nufusu-kastamonu",
+    "province_slug": "kastamonu",
+    "district_slug": "arac"
+  },
+  {
+    "url": "https://www.nufusune.com/azdavay-ilce-nufusu-kastamonu",
+    "province_slug": "kastamonu",
+    "district_slug": "azdavay"
+  },
+  {
+    "url": "https://www.nufusune.com/bozkurt-ilce-nufusu-kastamonu",
+    "province_slug": "kastamonu",
+    "district_slug": "bozkurt"
+  },
+  {
+    "url": "https://www.nufusune.com/catalzeytin-ilce-nufusu-kastamonu",
+    "province_slug": "kastamonu",
+    "district_slug": "catalzeytin"
+  },
+  {
+    "url": "https://www.nufusune.com/cide-ilce-nufusu-kastamonu",
+    "province_slug": "kastamonu",
+    "district_slug": "cide"
+  },
+  {
+    "url": "https://www.nufusune.com/daday-ilce-nufusu-kastamonu",
+    "province_slug": "kastamonu",
+    "district_slug": "daday"
+  },
+  {
+    "url": "https://www.nufusune.com/devrekani-ilce-nufusu-kastamonu",
+    "province_slug": "kastamonu",
+    "district_slug": "devrekani"
+  },
+  {
+    "url": "https://www.nufusune.com/doganyurt-ilce-nufusu-kastamonu",
+    "province_slug": "kastamonu",
+    "district_slug": "doganyurt"
+  },
+  {
+    "url": "https://www.nufusune.com/hanonu-ilce-nufusu-kastamonu",
+    "province_slug": "kastamonu",
+    "district_slug": "hanonu"
+  },
+  {
+    "url": "https://www.nufusune.com/ihsangazi-ilce-nufusu-kastamonu",
+    "province_slug": "kastamonu",
+    "district_slug": "ihsangazi"
+  },
+  {
+    "url": "https://www.nufusune.com/inebolu-ilce-nufusu-kastamonu",
+    "province_slug": "kastamonu",
+    "district_slug": "inebolu"
+  },
+  {
+    "url": "https://www.nufusune.com/kure-ilce-nufusu-kastamonu",
+    "province_slug": "kastamonu",
+    "district_slug": "kure"
+  },
+  {
+    "url": "https://www.nufusune.com/merkez-ilce-nufusu-kastamonu",
+    "province_slug": "kastamonu",
+    "district_slug": "merkez"
+  },
+  {
+    "url": "https://www.nufusune.com/pinarbasi-ilce-nufusu-kastamonu",
+    "province_slug": "kastamonu",
+    "district_slug": "pinarbasi"
+  },
+  {
+    "url": "https://www.nufusune.com/senpazar-ilce-nufusu-kastamonu",
+    "province_slug": "kastamonu",
+    "district_slug": "senpazar"
+  },
+  {
+    "url": "https://www.nufusune.com/seydiler-ilce-nufusu-kastamonu",
+    "province_slug": "kastamonu",
+    "district_slug": "seydiler"
+  },
+  {
+    "url": "https://www.nufusune.com/taskopru-ilce-nufusu-kastamonu",
+    "province_slug": "kastamonu",
+    "district_slug": "taskopru"
+  },
+  {
+    "url": "https://www.nufusune.com/tosya-ilce-nufusu-kastamonu",
+    "province_slug": "kastamonu",
+    "district_slug": "tosya"
+  },
+  {
+    "url": "https://www.nufusune.com/akkisla-ilce-nufusu-kayseri",
+    "province_slug": "kayseri",
+    "district_slug": "akkisla"
+  },
+  {
+    "url": "https://www.nufusune.com/bunyan-ilce-nufusu-kayseri",
+    "province_slug": "kayseri",
+    "district_slug": "bunyan"
+  },
+  {
+    "url": "https://www.nufusune.com/develi-ilce-nufusu-kayseri",
+    "province_slug": "kayseri",
+    "district_slug": "develi"
+  },
+  {
+    "url": "https://www.nufusune.com/felahiye-ilce-nufusu-kayseri",
+    "province_slug": "kayseri",
+    "district_slug": "felahiye"
+  },
+  {
+    "url": "https://www.nufusune.com/hacilar-ilce-nufusu-kayseri",
+    "province_slug": "kayseri",
+    "district_slug": "hacilar"
+  },
+  {
+    "url": "https://www.nufusune.com/incesu-ilce-nufusu-kayseri",
+    "province_slug": "kayseri",
+    "district_slug": "incesu"
+  },
+  {
+    "url": "https://www.nufusune.com/kocasinan-ilce-nufusu-kayseri",
+    "province_slug": "kayseri",
+    "district_slug": "kocasinan"
+  },
+  {
+    "url": "https://www.nufusune.com/melikgazi-ilce-nufusu-kayseri",
+    "province_slug": "kayseri",
+    "district_slug": "melikgazi"
+  },
+  {
+    "url": "https://www.nufusune.com/ozvatan-ilce-nufusu-kayseri",
+    "province_slug": "kayseri",
+    "district_slug": "ozvatan"
+  },
+  {
+    "url": "https://www.nufusune.com/pinarbasi-ilce-nufusu-kayseri",
+    "province_slug": "kayseri",
+    "district_slug": "pinarbasi"
+  },
+  {
+    "url": "https://www.nufusune.com/sarioglan-ilce-nufusu-kayseri",
+    "province_slug": "kayseri",
+    "district_slug": "sarioglan"
+  },
+  {
+    "url": "https://www.nufusune.com/sariz-ilce-nufusu-kayseri",
+    "province_slug": "kayseri",
+    "district_slug": "sariz"
+  },
+  {
+    "url": "https://www.nufusune.com/talas-ilce-nufusu-kayseri",
+    "province_slug": "kayseri",
+    "district_slug": "talas"
+  },
+  {
+    "url": "https://www.nufusune.com/tomarza-ilce-nufusu-kayseri",
+    "province_slug": "kayseri",
+    "district_slug": "tomarza"
+  },
+  {
+    "url": "https://www.nufusune.com/yahyali-ilce-nufusu-kayseri",
+    "province_slug": "kayseri",
+    "district_slug": "yahyali"
+  },
+  {
+    "url": "https://www.nufusune.com/yesilhisar-ilce-nufusu-kayseri",
+    "province_slug": "kayseri",
+    "district_slug": "yesilhisar"
+  },
+  {
+    "url": "https://www.nufusune.com/elbeyli-ilce-nufusu-kilis",
+    "province_slug": "kilis",
+    "district_slug": "elbeyli"
+  },
+  {
+    "url": "https://www.nufusune.com/merkez-ilce-nufusu-kilis",
+    "province_slug": "kilis",
+    "district_slug": "merkez"
+  },
+  {
+    "url": "https://www.nufusune.com/musabeyli-ilce-nufusu-kilis",
+    "province_slug": "kilis",
+    "district_slug": "musabeyli"
+  },
+  {
+    "url": "https://www.nufusune.com/polateli-ilce-nufusu-kilis",
+    "province_slug": "kilis",
+    "district_slug": "polateli"
+  },
+  {
+    "url": "https://www.nufusune.com/bahsili-ilce-nufusu-kirikkale",
+    "province_slug": "kirikkale",
+    "district_slug": "bahsili"
+  },
+  {
+    "url": "https://www.nufusune.com/baliseyh-ilce-nufusu-kirikkale",
+    "province_slug": "kirikkale",
+    "district_slug": "baliseyh"
+  },
+  {
+    "url": "https://www.nufusune.com/celebi-ilce-nufusu-kirikkale",
+    "province_slug": "kirikkale",
+    "district_slug": "celebi"
+  },
+  {
+    "url": "https://www.nufusune.com/delice-ilce-nufusu-kirikkale",
+    "province_slug": "kirikkale",
+    "district_slug": "delice"
+  },
+  {
+    "url": "https://www.nufusune.com/karakecili-ilce-nufusu-kirikkale",
+    "province_slug": "kirikkale",
+    "district_slug": "karakecili"
+  },
+  {
+    "url": "https://www.nufusune.com/keskin-ilce-nufusu-kirikkale",
+    "province_slug": "kirikkale",
+    "district_slug": "keskin"
+  },
+  {
+    "url": "https://www.nufusune.com/merkez-ilce-nufusu-kirikkale",
+    "province_slug": "kirikkale",
+    "district_slug": "merkez"
+  },
+  {
+    "url": "https://www.nufusune.com/sulakyurt-ilce-nufusu-kirikkale",
+    "province_slug": "kirikkale",
+    "district_slug": "sulakyurt"
+  },
+  {
+    "url": "https://www.nufusune.com/yahsihan-ilce-nufusu-kirikkale",
+    "province_slug": "kirikkale",
+    "district_slug": "yahsihan"
+  },
+  {
+    "url": "https://www.nufusune.com/babaeski-ilce-nufusu-kirklareli",
+    "province_slug": "kirklareli",
+    "district_slug": "babaeski"
+  },
+  {
+    "url": "https://www.nufusune.com/demirkoy-ilce-nufusu-kirklareli",
+    "province_slug": "kirklareli",
+    "district_slug": "demirkoy"
+  },
+  {
+    "url": "https://www.nufusune.com/kofcaz-ilce-nufusu-kirklareli",
+    "province_slug": "kirklareli",
+    "district_slug": "kofcaz"
+  },
+  {
+    "url": "https://www.nufusune.com/luleburgaz-ilce-nufusu-kirklareli",
+    "province_slug": "kirklareli",
+    "district_slug": "luleburgaz"
+  },
+  {
+    "url": "https://www.nufusune.com/merkez-ilce-nufusu-kirklareli",
+    "province_slug": "kirklareli",
+    "district_slug": "merkez"
+  },
+  {
+    "url": "https://www.nufusune.com/pehlivankoy-ilce-nufusu-kirklareli",
+    "province_slug": "kirklareli",
+    "district_slug": "pehlivankoy"
+  },
+  {
+    "url": "https://www.nufusune.com/pinarhisar-ilce-nufusu-kirklareli",
+    "province_slug": "kirklareli",
+    "district_slug": "pinarhisar"
+  },
+  {
+    "url": "https://www.nufusune.com/vize-ilce-nufusu-kirklareli",
+    "province_slug": "kirklareli",
+    "district_slug": "vize"
+  },
+  {
+    "url": "https://www.nufusune.com/akcakent-ilce-nufusu-kirsehir",
+    "province_slug": "kirsehir",
+    "district_slug": "akcakent"
+  },
+  {
+    "url": "https://www.nufusune.com/akpinar-ilce-nufusu-kirsehir",
+    "province_slug": "kirsehir",
+    "district_slug": "akpinar"
+  },
+  {
+    "url": "https://www.nufusune.com/boztepe-ilce-nufusu-kirsehir",
+    "province_slug": "kirsehir",
+    "district_slug": "boztepe"
+  },
+  {
+    "url": "https://www.nufusune.com/cicekdagi-ilce-nufusu-kirsehir",
+    "province_slug": "kirsehir",
+    "district_slug": "cicekdagi"
+  },
+  {
+    "url": "https://www.nufusune.com/kaman-ilce-nufusu-kirsehir",
+    "province_slug": "kirsehir",
+    "district_slug": "kaman"
+  },
+  {
+    "url": "https://www.nufusune.com/merkez-ilce-nufusu-kirsehir",
+    "province_slug": "kirsehir",
+    "district_slug": "merkez"
+  },
+  {
+    "url": "https://www.nufusune.com/mucur-ilce-nufusu-kirsehir",
+    "province_slug": "kirsehir",
+    "district_slug": "mucur"
+  },
+  {
+    "url": "https://www.nufusune.com/basiskele-ilce-nufusu-kocaeli",
+    "province_slug": "kocaeli",
+    "district_slug": "basiskele"
+  },
+  {
+    "url": "https://www.nufusune.com/cayirova-ilce-nufusu-kocaeli",
+    "province_slug": "kocaeli",
+    "district_slug": "cayirova"
+  },
+  {
+    "url": "https://www.nufusune.com/darica-ilce-nufusu-kocaeli",
+    "province_slug": "kocaeli",
+    "district_slug": "darica"
+  },
+  {
+    "url": "https://www.nufusune.com/derince-ilce-nufusu-kocaeli",
+    "province_slug": "kocaeli",
+    "district_slug": "derince"
+  },
+  {
+    "url": "https://www.nufusune.com/dilovasi-ilce-nufusu-kocaeli",
+    "province_slug": "kocaeli",
+    "district_slug": "dilovasi"
+  },
+  {
+    "url": "https://www.nufusune.com/gebze-ilce-nufusu-kocaeli",
+    "province_slug": "kocaeli",
+    "district_slug": "gebze"
+  },
+  {
+    "url": "https://www.nufusune.com/golcuk-ilce-nufusu-kocaeli",
+    "province_slug": "kocaeli",
+    "district_slug": "golcuk"
+  },
+  {
+    "url": "https://www.nufusune.com/izmit-ilce-nufusu-kocaeli",
+    "province_slug": "kocaeli",
+    "district_slug": "izmit"
+  },
+  {
+    "url": "https://www.nufusune.com/kandira-ilce-nufusu-kocaeli",
+    "province_slug": "kocaeli",
+    "district_slug": "kandira"
+  },
+  {
+    "url": "https://www.nufusune.com/karamursel-ilce-nufusu-kocaeli",
+    "province_slug": "kocaeli",
+    "district_slug": "karamursel"
+  },
+  {
+    "url": "https://www.nufusune.com/kartepe-ilce-nufusu-kocaeli",
+    "province_slug": "kocaeli",
+    "district_slug": "kartepe"
+  },
+  {
+    "url": "https://www.nufusune.com/korfez-ilce-nufusu-kocaeli",
+    "province_slug": "kocaeli",
+    "district_slug": "korfez"
+  },
+  {
+    "url": "https://www.nufusune.com/ahirli-ilce-nufusu-konya",
+    "province_slug": "konya",
+    "district_slug": "ahirli"
+  },
+  {
+    "url": "https://www.nufusune.com/akoren-ilce-nufusu-konya",
+    "province_slug": "konya",
+    "district_slug": "akoren"
+  },
+  {
+    "url": "https://www.nufusune.com/aksehir-ilce-nufusu-konya",
+    "province_slug": "konya",
+    "district_slug": "aksehir"
+  },
+  {
+    "url": "https://www.nufusune.com/altinekin-ilce-nufusu-konya",
+    "province_slug": "konya",
+    "district_slug": "altinekin"
+  },
+  {
+    "url": "https://www.nufusune.com/beysehir-ilce-nufusu-konya",
+    "province_slug": "konya",
+    "district_slug": "beysehir"
+  },
+  {
+    "url": "https://www.nufusune.com/bozkir-ilce-nufusu-konya",
+    "province_slug": "konya",
+    "district_slug": "bozkir"
+  },
+  {
+    "url": "https://www.nufusune.com/celtik-ilce-nufusu-konya",
+    "province_slug": "konya",
+    "district_slug": "celtik"
+  },
+  {
+    "url": "https://www.nufusune.com/cihanbeyli-ilce-nufusu-konya",
+    "province_slug": "konya",
+    "district_slug": "cihanbeyli"
+  },
+  {
+    "url": "https://www.nufusune.com/cumra-ilce-nufusu-konya",
+    "province_slug": "konya",
+    "district_slug": "cumra"
+  },
+  {
+    "url": "https://www.nufusune.com/derbent-ilce-nufusu-konya",
+    "province_slug": "konya",
+    "district_slug": "derbent"
+  },
+  {
+    "url": "https://www.nufusune.com/derebucak-ilce-nufusu-konya",
+    "province_slug": "konya",
+    "district_slug": "derebucak"
+  },
+  {
+    "url": "https://www.nufusune.com/doganhisar-ilce-nufusu-konya",
+    "province_slug": "konya",
+    "district_slug": "doganhisar"
+  },
+  {
+    "url": "https://www.nufusune.com/emirgazi-ilce-nufusu-konya",
+    "province_slug": "konya",
+    "district_slug": "emirgazi"
+  },
+  {
+    "url": "https://www.nufusune.com/eregli-ilce-nufusu-konya",
+    "province_slug": "konya",
+    "district_slug": "eregli"
+  },
+  {
+    "url": "https://www.nufusune.com/guneysinir-ilce-nufusu-konya",
+    "province_slug": "konya",
+    "district_slug": "guneysinir"
+  },
+  {
+    "url": "https://www.nufusune.com/hadim-ilce-nufusu-konya",
+    "province_slug": "konya",
+    "district_slug": "hadim"
+  },
+  {
+    "url": "https://www.nufusune.com/halkapinar-ilce-nufusu-konya",
+    "province_slug": "konya",
+    "district_slug": "halkapinar"
+  },
+  {
+    "url": "https://www.nufusune.com/huyuk-ilce-nufusu-konya",
+    "province_slug": "konya",
+    "district_slug": "huyuk"
+  },
+  {
+    "url": "https://www.nufusune.com/ilgin-ilce-nufusu-konya",
+    "province_slug": "konya",
+    "district_slug": "ilgin"
+  },
+  {
+    "url": "https://www.nufusune.com/kadinhani-ilce-nufusu-konya",
+    "province_slug": "konya",
+    "district_slug": "kadinhani"
+  },
+  {
+    "url": "https://www.nufusune.com/karapinar-ilce-nufusu-konya",
+    "province_slug": "konya",
+    "district_slug": "karapinar"
+  },
+  {
+    "url": "https://www.nufusune.com/karatay-ilce-nufusu-konya",
+    "province_slug": "konya",
+    "district_slug": "karatay"
+  },
+  {
+    "url": "https://www.nufusune.com/kulu-ilce-nufusu-konya",
+    "province_slug": "konya",
+    "district_slug": "kulu"
+  },
+  {
+    "url": "https://www.nufusune.com/meram-ilce-nufusu-konya",
+    "province_slug": "konya",
+    "district_slug": "meram"
+  },
+  {
+    "url": "https://www.nufusune.com/sarayonu-ilce-nufusu-konya",
+    "province_slug": "konya",
+    "district_slug": "sarayonu"
+  },
+  {
+    "url": "https://www.nufusune.com/selcuklu-ilce-nufusu-konya",
+    "province_slug": "konya",
+    "district_slug": "selcuklu"
+  },
+  {
+    "url": "https://www.nufusune.com/seydisehir-ilce-nufusu-konya",
+    "province_slug": "konya",
+    "district_slug": "seydisehir"
+  },
+  {
+    "url": "https://www.nufusune.com/taskent-ilce-nufusu-konya",
+    "province_slug": "konya",
+    "district_slug": "taskent"
+  },
+  {
+    "url": "https://www.nufusune.com/tuzlukcu-ilce-nufusu-konya",
+    "province_slug": "konya",
+    "district_slug": "tuzlukcu"
+  },
+  {
+    "url": "https://www.nufusune.com/yalihuyuk-ilce-nufusu-konya",
+    "province_slug": "konya",
+    "district_slug": "yalihuyuk"
+  },
+  {
+    "url": "https://www.nufusune.com/yunak-ilce-nufusu-konya",
+    "province_slug": "konya",
+    "district_slug": "yunak"
+  },
+  {
+    "url": "https://www.nufusune.com/altintas-ilce-nufusu-kutahya",
+    "province_slug": "kutahya",
+    "district_slug": "altintas"
+  },
+  {
+    "url": "https://www.nufusune.com/aslanapa-ilce-nufusu-kutahya",
+    "province_slug": "kutahya",
+    "district_slug": "aslanapa"
+  },
+  {
+    "url": "https://www.nufusune.com/cavdarhisar-ilce-nufusu-kutahya",
+    "province_slug": "kutahya",
+    "district_slug": "cavdarhisar"
+  },
+  {
+    "url": "https://www.nufusune.com/domanic-ilce-nufusu-kutahya",
+    "province_slug": "kutahya",
+    "district_slug": "domanic"
+  },
+  {
+    "url": "https://www.nufusune.com/dumlupinar-ilce-nufusu-kutahya",
+    "province_slug": "kutahya",
+    "district_slug": "dumlupinar"
+  },
+  {
+    "url": "https://www.nufusune.com/emet-ilce-nufusu-kutahya",
+    "province_slug": "kutahya",
+    "district_slug": "emet"
+  },
+  {
+    "url": "https://www.nufusune.com/gediz-ilce-nufusu-kutahya",
+    "province_slug": "kutahya",
+    "district_slug": "gediz"
+  },
+  {
+    "url": "https://www.nufusune.com/hisarcik-ilce-nufusu-kutahya",
+    "province_slug": "kutahya",
+    "district_slug": "hisarcik"
+  },
+  {
+    "url": "https://www.nufusune.com/merkez-ilce-nufusu-kutahya",
+    "province_slug": "kutahya",
+    "district_slug": "merkez"
+  },
+  {
+    "url": "https://www.nufusune.com/pazarlar-ilce-nufusu-kutahya",
+    "province_slug": "kutahya",
+    "district_slug": "pazarlar"
+  },
+  {
+    "url": "https://www.nufusune.com/saphane-ilce-nufusu-kutahya",
+    "province_slug": "kutahya",
+    "district_slug": "saphane"
+  },
+  {
+    "url": "https://www.nufusune.com/simav-ilce-nufusu-kutahya",
+    "province_slug": "kutahya",
+    "district_slug": "simav"
+  },
+  {
+    "url": "https://www.nufusune.com/tavsanli-ilce-nufusu-kutahya",
+    "province_slug": "kutahya",
+    "district_slug": "tavsanli"
+  },
+  {
+    "url": "https://www.nufusune.com/akcadag-ilce-nufusu-malatya",
+    "province_slug": "malatya",
+    "district_slug": "akcadag"
+  },
+  {
+    "url": "https://www.nufusune.com/arapgir-ilce-nufusu-malatya",
+    "province_slug": "malatya",
+    "district_slug": "arapgir"
+  },
+  {
+    "url": "https://www.nufusune.com/arguvan-ilce-nufusu-malatya",
+    "province_slug": "malatya",
+    "district_slug": "arguvan"
+  },
+  {
+    "url": "https://www.nufusune.com/battalgazi-ilce-nufusu-malatya",
+    "province_slug": "malatya",
+    "district_slug": "battalgazi"
+  },
+  {
+    "url": "https://www.nufusune.com/darende-ilce-nufusu-malatya",
+    "province_slug": "malatya",
+    "district_slug": "darende"
+  },
+  {
+    "url": "https://www.nufusune.com/dogansehir-ilce-nufusu-malatya",
+    "province_slug": "malatya",
+    "district_slug": "dogansehir"
+  },
+  {
+    "url": "https://www.nufusune.com/doganyol-ilce-nufusu-malatya",
+    "province_slug": "malatya",
+    "district_slug": "doganyol"
+  },
+  {
+    "url": "https://www.nufusune.com/hekimhan-ilce-nufusu-malatya",
+    "province_slug": "malatya",
+    "district_slug": "hekimhan"
+  },
+  {
+    "url": "https://www.nufusune.com/kale-ilce-nufusu-malatya",
+    "province_slug": "malatya",
+    "district_slug": "kale"
+  },
+  {
+    "url": "https://www.nufusune.com/kuluncak-ilce-nufusu-malatya",
+    "province_slug": "malatya",
+    "district_slug": "kuluncak"
+  },
+  {
+    "url": "https://www.nufusune.com/puturge-ilce-nufusu-malatya",
+    "province_slug": "malatya",
+    "district_slug": "puturge"
+  },
+  {
+    "url": "https://www.nufusune.com/yazihan-ilce-nufusu-malatya",
+    "province_slug": "malatya",
+    "district_slug": "yazihan"
+  },
+  {
+    "url": "https://www.nufusune.com/yesilyurt-ilce-nufusu-malatya",
+    "province_slug": "malatya",
+    "district_slug": "yesilyurt"
+  },
+  {
+    "url": "https://www.nufusune.com/ahmetli-ilce-nufusu-manisa",
+    "province_slug": "manisa",
+    "district_slug": "ahmetli"
+  },
+  {
+    "url": "https://www.nufusune.com/akhisar-ilce-nufusu-manisa",
+    "province_slug": "manisa",
+    "district_slug": "akhisar"
+  },
+  {
+    "url": "https://www.nufusune.com/alasehir-ilce-nufusu-manisa",
+    "province_slug": "manisa",
+    "district_slug": "alasehir"
+  },
+  {
+    "url": "https://www.nufusune.com/demirci-ilce-nufusu-manisa",
+    "province_slug": "manisa",
+    "district_slug": "demirci"
+  },
+  {
+    "url": "https://www.nufusune.com/golmarmara-ilce-nufusu-manisa",
+    "province_slug": "manisa",
+    "district_slug": "golmarmara"
+  },
+  {
+    "url": "https://www.nufusune.com/gordes-ilce-nufusu-manisa",
+    "province_slug": "manisa",
+    "district_slug": "gordes"
+  },
+  {
+    "url": "https://www.nufusune.com/kirkagac-ilce-nufusu-manisa",
+    "province_slug": "manisa",
+    "district_slug": "kirkagac"
+  },
+  {
+    "url": "https://www.nufusune.com/koprubasi-ilce-nufusu-manisa",
+    "province_slug": "manisa",
+    "district_slug": "koprubasi"
+  },
+  {
+    "url": "https://www.nufusune.com/kula-ilce-nufusu-manisa",
+    "province_slug": "manisa",
+    "district_slug": "kula"
+  },
+  {
+    "url": "https://www.nufusune.com/salihli-ilce-nufusu-manisa",
+    "province_slug": "manisa",
+    "district_slug": "salihli"
+  },
+  {
+    "url": "https://www.nufusune.com/sarigol-ilce-nufusu-manisa",
+    "province_slug": "manisa",
+    "district_slug": "sarigol"
+  },
+  {
+    "url": "https://www.nufusune.com/saruhanli-ilce-nufusu-manisa",
+    "province_slug": "manisa",
+    "district_slug": "saruhanli"
+  },
+  {
+    "url": "https://www.nufusune.com/sehzadeler-ilce-nufusu-manisa",
+    "province_slug": "manisa",
+    "district_slug": "sehzadeler"
+  },
+  {
+    "url": "https://www.nufusune.com/selendi-ilce-nufusu-manisa",
+    "province_slug": "manisa",
+    "district_slug": "selendi"
+  },
+  {
+    "url": "https://www.nufusune.com/soma-ilce-nufusu-manisa",
+    "province_slug": "manisa",
+    "district_slug": "soma"
+  },
+  {
+    "url": "https://www.nufusune.com/turgutlu-ilce-nufusu-manisa",
+    "province_slug": "manisa",
+    "district_slug": "turgutlu"
+  },
+  {
+    "url": "https://www.nufusune.com/yunusemre-ilce-nufusu-manisa",
+    "province_slug": "manisa",
+    "district_slug": "yunusemre"
+  },
+  {
+    "url": "https://www.nufusune.com/artuklu-ilce-nufusu-mardin",
+    "province_slug": "mardin",
+    "district_slug": "artuklu"
+  },
+  {
+    "url": "https://www.nufusune.com/dargecit-ilce-nufusu-mardin",
+    "province_slug": "mardin",
+    "district_slug": "dargecit"
+  },
+  {
+    "url": "https://www.nufusune.com/derik-ilce-nufusu-mardin",
+    "province_slug": "mardin",
+    "district_slug": "derik"
+  },
+  {
+    "url": "https://www.nufusune.com/kiziltepe-ilce-nufusu-mardin",
+    "province_slug": "mardin",
+    "district_slug": "kiziltepe"
+  },
+  {
+    "url": "https://www.nufusune.com/mazidagi-ilce-nufusu-mardin",
+    "province_slug": "mardin",
+    "district_slug": "mazidagi"
+  },
+  {
+    "url": "https://www.nufusune.com/midyat-ilce-nufusu-mardin",
+    "province_slug": "mardin",
+    "district_slug": "midyat"
+  },
+  {
+    "url": "https://www.nufusune.com/nusaybin-ilce-nufusu-mardin",
+    "province_slug": "mardin",
+    "district_slug": "nusaybin"
+  },
+  {
+    "url": "https://www.nufusune.com/omerli-ilce-nufusu-mardin",
+    "province_slug": "mardin",
+    "district_slug": "omerli"
+  },
+  {
+    "url": "https://www.nufusune.com/savur-ilce-nufusu-mardin",
+    "province_slug": "mardin",
+    "district_slug": "savur"
+  },
+  {
+    "url": "https://www.nufusune.com/yesilli-ilce-nufusu-mardin",
+    "province_slug": "mardin",
+    "district_slug": "yesilli"
+  },
+  {
+    "url": "https://www.nufusune.com/akdeniz-ilce-nufusu-mersin",
+    "province_slug": "mersin",
+    "district_slug": "akdeniz"
+  },
+  {
+    "url": "https://www.nufusune.com/anamur-ilce-nufusu-mersin",
+    "province_slug": "mersin",
+    "district_slug": "anamur"
+  },
+  {
+    "url": "https://www.nufusune.com/aydincik-ilce-nufusu-mersin",
+    "province_slug": "mersin",
+    "district_slug": "aydincik"
+  },
+  {
+    "url": "https://www.nufusune.com/bozyazi-ilce-nufusu-mersin",
+    "province_slug": "mersin",
+    "district_slug": "bozyazi"
+  },
+  {
+    "url": "https://www.nufusune.com/camliyayla-ilce-nufusu-mersin",
+    "province_slug": "mersin",
+    "district_slug": "camliyayla"
+  },
+  {
+    "url": "https://www.nufusune.com/erdemli-ilce-nufusu-mersin",
+    "province_slug": "mersin",
+    "district_slug": "erdemli"
+  },
+  {
+    "url": "https://www.nufusune.com/gulnar-ilce-nufusu-mersin",
+    "province_slug": "mersin",
+    "district_slug": "gulnar"
+  },
+  {
+    "url": "https://www.nufusune.com/mezitli-ilce-nufusu-mersin",
+    "province_slug": "mersin",
+    "district_slug": "mezitli"
+  },
+  {
+    "url": "https://www.nufusune.com/mut-ilce-nufusu-mersin",
+    "province_slug": "mersin",
+    "district_slug": "mut"
+  },
+  {
+    "url": "https://www.nufusune.com/silifke-ilce-nufusu-mersin",
+    "province_slug": "mersin",
+    "district_slug": "silifke"
+  },
+  {
+    "url": "https://www.nufusune.com/tarsus-ilce-nufusu-mersin",
+    "province_slug": "mersin",
+    "district_slug": "tarsus"
+  },
+  {
+    "url": "https://www.nufusune.com/toroslar-ilce-nufusu-mersin",
+    "province_slug": "mersin",
+    "district_slug": "toroslar"
+  },
+  {
+    "url": "https://www.nufusune.com/yenisehir-ilce-nufusu-mersin",
+    "province_slug": "mersin",
+    "district_slug": "yenisehir"
+  },
+  {
+    "url": "https://www.nufusune.com/bodrum-ilce-nufusu-mugla",
+    "province_slug": "mugla",
+    "district_slug": "bodrum"
+  },
+  {
+    "url": "https://www.nufusune.com/dalaman-ilce-nufusu-mugla",
+    "province_slug": "mugla",
+    "district_slug": "dalaman"
+  },
+  {
+    "url": "https://www.nufusune.com/datca-ilce-nufusu-mugla",
+    "province_slug": "mugla",
+    "district_slug": "datca"
+  },
+  {
+    "url": "https://www.nufusune.com/fethiye-ilce-nufusu-mugla",
+    "province_slug": "mugla",
+    "district_slug": "fethiye"
+  },
+  {
+    "url": "https://www.nufusune.com/kavaklidere-ilce-nufusu-mugla",
+    "province_slug": "mugla",
+    "district_slug": "kavaklidere"
+  },
+  {
+    "url": "https://www.nufusune.com/koycegiz-ilce-nufusu-mugla",
+    "province_slug": "mugla",
+    "district_slug": "koycegiz"
+  },
+  {
+    "url": "https://www.nufusune.com/marmaris-ilce-nufusu-mugla",
+    "province_slug": "mugla",
+    "district_slug": "marmaris"
+  },
+  {
+    "url": "https://www.nufusune.com/mentese-ilce-nufusu-mugla",
+    "province_slug": "mugla",
+    "district_slug": "mentese"
+  },
+  {
+    "url": "https://www.nufusune.com/milas-ilce-nufusu-mugla",
+    "province_slug": "mugla",
+    "district_slug": "milas"
+  },
+  {
+    "url": "https://www.nufusune.com/ortaca-ilce-nufusu-mugla",
+    "province_slug": "mugla",
+    "district_slug": "ortaca"
+  },
+  {
+    "url": "https://www.nufusune.com/seydikemer-ilce-nufusu-mugla",
+    "province_slug": "mugla",
+    "district_slug": "seydikemer"
+  },
+  {
+    "url": "https://www.nufusune.com/ula-ilce-nufusu-mugla",
+    "province_slug": "mugla",
+    "district_slug": "ula"
+  },
+  {
+    "url": "https://www.nufusune.com/yatagan-ilce-nufusu-mugla",
+    "province_slug": "mugla",
+    "district_slug": "yatagan"
+  },
+  {
+    "url": "https://www.nufusune.com/bulanik-ilce-nufusu-mus",
+    "province_slug": "mus",
+    "district_slug": "bulanik"
+  },
+  {
+    "url": "https://www.nufusune.com/haskoy-ilce-nufusu-mus",
+    "province_slug": "mus",
+    "district_slug": "haskoy"
+  },
+  {
+    "url": "https://www.nufusune.com/korkut-ilce-nufusu-mus",
+    "province_slug": "mus",
+    "district_slug": "korkut"
+  },
+  {
+    "url": "https://www.nufusune.com/malazgirt-ilce-nufusu-mus",
+    "province_slug": "mus",
+    "district_slug": "malazgirt"
+  },
+  {
+    "url": "https://www.nufusune.com/merkez-ilce-nufusu-mus",
+    "province_slug": "mus",
+    "district_slug": "merkez"
+  },
+  {
+    "url": "https://www.nufusune.com/varto-ilce-nufusu-mus",
+    "province_slug": "mus",
+    "district_slug": "varto"
+  },
+  {
+    "url": "https://www.nufusune.com/acigol-ilce-nufusu-nevsehir",
+    "province_slug": "nevsehir",
+    "district_slug": "acigol"
+  },
+  {
+    "url": "https://www.nufusune.com/avanos-ilce-nufusu-nevsehir",
+    "province_slug": "nevsehir",
+    "district_slug": "avanos"
+  },
+  {
+    "url": "https://www.nufusune.com/derinkuyu-ilce-nufusu-nevsehir",
+    "province_slug": "nevsehir",
+    "district_slug": "derinkuyu"
+  },
+  {
+    "url": "https://www.nufusune.com/gulsehir-ilce-nufusu-nevsehir",
+    "province_slug": "nevsehir",
+    "district_slug": "gulsehir"
+  },
+  {
+    "url": "https://www.nufusune.com/hacibektas-ilce-nufusu-nevsehir",
+    "province_slug": "nevsehir",
+    "district_slug": "hacibektas"
+  },
+  {
+    "url": "https://www.nufusune.com/kozakli-ilce-nufusu-nevsehir",
+    "province_slug": "nevsehir",
+    "district_slug": "kozakli"
+  },
+  {
+    "url": "https://www.nufusune.com/merkez-ilce-nufusu-nevsehir",
+    "province_slug": "nevsehir",
+    "district_slug": "merkez"
+  },
+  {
+    "url": "https://www.nufusune.com/urgup-ilce-nufusu-nevsehir",
+    "province_slug": "nevsehir",
+    "district_slug": "urgup"
+  },
+  {
+    "url": "https://www.nufusune.com/altunhisar-ilce-nufusu-nigde",
+    "province_slug": "nigde",
+    "district_slug": "altunhisar"
+  },
+  {
+    "url": "https://www.nufusune.com/bor-ilce-nufusu-nigde",
+    "province_slug": "nigde",
+    "district_slug": "bor"
+  },
+  {
+    "url": "https://www.nufusune.com/camardi-ilce-nufusu-nigde",
+    "province_slug": "nigde",
+    "district_slug": "camardi"
+  },
+  {
+    "url": "https://www.nufusune.com/ciftlik-ilce-nufusu-nigde",
+    "province_slug": "nigde",
+    "district_slug": "ciftlik"
+  },
+  {
+    "url": "https://www.nufusune.com/merkez-ilce-nufusu-nigde",
+    "province_slug": "nigde",
+    "district_slug": "merkez"
+  },
+  {
+    "url": "https://www.nufusune.com/ulukisla-ilce-nufusu-nigde",
+    "province_slug": "nigde",
+    "district_slug": "ulukisla"
+  },
+  {
+    "url": "https://www.nufusune.com/akkus-ilce-nufusu-ordu",
+    "province_slug": "ordu",
+    "district_slug": "akkus"
+  },
+  {
+    "url": "https://www.nufusune.com/altinordu-ilce-nufusu-ordu",
+    "province_slug": "ordu",
+    "district_slug": "altinordu"
+  },
+  {
+    "url": "https://www.nufusune.com/aybasti-ilce-nufusu-ordu",
+    "province_slug": "ordu",
+    "district_slug": "aybasti"
+  },
+  {
+    "url": "https://www.nufusune.com/camas-ilce-nufusu-ordu",
+    "province_slug": "ordu",
+    "district_slug": "camas"
+  },
+  {
+    "url": "https://www.nufusune.com/catalpinar-ilce-nufusu-ordu",
+    "province_slug": "ordu",
+    "district_slug": "catalpinar"
+  },
+  {
+    "url": "https://www.nufusune.com/caybasi-ilce-nufusu-ordu",
+    "province_slug": "ordu",
+    "district_slug": "caybasi"
+  },
+  {
+    "url": "https://www.nufusune.com/fatsa-ilce-nufusu-ordu",
+    "province_slug": "ordu",
+    "district_slug": "fatsa"
+  },
+  {
+    "url": "https://www.nufusune.com/golkoy-ilce-nufusu-ordu",
+    "province_slug": "ordu",
+    "district_slug": "golkoy"
+  },
+  {
+    "url": "https://www.nufusune.com/gulyali-ilce-nufusu-ordu",
+    "province_slug": "ordu",
+    "district_slug": "gulyali"
+  },
+  {
+    "url": "https://www.nufusune.com/gurgentepe-ilce-nufusu-ordu",
+    "province_slug": "ordu",
+    "district_slug": "gurgentepe"
+  },
+  {
+    "url": "https://www.nufusune.com/ikizce-ilce-nufusu-ordu",
+    "province_slug": "ordu",
+    "district_slug": "ikizce"
+  },
+  {
+    "url": "https://www.nufusune.com/kabaduz-ilce-nufusu-ordu",
+    "province_slug": "ordu",
+    "district_slug": "kabaduz"
+  },
+  {
+    "url": "https://www.nufusune.com/kabatas-ilce-nufusu-ordu",
+    "province_slug": "ordu",
+    "district_slug": "kabatas"
+  },
+  {
+    "url": "https://www.nufusune.com/korgan-ilce-nufusu-ordu",
+    "province_slug": "ordu",
+    "district_slug": "korgan"
+  },
+  {
+    "url": "https://www.nufusune.com/kumru-ilce-nufusu-ordu",
+    "province_slug": "ordu",
+    "district_slug": "kumru"
+  },
+  {
+    "url": "https://www.nufusune.com/mesudiye-ilce-nufusu-ordu",
+    "province_slug": "ordu",
+    "district_slug": "mesudiye"
+  },
+  {
+    "url": "https://www.nufusune.com/persembe-ilce-nufusu-ordu",
+    "province_slug": "ordu",
+    "district_slug": "persembe"
+  },
+  {
+    "url": "https://www.nufusune.com/ulubey-ilce-nufusu-ordu",
+    "province_slug": "ordu",
+    "district_slug": "ulubey"
+  },
+  {
+    "url": "https://www.nufusune.com/unye-ilce-nufusu-ordu",
+    "province_slug": "ordu",
+    "district_slug": "unye"
+  },
+  {
+    "url": "https://www.nufusune.com/bahce-ilce-nufusu-osmaniye",
+    "province_slug": "osmaniye",
+    "district_slug": "bahce"
+  },
+  {
+    "url": "https://www.nufusune.com/duzici-ilce-nufusu-osmaniye",
+    "province_slug": "osmaniye",
+    "district_slug": "duzici"
+  },
+  {
+    "url": "https://www.nufusune.com/hasanbeyli-ilce-nufusu-osmaniye",
+    "province_slug": "osmaniye",
+    "district_slug": "hasanbeyli"
+  },
+  {
+    "url": "https://www.nufusune.com/kadirli-ilce-nufusu-osmaniye",
+    "province_slug": "osmaniye",
+    "district_slug": "kadirli"
+  },
+  {
+    "url": "https://www.nufusune.com/merkez-ilce-nufusu-osmaniye",
+    "province_slug": "osmaniye",
+    "district_slug": "merkez"
+  },
+  {
+    "url": "https://www.nufusune.com/sumbas-ilce-nufusu-osmaniye",
+    "province_slug": "osmaniye",
+    "district_slug": "sumbas"
+  },
+  {
+    "url": "https://www.nufusune.com/toprakkale-ilce-nufusu-osmaniye",
+    "province_slug": "osmaniye",
+    "district_slug": "toprakkale"
+  },
+  {
+    "url": "https://www.nufusune.com/ardesen-ilce-nufusu-rize",
+    "province_slug": "rize",
+    "district_slug": "ardesen"
+  },
+  {
+    "url": "https://www.nufusune.com/camlihemsin-ilce-nufusu-rize",
+    "province_slug": "rize",
+    "district_slug": "camlihemsin"
+  },
+  {
+    "url": "https://www.nufusune.com/cayeli-ilce-nufusu-rize",
+    "province_slug": "rize",
+    "district_slug": "cayeli"
+  },
+  {
+    "url": "https://www.nufusune.com/derepazari-ilce-nufusu-rize",
+    "province_slug": "rize",
+    "district_slug": "derepazari"
+  },
+  {
+    "url": "https://www.nufusune.com/findikli-ilce-nufusu-rize",
+    "province_slug": "rize",
+    "district_slug": "findikli"
+  },
+  {
+    "url": "https://www.nufusune.com/guneysu-ilce-nufusu-rize",
+    "province_slug": "rize",
+    "district_slug": "guneysu"
+  },
+  {
+    "url": "https://www.nufusune.com/hemsin-ilce-nufusu-rize",
+    "province_slug": "rize",
+    "district_slug": "hemsin"
+  },
+  {
+    "url": "https://www.nufusune.com/ikizdere-ilce-nufusu-rize",
+    "province_slug": "rize",
+    "district_slug": "ikizdere"
+  },
+  {
+    "url": "https://www.nufusune.com/iyidere-ilce-nufusu-rize",
+    "province_slug": "rize",
+    "district_slug": "iyidere"
+  },
+  {
+    "url": "https://www.nufusune.com/kalkandere-ilce-nufusu-rize",
+    "province_slug": "rize",
+    "district_slug": "kalkandere"
+  },
+  {
+    "url": "https://www.nufusune.com/merkez-ilce-nufusu-rize",
+    "province_slug": "rize",
+    "district_slug": "merkez"
+  },
+  {
+    "url": "https://www.nufusune.com/pazar-ilce-nufusu-rize",
+    "province_slug": "rize",
+    "district_slug": "pazar"
+  },
+  {
+    "url": "https://www.nufusune.com/adapazari-ilce-nufusu-sakarya",
+    "province_slug": "sakarya",
+    "district_slug": "adapazari"
+  },
+  {
+    "url": "https://www.nufusune.com/akyazi-ilce-nufusu-sakarya",
+    "province_slug": "sakarya",
+    "district_slug": "akyazi"
+  },
+  {
+    "url": "https://www.nufusune.com/arifiye-ilce-nufusu-sakarya",
+    "province_slug": "sakarya",
+    "district_slug": "arifiye"
+  },
+  {
+    "url": "https://www.nufusune.com/erenler-ilce-nufusu-sakarya",
+    "province_slug": "sakarya",
+    "district_slug": "erenler"
+  },
+  {
+    "url": "https://www.nufusune.com/ferizli-ilce-nufusu-sakarya",
+    "province_slug": "sakarya",
+    "district_slug": "ferizli"
+  },
+  {
+    "url": "https://www.nufusune.com/geyve-ilce-nufusu-sakarya",
+    "province_slug": "sakarya",
+    "district_slug": "geyve"
+  },
+  {
+    "url": "https://www.nufusune.com/hendek-ilce-nufusu-sakarya",
+    "province_slug": "sakarya",
+    "district_slug": "hendek"
+  },
+  {
+    "url": "https://www.nufusune.com/karapurcek-ilce-nufusu-sakarya",
+    "province_slug": "sakarya",
+    "district_slug": "karapurcek"
+  },
+  {
+    "url": "https://www.nufusune.com/karasu-ilce-nufusu-sakarya",
+    "province_slug": "sakarya",
+    "district_slug": "karasu"
+  },
+  {
+    "url": "https://www.nufusune.com/kaynarca-ilce-nufusu-sakarya",
+    "province_slug": "sakarya",
+    "district_slug": "kaynarca"
+  },
+  {
+    "url": "https://www.nufusune.com/kocaali-ilce-nufusu-sakarya",
+    "province_slug": "sakarya",
+    "district_slug": "kocaali"
+  },
+  {
+    "url": "https://www.nufusune.com/pamukova-ilce-nufusu-sakarya",
+    "province_slug": "sakarya",
+    "district_slug": "pamukova"
+  },
+  {
+    "url": "https://www.nufusune.com/sapanca-ilce-nufusu-sakarya",
+    "province_slug": "sakarya",
+    "district_slug": "sapanca"
+  },
+  {
+    "url": "https://www.nufusune.com/serdivan-ilce-nufusu-sakarya",
+    "province_slug": "sakarya",
+    "district_slug": "serdivan"
+  },
+  {
+    "url": "https://www.nufusune.com/sogutlu-ilce-nufusu-sakarya",
+    "province_slug": "sakarya",
+    "district_slug": "sogutlu"
+  },
+  {
+    "url": "https://www.nufusune.com/tarakli-ilce-nufusu-sakarya",
+    "province_slug": "sakarya",
+    "district_slug": "tarakli"
+  },
+  {
+    "url": "https://www.nufusune.com/19mayis-ilce-nufusu-samsun",
+    "province_slug": "samsun",
+    "district_slug": "19mayis"
+  },
+  {
+    "url": "https://www.nufusune.com/alacam-ilce-nufusu-samsun",
+    "province_slug": "samsun",
+    "district_slug": "alacam"
+  },
+  {
+    "url": "https://www.nufusune.com/asarcik-ilce-nufusu-samsun",
+    "province_slug": "samsun",
+    "district_slug": "asarcik"
+  },
+  {
+    "url": "https://www.nufusune.com/atakum-ilce-nufusu-samsun",
+    "province_slug": "samsun",
+    "district_slug": "atakum"
+  },
+  {
+    "url": "https://www.nufusune.com/ayvacik-ilce-nufusu-samsun",
+    "province_slug": "samsun",
+    "district_slug": "ayvacik"
+  },
+  {
+    "url": "https://www.nufusune.com/bafra-ilce-nufusu-samsun",
+    "province_slug": "samsun",
+    "district_slug": "bafra"
+  },
+  {
+    "url": "https://www.nufusune.com/canik-ilce-nufusu-samsun",
+    "province_slug": "samsun",
+    "district_slug": "canik"
+  },
+  {
+    "url": "https://www.nufusune.com/carsamba-ilce-nufusu-samsun",
+    "province_slug": "samsun",
+    "district_slug": "carsamba"
+  },
+  {
+    "url": "https://www.nufusune.com/havza-ilce-nufusu-samsun",
+    "province_slug": "samsun",
+    "district_slug": "havza"
+  },
+  {
+    "url": "https://www.nufusune.com/ilkadim-ilce-nufusu-samsun",
+    "province_slug": "samsun",
+    "district_slug": "ilkadim"
+  },
+  {
+    "url": "https://www.nufusune.com/kavak-ilce-nufusu-samsun",
+    "province_slug": "samsun",
+    "district_slug": "kavak"
+  },
+  {
+    "url": "https://www.nufusune.com/ladik-ilce-nufusu-samsun",
+    "province_slug": "samsun",
+    "district_slug": "ladik"
+  },
+  {
+    "url": "https://www.nufusune.com/salipazari-ilce-nufusu-samsun",
+    "province_slug": "samsun",
+    "district_slug": "salipazari"
+  },
+  {
+    "url": "https://www.nufusune.com/tekkekoy-ilce-nufusu-samsun",
+    "province_slug": "samsun",
+    "district_slug": "tekkekoy"
+  },
+  {
+    "url": "https://www.nufusune.com/terme-ilce-nufusu-samsun",
+    "province_slug": "samsun",
+    "district_slug": "terme"
+  },
+  {
+    "url": "https://www.nufusune.com/vezirkopru-ilce-nufusu-samsun",
+    "province_slug": "samsun",
+    "district_slug": "vezirkopru"
+  },
+  {
+    "url": "https://www.nufusune.com/yakakent-ilce-nufusu-samsun",
+    "province_slug": "samsun",
+    "district_slug": "yakakent"
+  },
+  {
+    "url": "https://www.nufusune.com/akcakale-ilce-nufusu-sanliurfa",
+    "province_slug": "sanliurfa",
+    "district_slug": "akcakale"
+  },
+  {
+    "url": "https://www.nufusune.com/birecik-ilce-nufusu-sanliurfa",
+    "province_slug": "sanliurfa",
+    "district_slug": "birecik"
+  },
+  {
+    "url": "https://www.nufusune.com/bozova-ilce-nufusu-sanliurfa",
+    "province_slug": "sanliurfa",
+    "district_slug": "bozova"
+  },
+  {
+    "url": "https://www.nufusune.com/ceylanpinar-ilce-nufusu-sanliurfa",
+    "province_slug": "sanliurfa",
+    "district_slug": "ceylanpinar"
+  },
+  {
+    "url": "https://www.nufusune.com/eyyubiye-ilce-nufusu-sanliurfa",
+    "province_slug": "sanliurfa",
+    "district_slug": "eyyubiye"
+  },
+  {
+    "url": "https://www.nufusune.com/halfeti-ilce-nufusu-sanliurfa",
+    "province_slug": "sanliurfa",
+    "district_slug": "halfeti"
+  },
+  {
+    "url": "https://www.nufusune.com/haliliye-ilce-nufusu-sanliurfa",
+    "province_slug": "sanliurfa",
+    "district_slug": "haliliye"
+  },
+  {
+    "url": "https://www.nufusune.com/harran-ilce-nufusu-sanliurfa",
+    "province_slug": "sanliurfa",
+    "district_slug": "harran"
+  },
+  {
+    "url": "https://www.nufusune.com/hilvan-ilce-nufusu-sanliurfa",
+    "province_slug": "sanliurfa",
+    "district_slug": "hilvan"
+  },
+  {
+    "url": "https://www.nufusune.com/karakopru-ilce-nufusu-sanliurfa",
+    "province_slug": "sanliurfa",
+    "district_slug": "karakopru"
+  },
+  {
+    "url": "https://www.nufusune.com/siverek-ilce-nufusu-sanliurfa",
+    "province_slug": "sanliurfa",
+    "district_slug": "siverek"
+  },
+  {
+    "url": "https://www.nufusune.com/suruc-ilce-nufusu-sanliurfa",
+    "province_slug": "sanliurfa",
+    "district_slug": "suruc"
+  },
+  {
+    "url": "https://www.nufusune.com/viransehir-ilce-nufusu-sanliurfa",
+    "province_slug": "sanliurfa",
+    "district_slug": "viransehir"
+  },
+  {
+    "url": "https://www.nufusune.com/baykan-ilce-nufusu-siirt",
+    "province_slug": "siirt",
+    "district_slug": "baykan"
+  },
+  {
+    "url": "https://www.nufusune.com/eruh-ilce-nufusu-siirt",
+    "province_slug": "siirt",
+    "district_slug": "eruh"
+  },
+  {
+    "url": "https://www.nufusune.com/kurtalan-ilce-nufusu-siirt",
+    "province_slug": "siirt",
+    "district_slug": "kurtalan"
+  },
+  {
+    "url": "https://www.nufusune.com/merkez-ilce-nufusu-siirt",
+    "province_slug": "siirt",
+    "district_slug": "merkez"
+  },
+  {
+    "url": "https://www.nufusune.com/pervari-ilce-nufusu-siirt",
+    "province_slug": "siirt",
+    "district_slug": "pervari"
+  },
+  {
+    "url": "https://www.nufusune.com/sirvan-ilce-nufusu-siirt",
+    "province_slug": "siirt",
+    "district_slug": "sirvan"
+  },
+  {
+    "url": "https://www.nufusune.com/tillo-ilce-nufusu-siirt",
+    "province_slug": "siirt",
+    "district_slug": "tillo"
+  },
+  {
+    "url": "https://www.nufusune.com/ayancik-ilce-nufusu-sinop",
+    "province_slug": "sinop",
+    "district_slug": "ayancik"
+  },
+  {
+    "url": "https://www.nufusune.com/boyabat-ilce-nufusu-sinop",
+    "province_slug": "sinop",
+    "district_slug": "boyabat"
+  },
+  {
+    "url": "https://www.nufusune.com/dikmen-ilce-nufusu-sinop",
+    "province_slug": "sinop",
+    "district_slug": "dikmen"
+  },
+  {
+    "url": "https://www.nufusune.com/duragan-ilce-nufusu-sinop",
+    "province_slug": "sinop",
+    "district_slug": "duragan"
+  },
+  {
+    "url": "https://www.nufusune.com/erfelek-ilce-nufusu-sinop",
+    "province_slug": "sinop",
+    "district_slug": "erfelek"
+  },
+  {
+    "url": "https://www.nufusune.com/gerze-ilce-nufusu-sinop",
+    "province_slug": "sinop",
+    "district_slug": "gerze"
+  },
+  {
+    "url": "https://www.nufusune.com/merkez-ilce-nufusu-sinop",
+    "province_slug": "sinop",
+    "district_slug": "merkez"
+  },
+  {
+    "url": "https://www.nufusune.com/sarayduzu-ilce-nufusu-sinop",
+    "province_slug": "sinop",
+    "district_slug": "sarayduzu"
+  },
+  {
+    "url": "https://www.nufusune.com/turkeli-ilce-nufusu-sinop",
+    "province_slug": "sinop",
+    "district_slug": "turkeli"
+  },
+  {
+    "url": "https://www.nufusune.com/beytussebap-ilce-nufusu-sirnak",
+    "province_slug": "sirnak",
+    "district_slug": "beytussebap"
+  },
+  {
+    "url": "https://www.nufusune.com/cizre-ilce-nufusu-sirnak",
+    "province_slug": "sirnak",
+    "district_slug": "cizre"
+  },
+  {
+    "url": "https://www.nufusune.com/guclukonak-ilce-nufusu-sirnak",
+    "province_slug": "sirnak",
+    "district_slug": "guclukonak"
+  },
+  {
+    "url": "https://www.nufusune.com/idil-ilce-nufusu-sirnak",
+    "province_slug": "sirnak",
+    "district_slug": "idil"
+  },
+  {
+    "url": "https://www.nufusune.com/merkez-ilce-nufusu-sirnak",
+    "province_slug": "sirnak",
+    "district_slug": "merkez"
+  },
+  {
+    "url": "https://www.nufusune.com/silopi-ilce-nufusu-sirnak",
+    "province_slug": "sirnak",
+    "district_slug": "silopi"
+  },
+  {
+    "url": "https://www.nufusune.com/uludere-ilce-nufusu-sirnak",
+    "province_slug": "sirnak",
+    "district_slug": "uludere"
+  },
+  {
+    "url": "https://www.nufusune.com/akincilar-ilce-nufusu-sivas",
+    "province_slug": "sivas",
+    "district_slug": "akincilar"
+  },
+  {
+    "url": "https://www.nufusune.com/altinyayla-ilce-nufusu-sivas",
+    "province_slug": "sivas",
+    "district_slug": "altinyayla"
+  },
+  {
+    "url": "https://www.nufusune.com/divrigi-ilce-nufusu-sivas",
+    "province_slug": "sivas",
+    "district_slug": "divrigi"
+  },
+  {
+    "url": "https://www.nufusune.com/dogansar-ilce-nufusu-sivas",
+    "province_slug": "sivas",
+    "district_slug": "dogansar"
+  },
+  {
+    "url": "https://www.nufusune.com/gemerek-ilce-nufusu-sivas",
+    "province_slug": "sivas",
+    "district_slug": "gemerek"
+  },
+  {
+    "url": "https://www.nufusune.com/golova-ilce-nufusu-sivas",
+    "province_slug": "sivas",
+    "district_slug": "golova"
+  },
+  {
+    "url": "https://www.nufusune.com/gurun-ilce-nufusu-sivas",
+    "province_slug": "sivas",
+    "district_slug": "gurun"
+  },
+  {
+    "url": "https://www.nufusune.com/hafik-ilce-nufusu-sivas",
+    "province_slug": "sivas",
+    "district_slug": "hafik"
+  },
+  {
+    "url": "https://www.nufusune.com/imranli-ilce-nufusu-sivas",
+    "province_slug": "sivas",
+    "district_slug": "imranli"
+  },
+  {
+    "url": "https://www.nufusune.com/kangal-ilce-nufusu-sivas",
+    "province_slug": "sivas",
+    "district_slug": "kangal"
+  },
+  {
+    "url": "https://www.nufusune.com/koyulhisar-ilce-nufusu-sivas",
+    "province_slug": "sivas",
+    "district_slug": "koyulhisar"
+  },
+  {
+    "url": "https://www.nufusune.com/merkez-ilce-nufusu-sivas",
+    "province_slug": "sivas",
+    "district_slug": "merkez"
+  },
+  {
+    "url": "https://www.nufusune.com/sarkisla-ilce-nufusu-sivas",
+    "province_slug": "sivas",
+    "district_slug": "sarkisla"
+  },
+  {
+    "url": "https://www.nufusune.com/susehri-ilce-nufusu-sivas",
+    "province_slug": "sivas",
+    "district_slug": "susehri"
+  },
+  {
+    "url": "https://www.nufusune.com/ulas-ilce-nufusu-sivas",
+    "province_slug": "sivas",
+    "district_slug": "ulas"
+  },
+  {
+    "url": "https://www.nufusune.com/yildizeli-ilce-nufusu-sivas",
+    "province_slug": "sivas",
+    "district_slug": "yildizeli"
+  },
+  {
+    "url": "https://www.nufusune.com/zara-ilce-nufusu-sivas",
+    "province_slug": "sivas",
+    "district_slug": "zara"
+  },
+  {
+    "url": "https://www.nufusune.com/cerkezkoy-ilce-nufusu-tekirdag",
+    "province_slug": "tekirdag",
+    "district_slug": "cerkezkoy"
+  },
+  {
+    "url": "https://www.nufusune.com/corlu-ilce-nufusu-tekirdag",
+    "province_slug": "tekirdag",
+    "district_slug": "corlu"
+  },
+  {
+    "url": "https://www.nufusune.com/ergene-ilce-nufusu-tekirdag",
+    "province_slug": "tekirdag",
+    "district_slug": "ergene"
+  },
+  {
+    "url": "https://www.nufusune.com/hayrabolu-ilce-nufusu-tekirdag",
+    "province_slug": "tekirdag",
+    "district_slug": "hayrabolu"
+  },
+  {
+    "url": "https://www.nufusune.com/kapakli-ilce-nufusu-tekirdag",
+    "province_slug": "tekirdag",
+    "district_slug": "kapakli"
+  },
+  {
+    "url": "https://www.nufusune.com/malkara-ilce-nufusu-tekirdag",
+    "province_slug": "tekirdag",
+    "district_slug": "malkara"
+  },
+  {
+    "url": "https://www.nufusune.com/marmaraereglisi-ilce-nufusu-tekirdag",
+    "province_slug": "tekirdag",
+    "district_slug": "marmaraereglisi"
+  },
+  {
+    "url": "https://www.nufusune.com/muratli-ilce-nufusu-tekirdag",
+    "province_slug": "tekirdag",
+    "district_slug": "muratli"
+  },
+  {
+    "url": "https://www.nufusune.com/saray-ilce-nufusu-tekirdag",
+    "province_slug": "tekirdag",
+    "district_slug": "saray"
+  },
+  {
+    "url": "https://www.nufusune.com/sarkoy-ilce-nufusu-tekirdag",
+    "province_slug": "tekirdag",
+    "district_slug": "sarkoy"
+  },
+  {
+    "url": "https://www.nufusune.com/suleymanpasa-ilce-nufusu-tekirdag",
+    "province_slug": "tekirdag",
+    "district_slug": "suleymanpasa"
+  },
+  {
+    "url": "https://www.nufusune.com/almus-ilce-nufusu-tokat",
+    "province_slug": "tokat",
+    "district_slug": "almus"
+  },
+  {
+    "url": "https://www.nufusune.com/artova-ilce-nufusu-tokat",
+    "province_slug": "tokat",
+    "district_slug": "artova"
+  },
+  {
+    "url": "https://www.nufusune.com/basciftlik-ilce-nufusu-tokat",
+    "province_slug": "tokat",
+    "district_slug": "basciftlik"
+  },
+  {
+    "url": "https://www.nufusune.com/erbaa-ilce-nufusu-tokat",
+    "province_slug": "tokat",
+    "district_slug": "erbaa"
+  },
+  {
+    "url": "https://www.nufusune.com/merkez-ilce-nufusu-tokat",
+    "province_slug": "tokat",
+    "district_slug": "merkez"
+  },
+  {
+    "url": "https://www.nufusune.com/niksar-ilce-nufusu-tokat",
+    "province_slug": "tokat",
+    "district_slug": "niksar"
+  },
+  {
+    "url": "https://www.nufusune.com/pazar-ilce-nufusu-tokat",
+    "province_slug": "tokat",
+    "district_slug": "pazar"
+  },
+  {
+    "url": "https://www.nufusune.com/resadiye-ilce-nufusu-tokat",
+    "province_slug": "tokat",
+    "district_slug": "resadiye"
+  },
+  {
+    "url": "https://www.nufusune.com/sulusaray-ilce-nufusu-tokat",
+    "province_slug": "tokat",
+    "district_slug": "sulusaray"
+  },
+  {
+    "url": "https://www.nufusune.com/turhal-ilce-nufusu-tokat",
+    "province_slug": "tokat",
+    "district_slug": "turhal"
+  },
+  {
+    "url": "https://www.nufusune.com/yesilyurt-ilce-nufusu-tokat",
+    "province_slug": "tokat",
+    "district_slug": "yesilyurt"
+  },
+  {
+    "url": "https://www.nufusune.com/zile-ilce-nufusu-tokat",
+    "province_slug": "tokat",
+    "district_slug": "zile"
+  },
+  {
+    "url": "https://www.nufusune.com/akcaabat-ilce-nufusu-trabzon",
+    "province_slug": "trabzon",
+    "district_slug": "akcaabat"
+  },
+  {
+    "url": "https://www.nufusune.com/arakli-ilce-nufusu-trabzon",
+    "province_slug": "trabzon",
+    "district_slug": "arakli"
+  },
+  {
+    "url": "https://www.nufusune.com/arsin-ilce-nufusu-trabzon",
+    "province_slug": "trabzon",
+    "district_slug": "arsin"
+  },
+  {
+    "url": "https://www.nufusune.com/besikduzu-ilce-nufusu-trabzon",
+    "province_slug": "trabzon",
+    "district_slug": "besikduzu"
+  },
+  {
+    "url": "https://www.nufusune.com/carsibasi-ilce-nufusu-trabzon",
+    "province_slug": "trabzon",
+    "district_slug": "carsibasi"
+  },
+  {
+    "url": "https://www.nufusune.com/caykara-ilce-nufusu-trabzon",
+    "province_slug": "trabzon",
+    "district_slug": "caykara"
+  },
+  {
+    "url": "https://www.nufusune.com/dernekpazari-ilce-nufusu-trabzon",
+    "province_slug": "trabzon",
+    "district_slug": "dernekpazari"
+  },
+  {
+    "url": "https://www.nufusune.com/duzkoy-ilce-nufusu-trabzon",
+    "province_slug": "trabzon",
+    "district_slug": "duzkoy"
+  },
+  {
+    "url": "https://www.nufusune.com/hayrat-ilce-nufusu-trabzon",
+    "province_slug": "trabzon",
+    "district_slug": "hayrat"
+  },
+  {
+    "url": "https://www.nufusune.com/koprubasi-ilce-nufusu-trabzon",
+    "province_slug": "trabzon",
+    "district_slug": "koprubasi"
+  },
+  {
+    "url": "https://www.nufusune.com/macka-ilce-nufusu-trabzon",
+    "province_slug": "trabzon",
+    "district_slug": "macka"
+  },
+  {
+    "url": "https://www.nufusune.com/of-ilce-nufusu-trabzon",
+    "province_slug": "trabzon",
+    "district_slug": "of"
+  },
+  {
+    "url": "https://www.nufusune.com/ortahisar-ilce-nufusu-trabzon",
+    "province_slug": "trabzon",
+    "district_slug": "ortahisar"
+  },
+  {
+    "url": "https://www.nufusune.com/salpazari-ilce-nufusu-trabzon",
+    "province_slug": "trabzon",
+    "district_slug": "salpazari"
+  },
+  {
+    "url": "https://www.nufusune.com/surmene-ilce-nufusu-trabzon",
+    "province_slug": "trabzon",
+    "district_slug": "surmene"
+  },
+  {
+    "url": "https://www.nufusune.com/tonya-ilce-nufusu-trabzon",
+    "province_slug": "trabzon",
+    "district_slug": "tonya"
+  },
+  {
+    "url": "https://www.nufusune.com/vakfikebir-ilce-nufusu-trabzon",
+    "province_slug": "trabzon",
+    "district_slug": "vakfikebir"
+  },
+  {
+    "url": "https://www.nufusune.com/yomra-ilce-nufusu-trabzon",
+    "province_slug": "trabzon",
+    "district_slug": "yomra"
+  },
+  {
+    "url": "https://www.nufusune.com/cemisgezek-ilce-nufusu-tunceli",
+    "province_slug": "tunceli",
+    "district_slug": "cemisgezek"
+  },
+  {
+    "url": "https://www.nufusune.com/hozat-ilce-nufusu-tunceli",
+    "province_slug": "tunceli",
+    "district_slug": "hozat"
+  },
+  {
+    "url": "https://www.nufusune.com/mazgirt-ilce-nufusu-tunceli",
+    "province_slug": "tunceli",
+    "district_slug": "mazgirt"
+  },
+  {
+    "url": "https://www.nufusune.com/merkez-ilce-nufusu-tunceli",
+    "province_slug": "tunceli",
+    "district_slug": "merkez"
+  },
+  {
+    "url": "https://www.nufusune.com/nazimiye-ilce-nufusu-tunceli",
+    "province_slug": "tunceli",
+    "district_slug": "nazimiye"
+  },
+  {
+    "url": "https://www.nufusune.com/ovacik-ilce-nufusu-tunceli",
+    "province_slug": "tunceli",
+    "district_slug": "ovacik"
+  },
+  {
+    "url": "https://www.nufusune.com/pertek-ilce-nufusu-tunceli",
+    "province_slug": "tunceli",
+    "district_slug": "pertek"
+  },
+  {
+    "url": "https://www.nufusune.com/pulumur-ilce-nufusu-tunceli",
+    "province_slug": "tunceli",
+    "district_slug": "pulumur"
+  },
+  {
+    "url": "https://www.nufusune.com/banaz-ilce-nufusu-usak",
+    "province_slug": "usak",
+    "district_slug": "banaz"
+  },
+  {
+    "url": "https://www.nufusune.com/esme-ilce-nufusu-usak",
+    "province_slug": "usak",
+    "district_slug": "esme"
+  },
+  {
+    "url": "https://www.nufusune.com/karahalli-ilce-nufusu-usak",
+    "province_slug": "usak",
+    "district_slug": "karahalli"
+  },
+  {
+    "url": "https://www.nufusune.com/merkez-ilce-nufusu-usak",
+    "province_slug": "usak",
+    "district_slug": "merkez"
+  },
+  {
+    "url": "https://www.nufusune.com/sivasli-ilce-nufusu-usak",
+    "province_slug": "usak",
+    "district_slug": "sivasli"
+  },
+  {
+    "url": "https://www.nufusune.com/ulubey-ilce-nufusu-usak",
+    "province_slug": "usak",
+    "district_slug": "ulubey"
+  },
+  {
+    "url": "https://www.nufusune.com/bahcesaray-ilce-nufusu-van",
+    "province_slug": "van",
+    "district_slug": "bahcesaray"
+  },
+  {
+    "url": "https://www.nufusune.com/baskale-ilce-nufusu-van",
+    "province_slug": "van",
+    "district_slug": "baskale"
+  },
+  {
+    "url": "https://www.nufusune.com/caldiran-ilce-nufusu-van",
+    "province_slug": "van",
+    "district_slug": "caldiran"
+  },
+  {
+    "url": "https://www.nufusune.com/catak-ilce-nufusu-van",
+    "province_slug": "van",
+    "district_slug": "catak"
+  },
+  {
+    "url": "https://www.nufusune.com/edremit-ilce-nufusu-van",
+    "province_slug": "van",
+    "district_slug": "edremit"
+  },
+  {
+    "url": "https://www.nufusune.com/ercis-ilce-nufusu-van",
+    "province_slug": "van",
+    "district_slug": "ercis"
+  },
+  {
+    "url": "https://www.nufusune.com/gevas-ilce-nufusu-van",
+    "province_slug": "van",
+    "district_slug": "gevas"
+  },
+  {
+    "url": "https://www.nufusune.com/gurpinar-ilce-nufusu-van",
+    "province_slug": "van",
+    "district_slug": "gurpinar"
+  },
+  {
+    "url": "https://www.nufusune.com/ipekyolu-ilce-nufusu-van",
+    "province_slug": "van",
+    "district_slug": "ipekyolu"
+  },
+  {
+    "url": "https://www.nufusune.com/muradiye-ilce-nufusu-van",
+    "province_slug": "van",
+    "district_slug": "muradiye"
+  },
+  {
+    "url": "https://www.nufusune.com/ozalp-ilce-nufusu-van",
+    "province_slug": "van",
+    "district_slug": "ozalp"
+  },
+  {
+    "url": "https://www.nufusune.com/saray-ilce-nufusu-van",
+    "province_slug": "van",
+    "district_slug": "saray"
+  },
+  {
+    "url": "https://www.nufusune.com/tusba-ilce-nufusu-van",
+    "province_slug": "van",
+    "district_slug": "tusba"
+  },
+  {
+    "url": "https://www.nufusune.com/altinova-ilce-nufusu-yalova",
+    "province_slug": "yalova",
+    "district_slug": "altinova"
+  },
+  {
+    "url": "https://www.nufusune.com/armutlu-ilce-nufusu-yalova",
+    "province_slug": "yalova",
+    "district_slug": "armutlu"
+  },
+  {
+    "url": "https://www.nufusune.com/ciftlikkoy-ilce-nufusu-yalova",
+    "province_slug": "yalova",
+    "district_slug": "ciftlikkoy"
+  },
+  {
+    "url": "https://www.nufusune.com/cinarcik-ilce-nufusu-yalova",
+    "province_slug": "yalova",
+    "district_slug": "cinarcik"
+  },
+  {
+    "url": "https://www.nufusune.com/merkez-ilce-nufusu-yalova",
+    "province_slug": "yalova",
+    "district_slug": "merkez"
+  },
+  {
+    "url": "https://www.nufusune.com/termal-ilce-nufusu-yalova",
+    "province_slug": "yalova",
+    "district_slug": "termal"
+  },
+  {
+    "url": "https://www.nufusune.com/akdagmadeni-ilce-nufusu-yozgat",
+    "province_slug": "yozgat",
+    "district_slug": "akdagmadeni"
+  },
+  {
+    "url": "https://www.nufusune.com/aydincik-ilce-nufusu-yozgat",
+    "province_slug": "yozgat",
+    "district_slug": "aydincik"
+  },
+  {
+    "url": "https://www.nufusune.com/bogazliyan-ilce-nufusu-yozgat",
+    "province_slug": "yozgat",
+    "district_slug": "bogazliyan"
+  },
+  {
+    "url": "https://www.nufusune.com/candir-ilce-nufusu-yozgat",
+    "province_slug": "yozgat",
+    "district_slug": "candir"
+  },
+  {
+    "url": "https://www.nufusune.com/cayiralan-ilce-nufusu-yozgat",
+    "province_slug": "yozgat",
+    "district_slug": "cayiralan"
+  },
+  {
+    "url": "https://www.nufusune.com/cekerek-ilce-nufusu-yozgat",
+    "province_slug": "yozgat",
+    "district_slug": "cekerek"
+  },
+  {
+    "url": "https://www.nufusune.com/kadisehri-ilce-nufusu-yozgat",
+    "province_slug": "yozgat",
+    "district_slug": "kadisehri"
+  },
+  {
+    "url": "https://www.nufusune.com/merkez-ilce-nufusu-yozgat",
+    "province_slug": "yozgat",
+    "district_slug": "merkez"
+  },
+  {
+    "url": "https://www.nufusune.com/saraykent-ilce-nufusu-yozgat",
+    "province_slug": "yozgat",
+    "district_slug": "saraykent"
+  },
+  {
+    "url": "https://www.nufusune.com/sarikaya-ilce-nufusu-yozgat",
+    "province_slug": "yozgat",
+    "district_slug": "sarikaya"
+  },
+  {
+    "url": "https://www.nufusune.com/sefaatli-ilce-nufusu-yozgat",
+    "province_slug": "yozgat",
+    "district_slug": "sefaatli"
+  },
+  {
+    "url": "https://www.nufusune.com/sorgun-ilce-nufusu-yozgat",
+    "province_slug": "yozgat",
+    "district_slug": "sorgun"
+  },
+  {
+    "url": "https://www.nufusune.com/yenifakili-ilce-nufusu-yozgat",
+    "province_slug": "yozgat",
+    "district_slug": "yenifakili"
+  },
+  {
+    "url": "https://www.nufusune.com/yerkoy-ilce-nufusu-yozgat",
+    "province_slug": "yozgat",
+    "district_slug": "yerkoy"
+  },
+  {
+    "url": "https://www.nufusune.com/alapli-ilce-nufusu-zonguldak",
+    "province_slug": "zonguldak",
+    "district_slug": "alapli"
+  },
+  {
+    "url": "https://www.nufusune.com/caycuma-ilce-nufusu-zonguldak",
+    "province_slug": "zonguldak",
+    "district_slug": "caycuma"
+  },
+  {
+    "url": "https://www.nufusune.com/devrek-ilce-nufusu-zonguldak",
+    "province_slug": "zonguldak",
+    "district_slug": "devrek"
+  },
+  {
+    "url": "https://www.nufusune.com/eregli-ilce-nufusu-zonguldak",
+    "province_slug": "zonguldak",
+    "district_slug": "eregli"
+  },
+  {
+    "url": "https://www.nufusune.com/gokcebey-ilce-nufusu-zonguldak",
+    "province_slug": "zonguldak",
+    "district_slug": "gokcebey"
+  },
+  {
+    "url": "https://www.nufusune.com/kilimli-ilce-nufusu-zonguldak",
+    "province_slug": "zonguldak",
+    "district_slug": "kilimli"
+  },
+  {
+    "url": "https://www.nufusune.com/kozlu-ilce-nufusu-zonguldak",
+    "province_slug": "zonguldak",
+    "district_slug": "kozlu"
+  },
+  {
+    "url": "https://www.nufusune.com/merkez-ilce-nufusu-zonguldak",
+    "province_slug": "zonguldak",
+    "district_slug": "merkez"
+  }
+]

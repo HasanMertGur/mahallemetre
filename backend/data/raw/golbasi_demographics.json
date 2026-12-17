@@ -1,0 +1,374 @@
+{
+  "province": "Ankara",
+  "district": {
+    "name": "Gölbaşı",
+    "year": 2025,
+    "total": 172810,
+    "male": 87854,
+    "female": 84956,
+    "area_km2": 1364.0,
+    "density_per_km2": 126.7
+  },
+  "age_groups": {
+    "year": 2023,
+    "total_reference": 157605,
+    "groups": [
+      {
+        "key": "0-14",
+        "label": "0–14 yaş (Çocuk)",
+        "count": 31314
+      },
+      {
+        "key": "15-24",
+        "label": "15–24 yaş (Genç)",
+        "count": 28160
+      },
+      {
+        "key": "25-44",
+        "label": "25–44 yaş (Genç Yetişkin)",
+        "count": 48504
+      },
+      {
+        "key": "45-64",
+        "label": "45–64 yaş (Orta Yaş)",
+        "count": 36754
+      },
+      {
+        "key": "65+",
+        "label": "65+ yaş (İleri Yaş)",
+        "count": 12873
+      }
+    ]
+  },
+  "neighborhoods": [
+    {
+      "name": "Bahçelievler",
+      "total": 29306,
+      "male": 14518,
+      "female": 14788
+    },
+    {
+      "name": "Eymir",
+      "total": 24586,
+      "male": 12453,
+      "female": 12133
+    },
+    {
+      "name": "Seğmenler",
+      "total": 23777,
+      "male": 11772,
+      "female": 12005
+    },
+    {
+      "name": "Karşıyaka",
+      "total": 16290,
+      "male": 8044,
+      "female": 8246
+    },
+    {
+      "name": "Şafak",
+      "total": 10908,
+      "male": 5346,
+      "female": 5562
+    },
+    {
+      "name": "Kızılcaşar",
+      "total": 10749,
+      "male": 5117,
+      "female": 5632
+    },
+    {
+      "name": "İncek",
+      "total": 8700,
+      "male": 4259,
+      "female": 4441
+    },
+    {
+      "name": "Gaziosmanpaşa",
+      "total": 8133,
+      "male": 4050,
+      "female": 4083
+    },
+    {
+      "name": "Taşpınar",
+      "total": 6148,
+      "male": 3116,
+      "female": 3032
+    },
+    {
+      "name": "Hacılar",
+      "total": 4811,
+      "male": 2377,
+      "female": 2434
+    },
+    {
+      "name": "Örencik",
+      "total": 4219,
+      "male": 3228,
+      "female": 991
+    },
+    {
+      "name": "Tulumtaş",
+      "total": 3592,
+      "male": 1807,
+      "female": 1785
+    },
+    {
+      "name": "Ballıkpınar",
+      "total": 1692,
+      "male": 855,
+      "female": 837
+    },
+    {
+      "name": "Oğulbey",
+      "total": 1217,
+      "male": 915,
+      "female": 302
+    },
+    {
+      "name": "Karagedik Aydın",
+      "total": 1210,
+      "male": 609,
+      "female": 601
+    },
+    {
+      "name": "Oyaca Akarsu",
+      "total": 1079,
+      "male": 568,
+      "female": 511
+    },
+    {
+      "name": "Karagedik Ercan",
+      "total": 1039,
+      "male": 562,
+      "female": 477
+    },
+    {
+      "name": "Gökçehüyük",
+      "total": 972,
+      "male": 615,
+      "female": 357
+    },
+    {
+      "name": "Yurtbeyi",
+      "total": 904,
+      "male": 481,
+      "female": 423
+    },
+    {
+      "name": "Selametli Şehit Emrah",
+      "total": 853,
+      "male": 448,
+      "female": 405
+    },
+    {
+      "name": "Oyaca Yeşilçam",
+      "total": 774,
+      "male": 393,
+      "female": 381
+    },
+    {
+      "name": "Karaoğlan",
+      "total": 770,
+      "male": 401,
+      "female": 369
+    },
+    {
+      "name": "Emirler",
+      "total": 730,
+      "male": 404,
+      "female": 326
+    },
+    {
+      "name": "Hacıhasan",
+      "total": 649,
+      "male": 320,
+      "female": 329
+    },
+    {
+      "name": "Bezirhane",
+      "total": 638,
+      "male": 349,
+      "female": 289
+    },
+    {
+      "name": "Koparan",
+      "total": 594,
+      "male": 303,
+      "female": 291
+    },
+    {
+      "name": "Velihimmetli",
+      "total": 593,
+      "male": 307,
+      "female": 286
+    },
+    {
+      "name": "Topaklı",
+      "total": 524,
+      "male": 278,
+      "female": 246
+    },
+    {
+      "name": "Yaylabağ",
+      "total": 518,
+      "male": 264,
+      "female": 254
+    },
+    {
+      "name": "Dikilitaş",
+      "total": 417,
+      "male": 225,
+      "female": 192
+    },
+    {
+      "name": "Yağlıpınar",
+      "total": 396,
+      "male": 208,
+      "female": 188
+    },
+    {
+      "name": "İkizce",
+      "total": 387,
+      "male": 207,
+      "female": 180
+    },
+    {
+      "name": "Yavrucuk",
+      "total": 386,
+      "male": 208,
+      "female": 178
+    },
+    {
+      "name": "Boyalık",
+      "total": 380,
+      "male": 185,
+      "female": 195
+    },
+    {
+      "name": "Çimşit",
+      "total": 380,
+      "male": 231,
+      "female": 149
+    },
+    {
+      "name": "Bağiçi",
+      "total": 360,
+      "male": 194,
+      "female": 166
+    },
+    {
+      "name": "Mahmatlı",
+      "total": 360,
+      "male": 190,
+      "female": 170
+    },
+    {
+      "name": "Hacımuratlı",
+      "total": 353,
+      "male": 180,
+      "female": 173
+    },
+    {
+      "name": "Akörençarşak",
+      "total": 347,
+      "male": 199,
+      "female": 148
+    },
+    {
+      "name": "Halaçlı",
+      "total": 333,
+      "male": 176,
+      "female": 157
+    },
+    {
+      "name": "Karaali Merkez",
+      "total": 308,
+      "male": 158,
+      "female": 150
+    },
+    {
+      "name": "Karaali Yazlık",
+      "total": 295,
+      "male": 167,
+      "female": 128
+    },
+    {
+      "name": "Karacaören",
+      "total": 273,
+      "male": 148,
+      "female": 125
+    },
+    {
+      "name": "Gölbek",
+      "total": 260,
+      "male": 147,
+      "female": 113
+    },
+    {
+      "name": "Subaşı",
+      "total": 255,
+      "male": 137,
+      "female": 118
+    },
+    {
+      "name": "Ahiboz",
+      "total": 226,
+      "male": 128,
+      "female": 98
+    },
+    {
+      "name": "Çayırlı",
+      "total": 199,
+      "male": 102,
+      "female": 97
+    },
+    {
+      "name": "Soğulcak",
+      "total": 188,
+      "male": 94,
+      "female": 94
+    },
+    {
+      "name": "Tepeyurt",
+      "total": 155,
+      "male": 87,
+      "female": 68
+    },
+    {
+      "name": "Günalan",
+      "total": 145,
+      "male": 80,
+      "female": 65
+    },
+    {
+      "name": "Mahmatlıbahçe",
+      "total": 144,
+      "male": 80,
+      "female": 64
+    },
+    {
+      "name": "Altunçanak",
+      "total": 109,
+      "male": 59,
+      "female": 50
+    },
+    {
+      "name": "Kırıklı",
+      "total": 108,
+      "male": 66,
+      "female": 42
+    },
+    {
+      "name": "Çeltek",
+      "total": 71,
+      "male": 39,
+      "female": 32
+    }
+  ],
+  "sources": {
+    "population_and_gender": "TÜİK ADNKS (2025)",
+    "age_groups": "TÜİK ADNKS (2023)",
+    "area": "Harita Genel Müdürlüğü (1.364 km²)"
+  }
+}

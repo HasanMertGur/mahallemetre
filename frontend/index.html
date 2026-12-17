@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="only light" />
+  <meta name="theme-color" content="#16181c" />
+  <title>MahalleMetre — Türkiye Konum ve Yaşanabilirlik Atlası</title>
+  <meta
+    name="description"
+    content="MahalleMetre ile Türkiye'nin 81 ili ve 973 ilçesinde mahalle, çevre olanakları, ulaşım rotası ve TÜİK demografi verilerini tek ekranda inceleyin."
+  />
+  <link rel="canonical" href="https://mahallemetre.com/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="MahalleMetre" />
+  <meta property="og:locale" content="tr_TR" />
+  <meta property="og:url" content="https://mahallemetre.com/" />
+  <meta property="og:title" content="MahalleMetre — Türkiye Konum ve Yaşanabilirlik Atlası" />
+  <meta
+    property="og:description"
+    content="81 il, 973 ilçe ve 50.400 mahalle için 7 kritere göre kişisel yaşanabilirlik puanı, TÜİK demografisi, canlı rota ve ücretsiz A4 PDF karne."
+  />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="MahalleMetre — Türkiye Konum ve Yaşanabilirlik Atlası" />
+  <meta
+    name="twitter:description"
+    content="81 il, 973 ilçe ve 50.400 mahalle için 7 kritere göre kişisel yaşanabilirlik puanı, TÜİK demografisi ve ücretsiz PDF karne."
+  />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2316181C'/%3E%3Cpath d='M6 16h4.5M21.5 16H26M16 6v4.5M16 21.5V26' stroke='%23FAF9F5' stroke-opacity='0.35' stroke-width='1.4' stroke-linecap='round'/%3E%3Cpath d='M16 6.8c-4.05 0-7.35 3.23-7.35 7.22 0 4.95 6.06 10.75 6.88 11.51a.69.69 0 0 0 .94 0c.82-.76 6.88-6.56 6.88-11.51 0-3.99-3.3-7.22-7.35-7.22Z' fill='none' stroke='%23FAF9F5' stroke-width='1.85'/%3E%3Ccircle cx='16' cy='14' r='2.3' fill='%23D45534'/%3E%3C/svg%3E"
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,600&display=swap"
+    rel="stylesheet"
+  />
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+    crossorigin=""
+  />
+  <link rel="stylesheet" href="/css/style.css?v=19" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="/" class="brand" aria-label="MahalleMetre Ana Sayfa">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 32 32" fill="none">
+            <rect x="2" y="2" width="28" height="28" rx="5" stroke="#D45534" stroke-opacity="0.7" stroke-width="1.35" />
+            <path d="M5.5 16h3.8M22.7 16h3.8M16 5.5v3.8M16 22.7v3.8" stroke="#FAF9F5" stroke-opacity="0.32" stroke-width="1.3" stroke-linecap="round" />
+            <path
+              d="M16 6.8c-4.05 0-7.35 3.23-7.35 7.22 0 4.95 6.06 10.75 6.88 11.51a.69.69 0 0 0 .94 0c.82-.76 6.88-6.56 6.88-11.51 0-3.99-3.3-7.22-7.35-7.22Z"
+              stroke="#FAF9F5"
+              stroke-width="1.8"
+            />
+            <circle cx="16" cy="14" r="2.35" fill="#D45534" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Mahalle<span class="brand-name-accent">Metre</span></span>
+          <span class="brand-sub">Yaşanabilirlik Atlası</span>
+        </span>
+        <span class="brand-sep" aria-hidden="true"></span>
+        <span class="region-badge">TR · 81 İL / 973 İLÇE</span>
+      </a>
+
+      <nav class="mode-tabs" aria-label="Görünüm Seçimi">
+        <button type="button" id="tab-report" class="tab-btn active" data-view="report">
+          Konum Analizi
+        </button>
+        <button type="button" id="tab-compare" class="tab-btn" data-view="compare">
+          Karşılaştırma
+          <span id="compare-count-badge" class="count-badge" hidden>0</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <section id="search-strip" class="search-strip" aria-label="Konum Arama ve Etki Alanı">
+    <div class="search-strip-inner">
+      <div class="search-column">
+        <div class="search-box-wrap">
+          <form id="search-form" class="search-form" autocomplete="off">
+            <span class="search-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8" />
+                <line x1="21" y1="21" x2="16.65" y2="16.65" />
+              </svg>
+            </span>
+            <input
+              type="text"
+              id="search-input"
+              class="search-input"
+              placeholder="Mahalle, cadde, ilçe veya koordinat ara..."
+              aria-label="Adres, mahalle veya koordinat ara"
+            />
+            <button type="submit" id="search-submit" class="btn-primary">Ara</button>
+          </form>
+          <div id="search-dropdown" class="search-dropdown" hidden></div>
+        </div>
+        <p id="search-feedback" class="search-feedback" hidden></p>
+        <p class="search-hint">Koordinat: <span class="mono-hint">39.7905, 32.8054</span> — en yüksek konum hassasiyeti sağlar.</p>
+      </div>
+
+      <div class="controls-row">
+        <div class="radius-control" role="group" aria-label="Etki alanı seçimi">
+          <span class="strip-label radius-label">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="9" />
+              <circle cx="12" cy="12" r="2" />
+            </svg>
+            <span>Etki Alanı</span>
+          </span>
+          <div class="segmented">
+            <button type="button" class="seg-btn" data-radius="400">
+              <span class="seg-dist">400 m</span>
+              <span class="seg-walk">~7 dk</span>
+            </button>
+            <button type="button" class="seg-btn active" data-radius="600">
+              <span class="seg-dist">600 m</span>
+              <span class="seg-walk">~11 dk</span>
+            </button>
+            <button type="button" class="seg-btn" data-radius="1000">
+              <span class="seg-dist">1000 m</span>
+              <span class="seg-walk">~18 dk</span>
+            </button>
+          </div>
+        </div>
+
+        <span class="controls-divider" aria-hidden="true"></span>
+
+        <div class="scope-control" role="group" aria-label="Kıyaslama ölçeği seçimi">
+          <span class="strip-label">Kıyaslama</span>
+          <div class="segmented">
+            <button type="button" class="seg-btn scope-btn active" data-scope="turkey" title="81 il Türkiye standardına göre puanla">
+              <span class="seg-dist">Türkiye</span>
+              <span class="seg-walk">81 il</span>
+            </button>
+            <button type="button" class="seg-btn scope-btn" data-scope="province" title="Bulunduğu ilin yoğunluğuna göre puanla">
+              <span class="seg-dist">İl</span>
+              <span class="seg-walk">İl içi</span>
+            </button>
+            <button type="button" class="seg-btn scope-btn" data-scope="district" title="Bulunduğu ilçe çevresine göre puanla">
+              <span class="seg-dist">İlçe</span>
+              <span class="seg-walk">Yerel</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main id="view-report" class="workspace">
+    <aside class="report-panel" aria-label="Konum Analizi">
+      <section class="card summary-card">
+        <div class="summary-top">
+          <div class="location-meta">
+            <h1 id="report-label" class="location-title">Yükleniyor...</h1>
+            <p id="report-coords" class="location-coords">—</p>
+          </div>
+          <div class="summary-actions">
+            <button type="button" id="btn-share-link" class="btn-outline" title="Bu analizin paylaşılabilir bağlantısını kopyala">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71" />
+                <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71" />
+              </svg>
+              <span id="btn-share-link-text">Paylaş</span>
+            </button>
+            <button type="button" id="btn-download-pdf" class="btn-outline" title="Konum raporunu PDF olarak indir">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+              <span id="btn-download-pdf-text">PDF Rapor</span>
+            </button>
+            <button type="button" id="btn-add-compare" class="btn-outline" title="Karşılaştırma listesine ekle">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="12" y1="5" x2="12" y2="19" />
+                <line x1="5" y1="12" x2="19" y2="12" />
+              </svg>
+              <span id="btn-add-compare-text">Kıyasla</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="score-hero">
+          <div class="score-number-wrap">
+            <span id="overall-score" class="score-number">--</span>
+            <span class="score-denominator">/ 100</span>
+          </div>
+          <div class="score-tier-wrap">
+            <span id="overall-tier" class="tier-pill">Hesaplanıyor</span>
+            <span id="report-scale-badge" class="scale-badge">Türkiye Geneli Ölçeği</span>
+            <span id="total-pois-text" class="pois-count-meta">0 nokta incelendi</span>
+          </div>
+        </div>
+
+        <div class="progress-track hero-track">
+          <div id="overall-bar" class="progress-fill" style="width: 0%"></div>
+        </div>
+
+        <p id="overall-summary" class="summary-sentence">Konum verileri hesaplanıyor...</p>
+
+        <div id="sparse-warning" class="notice-box notice-warning" hidden>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="10" />
+            <line x1="12" y1="8" x2="12" y2="12" />
+            <line x1="12" y1="16" x2="12.01" y2="16" />
+          </svg>
+          <span>
+            Bu noktada açık harita verisi seyrek görünüyor. Gerçekte yakın olan bazı küçük işletmeler OpenStreetMap'e henüz işlenmemiş olabilir.
+          </span>
+        </div>
+      </section>
+
+      <section class="card weights-card">
+        <button
+          type="button"
+          id="weights-toggle"
+          class="accordion-header"
+          aria-expanded="true"
+          aria-controls="weights-body"
+        >
+          <div class="weights-header-left">
+            <span class="card-title">Öncelik Ağırlıkları</span>
+            <span id="weights-mode-label" class="muted-tag">Eşit ağırlık (5/10)</span>
+          </div>
+          <span class="chevron" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="6 9 12 15 18 9" />
+            </svg>
+          </span>
+        </button>
+
+        <div id="weights-body" class="weights-body">
+          <div class="weights-toolbar">
+            <span class="weights-hint">Her kriter için 1–10 arası ağırlık belirleyin</span>
+            <button type="button" id="btn-reset-weights" class="btn-reset-weights">
+              Varsayılana Dön
+            </button>
+          </div>
+
+          <div id="sliders-container" class="sliders-list"></div>
+        </div>
+      </section>
+
+      <section class="categories-section" aria-label="Kriter Dağılımı">
+        <div class="section-head">
+          <h2 class="section-title">Kriter Dağılımı</h2>
+          <span class="section-hint">Detaylar için karta tıklayın</span>
+        </div>
+        <p class="section-subnote">
+          Puanlar çevredeki mevcut olanakları yansıtır; öncelik ağırlıkları her kriterin genel skora katkısını belirler.
+        </p>
+        <div id="categories-list" class="categories-list"></div>
+      </section>
+
+      <section id="commute-card" class="card commute-card" aria-label="Ulaşım ve Rota">
+        <div class="demo-header">
+          <h2 id="commute-title" class="section-title">Ulaşım &amp; Rota</h2>
+          <span class="muted-tag">Skora dahil değil</span>
+        </div>
+        <div class="commute-toolbar">
+          <span class="commute-toolbar-label">Varış noktası</span>
+          <div class="commute-header-actions">
+            <button type="button" id="btn-commute-reset" class="btn-mini-link" hidden>Şehir Merkezine Dön</button>
+            <button type="button" id="btn-commute-change" class="btn-mini-link" aria-expanded="false">Hedef Değiştir</button>
+          </div>
+        </div>
+        <div id="commute-dest-panel" class="commute-dest-panel" hidden>
+          <form id="commute-dest-form" class="commute-dest-form" autocomplete="off">
+            <input
+              type="text"
+              id="commute-dest-input"
+              class="text-input commute-dest-input"
+              placeholder="İş yeri, okul, adres veya koordinat ara (örn. Taksim, ODTÜ)"
+              aria-label="Varış hedefi ara"
+            />
+            <button type="submit" class="btn-primary commute-dest-submit">Seç</button>
+          </form>
+          <div id="commute-dest-dropdown" class="search-dropdown commute-dest-dropdown" hidden></div>
+          <p id="commute-dest-feedback" class="search-feedback" hidden></p>
+        </div>
+        <div id="commute-body" class="commute-body">
+          <p class="demo-loading">Rota bilgisi hazırlanıyor...</p>
+        </div>
+      </section>
+
+      <section id="demographics-card" class="card demographics-card" aria-label="Demografi ve Nüfus Bilgisi">
+        <div class="demo-header">
+          <h2 class="section-title">Demografi &amp; Nüfus</h2>
+          <span class="muted-tag">Skora dahil değil</span>
+        </div>
+        <div id="demographics-body" class="demo-body">
+          <p class="demo-loading">Demografi verisi yükleniyor...</p>
+        </div>
+      </section>
+
+      <footer class="trust-footer card">
+        <div class="trust-row">
+          <span class="trust-label">Veri Kaynağı:</span>
+          <span id="data-source-text">OpenStreetMap (Türkiye) · 81 İl</span>
+        </div>
+        <p class="trust-disclaimer">
+          MahalleMetre analizleri açık harita ve kamu verilerine dayanır; bilgilendirme amaçlıdır, kesin yatırım veya yer seçimi tavsiyesi niteliği taşımaz.
+        </p>
+        <div class="trust-links">
+          <button type="button" id="btn-open-feedback" class="link-btn">
+            Hata veya öneri bildir
+          </button>
+          <span class="trust-sep" aria-hidden="true">·</span>
+          <a href="/hakkinda.html" class="trust-link">Hakkında &amp; Metodoloji</a>
+          <span class="trust-sep" aria-hidden="true">·</span>
+          <a href="/gizlilik.html" class="trust-link">Gizlilik &amp; KVKK</a>
+          <span class="trust-sep" aria-hidden="true">·</span>
+          <a href="/kullanim-kosullari.html" class="trust-link">Kullanım Koşulları</a>
+        </div>
+      </footer>
+    </aside>
+
+    <section class="map-pane" aria-label="Etkileşimli Harita">
+      <div class="map-instruction">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+          <circle cx="12" cy="10" r="3" />
+        </svg>
+        <span id="map-instruction-text">Gezinme modu — haritayı kaydırabilir, noktalara tıklayarak detayları görebilirsiniz</span>
+      </div>
+
+      <div class="map-mode-switch" role="group" aria-label="Harita etkileşim modu">
+        <button type="button" id="btn-mode-explore" class="mode-btn active" data-mode="explore">
+          Haritada Gezin
+        </button>
+        <button type="button" id="btn-mode-pick" class="mode-btn" data-mode="pick">
+          Nokta Seç
+        </button>
+      </div>
+
+      <div id="pick-confirm-bar" class="pick-confirm-bar card" hidden role="region" aria-label="Seçili nokta onayı">
+        <p class="confirm-popup-title">Seçili Noktayı Onayla</p>
+        <p id="pick-confirm-address" class="confirm-popup-address">—</p>
+        <p id="pick-confirm-sub" class="confirm-popup-sub">
+          Onaylarsanız mevcut analiz bu nokta için yenilenecektir.
+        </p>
+        <div class="confirm-popup-actions">
+          <button type="button" id="btn-pick-confirm" class="confirm-btn-yes">Analiz Et</button>
+          <button type="button" id="btn-pick-cancel" class="confirm-btn-no">Vazgeç</button>
+        </div>
+      </div>
+
+      <div id="map" class="map-canvas"></div>
+
+      <div id="map-filter-bar" class="map-filter-bar" aria-label="Harita Kategori Filtresi"></div>
+    </section>
+  </main>
+
+  <main id="view-compare" class="compare-view" hidden>
+    <div class="compare-inner">
+      <div class="compare-header card">
+        <div>
+          <h1 class="location-title">Konum Karşılaştırması</h1>
+          <p class="muted-text">
+            Eklediğiniz 2 ila 4 konumu aynı etki alanı, kıyaslama ölçeği ve öncelik ağırlıklarıyla yan yana değerlendirin. Detaylara dönmek için konum adına tıklayın.
+          </p>
+        </div>
+      </div>
+
+      <div id="compare-pills" class="compare-pills"></div>
+
+      <div id="compare-summary-banner" class="compare-summary card" hidden>
+        <div class="summary-badge">Öncelik Özeti</div>
+        <p id="compare-summary-text" class="compare-summary-text"></p>
+      </div>
+
+      <div id="compare-empty" class="card compare-empty">
+        <p>Karşılaştırma tablosunu görmek için en az <strong>2 konum</strong> eklemelisiniz.</p>
+        <p class="muted-text">Konum analizi ekranındaki <strong>Kıyasla</strong> butonunu kullanarak listeye nokta ekleyebilirsiniz.</p>
+        <div style="margin-top: 16px;">
+          <button type="button" id="btn-compare-sample" class="btn-outline">
+            Örnek Karşılaştırma: Kadıköy — Çankaya
+          </button>
+        </div>
+      </div>
+
+      <div id="compare-table-wrap" class="card table-wrap" hidden>
+        <table id="compare-table" class="compare-table"></table>
+      </div>
+    </div>
+  </main>
+
+  <div id="feedback-modal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="feedback-modal-title">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2 id="feedback-modal-title" class="modal-title">Geri Bildirim ve Veri Düzeltme</h2>
+        <button type="button" id="btn-close-feedback" class="icon-close" aria-label="Kapat">×</button>
+      </div>
+      <p class="muted-text modal-desc">
+        Eksik veya hatalı konum bilgisini, önerilerinizi ya da karşılaştığınız sorunları doğrudan iletebilirsiniz.
+      </p>
+      <form id="feedback-form" class="feedback-form">
+        <label class="field-label">
+          Seçili Konum
+          <input type="text" id="feedback-location" class="text-input" readonly />
+        </label>
+        <label class="field-label">
+          E-posta Adresiniz
+          <input type="email" id="feedback-email" class="text-input" placeholder="ornek@mail.com" required />
+        </label>
+        <label class="field-label">
+          Bildirim Türü
+          <select id="feedback-type" class="select-input">
+            <option value="missing">Haritada eksik mekan var</option>
+            <option value="wrong_category">Mekan yanlış kategoride görünüyor</option>
+            <option value="closed">Mekan kapanmış / taşınmış</option>
+            <option value="suggestion">Görüş / Özellik önerisi</option>
+            <option value="complaint">Şikayet / Hata bildirimi</option>
+            <option value="other">Diğer</option>
+          </select>
+        </label>
+        <label class="field-label">
+          Mesajınız
+          <textarea id="feedback-note" class="textarea-input" rows="3" placeholder="Örn: Burada yeni açılan bir aile sağlığı merkezi var veya şu özelliği eklerseniz harika olur..." required minlength="5"></textarea>
+        </label>
+        <div class="modal-footer">
+          <button type="button" id="btn-cancel-feedback" class="btn-ghost">Vazgeç</button>
+          <button type="submit" id="feedback-submit" class="btn-primary">Gönder</button>
+        </div>
+        <p id="feedback-status" class="feedback-status" hidden></p>
+      </form>
+    </div>
+  </div>
+
+  <script
+    src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+    crossorigin=""
+  ></script>
+  <script src="/js/app.js?v=19"></script>
+</body>
+</html>

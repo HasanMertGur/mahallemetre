@@ -1,0 +1,569 @@
+[
+  {
+    "key": "adana",
+    "province": "Adana",
+    "name": "Adana Şehir Merkezi",
+    "lat": 36.98636,
+    "lon": 35.32529
+  },
+  {
+    "key": "adiyaman",
+    "province": "Adıyaman",
+    "name": "Adıyaman Şehir Merkezi",
+    "lat": 37.7603,
+    "lon": 38.2773
+  },
+  {
+    "key": "afyonkarahisar",
+    "province": "Afyonkarahisar",
+    "name": "Afyonkarahisar Şehir Merkezi",
+    "lat": 38.75686,
+    "lon": 30.5387
+  },
+  {
+    "key": "aksaray",
+    "province": "Aksaray",
+    "name": "Aksaray Şehir Merkezi",
+    "lat": 38.37054,
+    "lon": 34.02691
+  },
+  {
+    "key": "amasya",
+    "province": "Amasya",
+    "name": "Amasya Şehir Merkezi",
+    "lat": 40.65032,
+    "lon": 35.83291
+  },
+  {
+    "key": "ankara",
+    "province": "Ankara",
+    "name": "Kızılay Meydanı",
+    "lat": 39.9208,
+    "lon": 32.8541
+  },
+  {
+    "key": "antalya",
+    "province": "Antalya",
+    "name": "Kaleiçi / Şehir Merkezi",
+    "lat": 36.8841,
+    "lon": 30.7056
+  },
+  {
+    "key": "ardahan",
+    "province": "Ardahan",
+    "name": "Ardahan Şehir Merkezi",
+    "lat": 41.1103,
+    "lon": 42.70356
+  },
+  {
+    "key": "artvin",
+    "province": "Artvin",
+    "name": "Artvin Şehir Merkezi",
+    "lat": 41.18308,
+    "lon": 41.82874
+  },
+  {
+    "key": "aydin",
+    "province": "Aydın",
+    "name": "Aydın Şehir Merkezi",
+    "lat": 37.84838,
+    "lon": 27.84359
+  },
+  {
+    "key": "agri",
+    "province": "Ağrı",
+    "name": "Ağrı Şehir Merkezi",
+    "lat": 39.71912,
+    "lon": 43.05049
+  },
+  {
+    "key": "balikesir",
+    "province": "Balıkesir",
+    "name": "Balıkesir Şehir Merkezi",
+    "lat": 39.64739,
+    "lon": 27.88798
+  },
+  {
+    "key": "bartin",
+    "province": "Bartın",
+    "name": "Bartın Şehir Merkezi",
+    "lat": 41.63505,
+    "lon": 32.33662
+  },
+  {
+    "key": "batman",
+    "province": "Batman",
+    "name": "Batman Şehir Merkezi",
+    "lat": 37.88357,
+    "lon": 41.12776
+  },
+  {
+    "key": "bayburt",
+    "province": "Bayburt",
+    "name": "Bayburt Şehir Merkezi",
+    "lat": 40.25516,
+    "lon": 40.2205
+  },
+  {
+    "key": "bilecik",
+    "province": "Bilecik",
+    "name": "Bilecik Şehir Merkezi",
+    "lat": 40.14351,
+    "lon": 29.97529
+  },
+  {
+    "key": "bingol",
+    "province": "Bingöl",
+    "name": "Bingöl Şehir Merkezi",
+    "lat": 38.88613,
+    "lon": 40.49723
+  },
+  {
+    "key": "bitlis",
+    "province": "Bitlis",
+    "name": "Bitlis Şehir Merkezi",
+    "lat": 38.40205,
+    "lon": 42.10846
+  },
+  {
+    "key": "bolu",
+    "province": "Bolu",
+    "name": "Bolu Şehir Merkezi",
+    "lat": 40.7333,
+    "lon": 31.61105
+  },
+  {
+    "key": "burdur",
+    "province": "Burdur",
+    "name": "Burdur Şehir Merkezi",
+    "lat": 37.72484,
+    "lon": 30.28873
+  },
+  {
+    "key": "bursa",
+    "province": "Bursa",
+    "name": "Heykel / Şehir Merkezi",
+    "lat": 40.1826,
+    "lon": 29.0665
+  },
+  {
+    "key": "denizli",
+    "province": "Denizli",
+    "name": "Denizli Şehir Merkezi",
+    "lat": 37.78279,
+    "lon": 29.09665
+  },
+  {
+    "key": "diyarbakir",
+    "province": "Diyarbakır",
+    "name": "Diyarbakır Şehir Merkezi",
+    "lat": 37.91622,
+    "lon": 40.23635
+  },
+  {
+    "key": "duzce",
+    "province": "Düzce",
+    "name": "Düzce Şehir Merkezi",
+    "lat": 40.83915,
+    "lon": 31.15954
+  },
+  {
+    "key": "edirne",
+    "province": "Edirne",
+    "name": "Edirne Şehir Merkezi",
+    "lat": 41.67593,
+    "lon": 26.55872
+  },
+  {
+    "key": "elazig",
+    "province": "Elazığ",
+    "name": "Elazığ Şehir Merkezi",
+    "lat": 38.67472,
+    "lon": 39.22271
+  },
+  {
+    "key": "erzincan",
+    "province": "Erzincan",
+    "name": "Erzincan Şehir Merkezi",
+    "lat": 39.74676,
+    "lon": 39.49103
+  },
+  {
+    "key": "erzurum",
+    "province": "Erzurum",
+    "name": "Erzurum Şehir Merkezi",
+    "lat": 39.90632,
+    "lon": 41.27277
+  },
+  {
+    "key": "eskisehir",
+    "province": "Eskişehir",
+    "name": "Eskişehir Şehir Merkezi",
+    "lat": 39.77439,
+    "lon": 30.51912
+  },
+  {
+    "key": "gaziantep",
+    "province": "Gaziantep",
+    "name": "Gaziantep Şehir Merkezi",
+    "lat": 37.06283,
+    "lon": 37.37926
+  },
+  {
+    "key": "giresun",
+    "province": "Giresun",
+    "name": "Giresun Şehir Merkezi",
+    "lat": 40.91763,
+    "lon": 38.38415
+  },
+  {
+    "key": "gumushane",
+    "province": "Gümüşhane",
+    "name": "Gümüşhane Şehir Merkezi",
+    "lat": 40.46178,
+    "lon": 39.47573
+  },
+  {
+    "key": "hakkari",
+    "province": "Hakkari",
+    "name": "Hakkari Şehir Merkezi",
+    "lat": 37.5767,
+    "lon": 43.73779
+  },
+  {
+    "key": "hatay",
+    "province": "Hatay",
+    "name": "Hatay Şehir Merkezi",
+    "lat": 36.20255,
+    "lon": 36.16029
+  },
+  {
+    "key": "isparta",
+    "province": "Isparta",
+    "name": "Isparta Şehir Merkezi",
+    "lat": 37.76367,
+    "lon": 30.55506
+  },
+  {
+    "key": "igdir",
+    "province": "Iğdır",
+    "name": "Iğdır Şehir Merkezi",
+    "lat": 39.92188,
+    "lon": 44.0468
+  },
+  {
+    "key": "kahramanmaras",
+    "province": "Kahramanmaraş",
+    "name": "Kahramanmaraş Şehir Merkezi",
+    "lat": 37.58127,
+    "lon": 36.92751
+  },
+  {
+    "key": "karabuk",
+    "province": "Karabük",
+    "name": "Karabük Şehir Merkezi",
+    "lat": 41.19554,
+    "lon": 32.62312
+  },
+  {
+    "key": "karaman",
+    "province": "Karaman",
+    "name": "Karaman Şehir Merkezi",
+    "lat": 37.18085,
+    "lon": 33.21946
+  },
+  {
+    "key": "kars",
+    "province": "Kars",
+    "name": "Kars Şehir Merkezi",
+    "lat": 40.60708,
+    "lon": 43.09475
+  },
+  {
+    "key": "kastamonu",
+    "province": "Kastamonu",
+    "name": "Kastamonu Şehir Merkezi",
+    "lat": 41.37654,
+    "lon": 33.77701
+  },
+  {
+    "key": "kayseri",
+    "province": "Kayseri",
+    "name": "Kayseri Şehir Merkezi",
+    "lat": 38.7219,
+    "lon": 35.48732
+  },
+  {
+    "key": "kilis",
+    "province": "Kilis",
+    "name": "Kilis Şehir Merkezi",
+    "lat": 36.71656,
+    "lon": 37.11461
+  },
+  {
+    "key": "kocaeli",
+    "province": "Kocaeli",
+    "name": "Kocaeli Şehir Merkezi",
+    "lat": 40.76539,
+    "lon": 29.94074
+  },
+  {
+    "key": "konya",
+    "province": "Konya",
+    "name": "Konya Şehir Merkezi",
+    "lat": 37.87273,
+    "lon": 32.49244
+  },
+  {
+    "key": "kutahya",
+    "province": "Kütahya",
+    "name": "Kütahya Şehir Merkezi",
+    "lat": 39.41991,
+    "lon": 29.98579
+  },
+  {
+    "key": "kirklareli",
+    "province": "Kırklareli",
+    "name": "Kırklareli Şehir Merkezi",
+    "lat": 41.73702,
+    "lon": 27.22355
+  },
+  {
+    "key": "kirikkale",
+    "province": "Kırıkkale",
+    "name": "Kırıkkale Şehir Merkezi",
+    "lat": 39.84105,
+    "lon": 33.50585
+  },
+  {
+    "key": "kirsehir",
+    "province": "Kırşehir",
+    "name": "Kırşehir Şehir Merkezi",
+    "lat": 39.14611,
+    "lon": 34.16056
+  },
+  {
+    "key": "malatya",
+    "province": "Malatya",
+    "name": "Malatya Şehir Merkezi",
+    "lat": 38.34868,
+    "lon": 38.31913
+  },
+  {
+    "key": "manisa",
+    "province": "Manisa",
+    "name": "Manisa Şehir Merkezi",
+    "lat": 38.61258,
+    "lon": 27.4334
+  },
+  {
+    "key": "mardin",
+    "province": "Mardin",
+    "name": "Mardin Şehir Merkezi",
+    "lat": 37.31326,
+    "lon": 40.73544
+  },
+  {
+    "key": "mersin",
+    "province": "Mersin",
+    "name": "Mersin Şehir Merkezi",
+    "lat": 36.79784,
+    "lon": 34.62984
+  },
+  {
+    "key": "mugla",
+    "province": "Muğla",
+    "name": "Muğla Şehir Merkezi",
+    "lat": 37.21518,
+    "lon": 28.36373
+  },
+  {
+    "key": "mus",
+    "province": "Muş",
+    "name": "Muş Şehir Merkezi",
+    "lat": 38.73222,
+    "lon": 41.48989
+  },
+  {
+    "key": "nevsehir",
+    "province": "Nevşehir",
+    "name": "Nevşehir Şehir Merkezi",
+    "lat": 38.62504,
+    "lon": 34.71507
+  },
+  {
+    "key": "nigde",
+    "province": "Niğde",
+    "name": "Niğde Şehir Merkezi",
+    "lat": 37.96985,
+    "lon": 34.67645
+  },
+  {
+    "key": "ordu",
+    "province": "Ordu",
+    "name": "Ordu Şehir Merkezi",
+    "lat": 40.98523,
+    "lon": 37.87977
+  },
+  {
+    "key": "osmaniye",
+    "province": "Osmaniye",
+    "name": "Osmaniye Şehir Merkezi",
+    "lat": 37.07336,
+    "lon": 36.25077
+  },
+  {
+    "key": "rize",
+    "province": "Rize",
+    "name": "Rize Şehir Merkezi",
+    "lat": 41.02482,
+    "lon": 40.51991
+  },
+  {
+    "key": "sakarya",
+    "province": "Sakarya",
+    "name": "Sakarya Şehir Merkezi",
+    "lat": 40.77263,
+    "lon": 30.40386
+  },
+  {
+    "key": "samsun",
+    "province": "Samsun",
+    "name": "Samsun Şehir Merkezi",
+    "lat": 41.29461,
+    "lon": 36.33206
+  },
+  {
+    "key": "siirt",
+    "province": "Siirt",
+    "name": "Siirt Şehir Merkezi",
+    "lat": 37.92736,
+    "lon": 41.94218
+  },
+  {
+    "key": "sinop",
+    "province": "Sinop",
+    "name": "Sinop Şehir Merkezi",
+    "lat": 42.02658,
+    "lon": 35.15115
+  },
+  {
+    "key": "sivas",
+    "province": "Sivas",
+    "name": "Sivas Şehir Merkezi",
+    "lat": 39.75036,
+    "lon": 37.01452
+  },
+  {
+    "key": "tekirdag",
+    "province": "Tekirdağ",
+    "name": "Tekirdağ Şehir Merkezi",
+    "lat": 40.97812,
+    "lon": 27.51078
+  },
+  {
+    "key": "tokat",
+    "province": "Tokat",
+    "name": "Tokat Şehir Merkezi",
+    "lat": 40.32335,
+    "lon": 36.55216
+  },
+  {
+    "key": "trabzon",
+    "province": "Trabzon",
+    "name": "Trabzon Şehir Merkezi",
+    "lat": 41.00546,
+    "lon": 39.73015
+  },
+  {
+    "key": "tunceli",
+    "province": "Tunceli",
+    "name": "Tunceli Şehir Merkezi",
+    "lat": 39.10606,
+    "lon": 39.54827
+  },
+  {
+    "key": "usak",
+    "province": "Uşak",
+    "name": "Uşak Şehir Merkezi",
+    "lat": 38.67404,
+    "lon": 29.40584
+  },
+  {
+    "key": "van",
+    "province": "Van",
+    "name": "Van Şehir Merkezi",
+    "lat": 38.50088,
+    "lon": 43.39461
+  },
+  {
+    "key": "yalova",
+    "province": "Yalova",
+    "name": "Yalova Şehir Merkezi",
+    "lat": 40.65825,
+    "lon": 29.26999
+  },
+  {
+    "key": "yozgat",
+    "province": "Yozgat",
+    "name": "Yozgat Şehir Merkezi",
+    "lat": 39.8222,
+    "lon": 34.8081
+  },
+  {
+    "key": "zonguldak",
+    "province": "Zonguldak",
+    "name": "Zonguldak Şehir Merkezi",
+    "lat": 41.45268,
+    "lon": 31.7876
+  },
+  {
+    "key": "canakkale",
+    "province": "Çanakkale",
+    "name": "Çanakkale Şehir Merkezi",
+    "lat": 40.14627,
+    "lon": 26.40289
+  },
+  {
+    "key": "cankiri",
+    "province": "Çankırı",
+    "name": "Çankırı Şehir Merkezi",
+    "lat": 40.59719,
+    "lon": 33.62127
+  },
+  {
+    "key": "corum",
+    "province": "Çorum",
+    "name": "Çorum Şehir Merkezi",
+    "lat": 40.54991,
+    "lon": 34.95373
+  },
+  {
+    "key": "istanbul",
+    "province": "İstanbul",
+    "name": "Taksim / Şehir Merkezi",
+    "lat": 41.0369,
+    "lon": 28.985
+  },
+  {
+    "key": "izmir",
+    "province": "İzmir",
+    "name": "Konak Meydanı",
+    "lat": 38.4192,
+    "lon": 27.1287
+  },
+  {
+    "key": "sanliurfa",
+    "province": "Şanlıurfa",
+    "name": "Şanlıurfa Şehir Merkezi",
+    "lat": 37.15962,
+    "lon": 38.79193
+  },
+  {
+    "key": "sirnak",
+    "province": "Şırnak",
+    "name": "Şırnak Şehir Merkezi",
+    "lat": 37.52196,
+    "lon": 42.45703
+  }
+]

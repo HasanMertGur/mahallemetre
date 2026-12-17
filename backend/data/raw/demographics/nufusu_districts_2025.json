@@ -1,0 +1,7786 @@
+[
+  {
+    "province_key": "adana",
+    "district_key": "seyhan",
+    "district_name": "Seyhan",
+    "total": 782204,
+    "male": 388700,
+    "female": 393504
+  },
+  {
+    "province_key": "adana",
+    "district_key": "yuregir",
+    "district_name": "Yüreğir",
+    "total": 396572,
+    "male": 198950,
+    "female": 197622
+  },
+  {
+    "province_key": "adana",
+    "district_key": "cukurova",
+    "district_name": "Çukurova",
+    "total": 380653,
+    "male": 182261,
+    "female": 198392
+  },
+  {
+    "province_key": "adana",
+    "district_key": "saricam",
+    "district_name": "Sarıçam",
+    "total": 263080,
+    "male": 137418,
+    "female": 125662
+  },
+  {
+    "province_key": "adana",
+    "district_key": "ceyhan",
+    "district_name": "Ceyhan",
+    "total": 156081,
+    "male": 78366,
+    "female": 77715
+  },
+  {
+    "province_key": "adana",
+    "district_key": "kozan",
+    "district_name": "Kozan",
+    "total": 132572,
+    "male": 66636,
+    "female": 65936
+  },
+  {
+    "province_key": "adana",
+    "district_key": "imamoglu",
+    "district_name": "İmamoğlu",
+    "total": 27196,
+    "male": 13758,
+    "female": 13438
+  },
+  {
+    "province_key": "adana",
+    "district_key": "karatas",
+    "district_name": "Karataş",
+    "total": 24005,
+    "male": 12239,
+    "female": 11766
+  },
+  {
+    "province_key": "adana",
+    "district_key": "karaisali",
+    "district_name": "Karaisalı",
+    "total": 22872,
+    "male": 11828,
+    "female": 11044
+  },
+  {
+    "province_key": "adana",
+    "district_key": "pozanti",
+    "district_name": "Pozantı",
+    "total": 19983,
+    "male": 10398,
+    "female": 9585
+  },
+  {
+    "province_key": "adana",
+    "district_key": "yumurtalik",
+    "district_name": "Yumurtalık",
+    "total": 17806,
+    "male": 9222,
+    "female": 8584
+  },
+  {
+    "province_key": "adana",
+    "district_key": "tufanbeyli",
+    "district_name": "Tufanbeyli",
+    "total": 16027,
+    "male": 8288,
+    "female": 7739
+  },
+  {
+    "province_key": "adana",
+    "district_key": "aladag",
+    "district_name": "Aladağ",
+    "total": 15839,
+    "male": 8321,
+    "female": 7518
+  },
+  {
+    "province_key": "adana",
+    "district_key": "feke",
+    "district_name": "Feke",
+    "total": 15586,
+    "male": 8290,
+    "female": 7296
+  },
+  {
+    "province_key": "adana",
+    "district_key": "saimbeyli",
+    "district_name": "Saimbeyli",
+    "total": 13133,
+    "male": 6939,
+    "female": 6194
+  },
+  {
+    "province_key": "adiyaman",
+    "district_key": "merkez",
+    "district_name": "Merkez",
+    "total": 296876,
+    "male": 149745,
+    "female": 147131
+  },
+  {
+    "province_key": "adiyaman",
+    "district_key": "kahta",
+    "district_name": "Kahta",
+    "total": 136769,
+    "male": 69579,
+    "female": 67190
+  },
+  {
+    "province_key": "adiyaman",
+    "district_key": "besni",
+    "district_name": "Besni",
+    "total": 75398,
+    "male": 38140,
+    "female": 37258
+  },
+  {
+    "province_key": "adiyaman",
+    "district_key": "golbasi",
+    "district_name": "Gölbaşı",
+    "total": 47917,
+    "male": 24190,
+    "female": 23727
+  },
+  {
+    "province_key": "adiyaman",
+    "district_key": "sincik",
+    "district_name": "Sincik",
+    "total": 15801,
+    "male": 8058,
+    "female": 7743
+  },
+  {
+    "province_key": "adiyaman",
+    "district_key": "celikhan",
+    "district_name": "Çelikhan",
+    "total": 14530,
+    "male": 7467,
+    "female": 7063
+  },
+  {
+    "province_key": "adiyaman",
+    "district_key": "gerger",
+    "district_name": "Gerger",
+    "total": 14497,
+    "male": 7398,
+    "female": 7099
+  },
+  {
+    "province_key": "adiyaman",
+    "district_key": "tut",
+    "district_name": "Tut",
+    "total": 9199,
+    "male": 4764,
+    "female": 4435
+  },
+  {
+    "province_key": "adiyaman",
+    "district_key": "samsat",
+    "district_name": "Samsat",
+    "total": 6834,
+    "male": 3540,
+    "female": 3294
+  },
+  {
+    "province_key": "afyonkarahisar",
+    "district_key": "merkez",
+    "district_name": "Merkez",
+    "total": 331982,
+    "male": 165935,
+    "female": 166047
+  },
+  {
+    "province_key": "afyonkarahisar",
+    "district_key": "sandikli",
+    "district_name": "Sandıklı",
+    "total": 54376,
+    "male": 26449,
+    "female": 27927
+  },
+  {
+    "province_key": "afyonkarahisar",
+    "district_key": "dinar",
+    "district_name": "Dinar",
+    "total": 46878,
+    "male": 23505,
+    "female": 23373
+  },
+  {
+    "province_key": "afyonkarahisar",
+    "district_key": "bolvadin",
+    "district_name": "Bolvadin",
+    "total": 45906,
+    "male": 24198,
+    "female": 21708
+  },
+  {
+    "province_key": "afyonkarahisar",
+    "district_key": "emirdag",
+    "district_name": "Emirdağ",
+    "total": 43350,
+    "male": 22140,
+    "female": 21210
+  },
+  {
+    "province_key": "afyonkarahisar",
+    "district_key": "sinanpasa",
+    "district_name": "Sinanpaşa",
+    "total": 38292,
+    "male": 19162,
+    "female": 19130
+  },
+  {
+    "province_key": "afyonkarahisar",
+    "district_key": "suhut",
+    "district_name": "Şuhut",
+    "total": 35303,
+    "male": 17551,
+    "female": 17752
+  },
+  {
+    "province_key": "afyonkarahisar",
+    "district_key": "cay",
+    "district_name": "Çay",
+    "total": 29140,
+    "male": 14339,
+    "female": 14801
+  },
+  {
+    "province_key": "afyonkarahisar",
+    "district_key": "ihsaniye",
+    "district_name": "İhsaniye",
+    "total": 27636,
+    "male": 14002,
+    "female": 13634
+  },
+  {
+    "province_key": "afyonkarahisar",
+    "district_key": "iscehisar",
+    "district_name": "İscehisar",
+    "total": 25220,
+    "male": 12823,
+    "female": 12397
+  },
+  {
+    "province_key": "afyonkarahisar",
+    "district_key": "cobanlar",
+    "district_name": "Çobanlar",
+    "total": 14457,
+    "male": 7295,
+    "female": 7162
+  },
+  {
+    "province_key": "afyonkarahisar",
+    "district_key": "sultandagi",
+    "district_name": "Sultandağı",
+    "total": 13641,
+    "male": 6585,
+    "female": 7056
+  },
+  {
+    "province_key": "afyonkarahisar",
+    "district_key": "dazkiri",
+    "district_name": "Dazkırı",
+    "total": 11723,
+    "male": 5909,
+    "female": 5814
+  },
+  {
+    "province_key": "afyonkarahisar",
+    "district_key": "basmakci",
+    "district_name": "Başmakçı",
+    "total": 9089,
+    "male": 4551,
+    "female": 4538
+  },
+  {
+    "province_key": "afyonkarahisar",
+    "district_key": "hocalar",
+    "district_name": "Hocalar",
+    "total": 8220,
+    "male": 4099,
+    "female": 4121
+  },
+  {
+    "province_key": "afyonkarahisar",
+    "district_key": "bayat",
+    "district_name": "Bayat",
+    "total": 7580,
+    "male": 3774,
+    "female": 3806
+  },
+  {
+    "province_key": "afyonkarahisar",
+    "district_key": "evciler",
+    "district_name": "Evciler",
+    "total": 7038,
+    "male": 3540,
+    "female": 3498
+  },
+  {
+    "province_key": "afyonkarahisar",
+    "district_key": "kiziloren",
+    "district_name": "Kızılören",
+    "total": 1977,
+    "male": 945,
+    "female": 1032
+  },
+  {
+    "province_key": "agri",
+    "district_key": "merkez",
+    "district_name": "Merkez",
+    "total": 150035,
+    "male": 75817,
+    "female": 74218
+  },
+  {
+    "province_key": "agri",
+    "district_key": "dogubayazit",
+    "district_name": "Doğubayazıt",
+    "total": 113699,
+    "male": 59355,
+    "female": 54344
+  },
+  {
+    "province_key": "agri",
+    "district_key": "patnos",
+    "district_name": "Patnos",
+    "total": 105968,
+    "male": 56233,
+    "female": 49735
+  },
+  {
+    "province_key": "agri",
+    "district_key": "diyadin",
+    "district_name": "Diyadin",
+    "total": 35439,
+    "male": 18444,
+    "female": 16995
+  },
+  {
+    "province_key": "agri",
+    "district_key": "eleskirt",
+    "district_name": "Eleşkirt",
+    "total": 28661,
+    "male": 14510,
+    "female": 14151
+  },
+  {
+    "province_key": "agri",
+    "district_key": "tutak",
+    "district_name": "Tutak",
+    "total": 25920,
+    "male": 13368,
+    "female": 12552
+  },
+  {
+    "province_key": "agri",
+    "district_key": "taslicay",
+    "district_name": "Taşlıçay",
+    "total": 17431,
+    "male": 8994,
+    "female": 8437
+  },
+  {
+    "province_key": "agri",
+    "district_key": "hamur",
+    "district_name": "Hamur",
+    "total": 14336,
+    "male": 7502,
+    "female": 6834
+  },
+  {
+    "province_key": "aksaray",
+    "district_key": "merkez",
+    "district_name": "Merkez",
+    "total": 327575,
+    "male": 163049,
+    "female": 164526
+  },
+  {
+    "province_key": "aksaray",
+    "district_key": "ortakoy",
+    "district_name": "Ortaköy",
+    "total": 31089,
+    "male": 15311,
+    "female": 15778
+  },
+  {
+    "province_key": "aksaray",
+    "district_key": "eskil",
+    "district_name": "Eskil",
+    "total": 27946,
+    "male": 14300,
+    "female": 13646
+  },
+  {
+    "province_key": "aksaray",
+    "district_key": "gulagac",
+    "district_name": "Gülağaç",
+    "total": 19099,
+    "male": 9696,
+    "female": 9403
+  },
+  {
+    "province_key": "aksaray",
+    "district_key": "sultanhani",
+    "district_name": "Sultanhanı",
+    "total": 12811,
+    "male": 6649,
+    "female": 6162
+  },
+  {
+    "province_key": "aksaray",
+    "district_key": "guzelyurt",
+    "district_name": "Güzelyurt",
+    "total": 10419,
+    "male": 5277,
+    "female": 5142
+  },
+  {
+    "province_key": "aksaray",
+    "district_key": "agacoren",
+    "district_name": "Ağaçören",
+    "total": 7480,
+    "male": 3779,
+    "female": 3701
+  },
+  {
+    "province_key": "aksaray",
+    "district_key": "sariyahsi",
+    "district_name": "Sarıyahşi",
+    "total": 4717,
+    "male": 2380,
+    "female": 2337
+  },
+  {
+    "province_key": "amasya",
+    "district_key": "merkez",
+    "district_name": "Merkez",
+    "total": 151433,
+    "male": 77218,
+    "female": 74215
+  },
+  {
+    "province_key": "amasya",
+    "district_key": "merzifon",
+    "district_name": "Merzifon",
+    "total": 77077,
+    "male": 38099,
+    "female": 38978
+  },
+  {
+    "province_key": "amasya",
+    "district_key": "suluova",
+    "district_name": "Suluova",
+    "total": 46928,
+    "male": 23299,
+    "female": 23629
+  },
+  {
+    "province_key": "amasya",
+    "district_key": "tasova",
+    "district_name": "Taşova",
+    "total": 30034,
+    "male": 14803,
+    "female": 15231
+  },
+  {
+    "province_key": "amasya",
+    "district_key": "gumushacikoy",
+    "district_name": "Gümüşhacıköy",
+    "total": 22319,
+    "male": 11406,
+    "female": 10913
+  },
+  {
+    "province_key": "amasya",
+    "district_key": "goynucek",
+    "district_name": "Göynücek",
+    "total": 10823,
+    "male": 5528,
+    "female": 5295
+  },
+  {
+    "province_key": "amasya",
+    "district_key": "hamamozu",
+    "district_name": "Hamamözü",
+    "total": 3628,
+    "male": 1749,
+    "female": 1879
+  },
+  {
+    "province_key": "ankara",
+    "district_key": "cankaya",
+    "district_name": "Çankaya",
+    "total": 952198,
+    "male": 454348,
+    "female": 497850
+  },
+  {
+    "province_key": "ankara",
+    "district_key": "kecioren",
+    "district_name": "Keçiören",
+    "total": 931722,
+    "male": 453877,
+    "female": 477845
+  },
+  {
+    "province_key": "ankara",
+    "district_key": "yenimahalle",
+    "district_name": "Yenimahalle",
+    "total": 721531,
+    "male": 348199,
+    "female": 373332
+  },
+  {
+    "province_key": "ankara",
+    "district_key": "mamak",
+    "district_name": "Mamak",
+    "total": 690329,
+    "male": 340882,
+    "female": 349447
+  },
+  {
+    "province_key": "ankara",
+    "district_key": "etimesgut",
+    "district_name": "Etimesgut",
+    "total": 632458,
+    "male": 311010,
+    "female": 321448
+  },
+  {
+    "province_key": "ankara",
+    "district_key": "sincan",
+    "district_name": "Sincan",
+    "total": 605366,
+    "male": 311371,
+    "female": 293995
+  },
+  {
+    "province_key": "ankara",
+    "district_key": "altindag",
+    "district_name": "Altındağ",
+    "total": 418072,
+    "male": 209138,
+    "female": 208934
+  },
+  {
+    "province_key": "ankara",
+    "district_key": "golbasi",
+    "district_name": "Gölbaşı",
+    "total": 172810,
+    "male": 87854,
+    "female": 84956
+  },
+  {
+    "province_key": "ankara",
+    "district_key": "pursaklar",
+    "district_name": "Pursaklar",
+    "total": 168881,
+    "male": 83688,
+    "female": 85193
+  },
+  {
+    "province_key": "ankara",
+    "district_key": "polatli",
+    "district_name": "Polatlı",
+    "total": 131894,
+    "male": 65902,
+    "female": 65992
+  },
+  {
+    "province_key": "ankara",
+    "district_key": "cubuk",
+    "district_name": "Çubuk",
+    "total": 101437,
+    "male": 49585,
+    "female": 51852
+  },
+  {
+    "province_key": "ankara",
+    "district_key": "kahramankazan",
+    "district_name": "Kahramankazan",
+    "total": 63143,
+    "male": 32478,
+    "female": 30665
+  },
+  {
+    "province_key": "ankara",
+    "district_key": "beypazari",
+    "district_name": "Beypazarı",
+    "total": 48359,
+    "male": 24071,
+    "female": 24288
+  },
+  {
+    "province_key": "ankara",
+    "district_key": "akyurt",
+    "district_name": "Akyurt",
+    "total": 46956,
+    "male": 23287,
+    "female": 23669
+  },
+  {
+    "province_key": "ankara",
+    "district_key": "elmadag",
+    "district_name": "Elmadağ",
+    "total": 45644,
+    "male": 22913,
+    "female": 22731
+  },
+  {
+    "province_key": "ankara",
+    "district_key": "sereflikochisar",
+    "district_name": "Şereflikoçhisar",
+    "total": 32831,
+    "male": 16437,
+    "female": 16394
+  },
+  {
+    "province_key": "ankara",
+    "district_key": "kizilcahamam",
+    "district_name": "Kızılcahamam",
+    "total": 27841,
+    "male": 14234,
+    "female": 13607
+  },
+  {
+    "province_key": "ankara",
+    "district_key": "nallihan",
+    "district_name": "Nallıhan",
+    "total": 26083,
+    "male": 13016,
+    "female": 13067
+  },
+  {
+    "province_key": "ankara",
+    "district_key": "haymana",
+    "district_name": "Haymana",
+    "total": 25798,
+    "male": 13602,
+    "female": 12196
+  },
+  {
+    "province_key": "ankara",
+    "district_key": "bala",
+    "district_name": "Bala",
+    "total": 20109,
+    "male": 11083,
+    "female": 9026
+  },
+  {
+    "province_key": "ankara",
+    "district_key": "ayas",
+    "district_name": "Ayaş",
+    "total": 13136,
+    "male": 6993,
+    "female": 6143
+  },
+  {
+    "province_key": "ankara",
+    "district_key": "kalecik",
+    "district_name": "Kalecik",
+    "total": 12564,
+    "male": 6769,
+    "female": 5795
+  },
+  {
+    "province_key": "ankara",
+    "district_key": "camlidere",
+    "district_name": "Çamlıdere",
+    "total": 10203,
+    "male": 5536,
+    "female": 4667
+  },
+  {
+    "province_key": "ankara",
+    "district_key": "gudul",
+    "district_name": "Güdül",
+    "total": 8028,
+    "male": 4108,
+    "female": 3920
+  },
+  {
+    "province_key": "ankara",
+    "district_key": "evren",
+    "district_name": "Evren",
+    "total": 2927,
+    "male": 1472,
+    "female": 1455
+  },
+  {
+    "province_key": "antalya",
+    "district_key": "kepez",
+    "district_name": "Kepez",
+    "total": 649102,
+    "male": 328855,
+    "female": 320247
+  },
+  {
+    "province_key": "antalya",
+    "district_key": "muratpasa",
+    "district_name": "Muratpaşa",
+    "total": 510887,
+    "male": 248323,
+    "female": 262564
+  },
+  {
+    "province_key": "antalya",
+    "district_key": "alanya",
+    "district_name": "Alanya",
+    "total": 371547,
+    "male": 187937,
+    "female": 183610
+  },
+  {
+    "province_key": "antalya",
+    "district_key": "manavgat",
+    "district_name": "Manavgat",
+    "total": 266480,
+    "male": 137240,
+    "female": 129240
+  },
+  {
+    "province_key": "antalya",
+    "district_key": "konyaalti",
+    "district_name": "Konyaaltı",
+    "total": 199414,
+    "male": 94717,
+    "female": 104697
+  },
+  {
+    "province_key": "antalya",
+    "district_key": "serik",
+    "district_name": "Serik",
+    "total": 147062,
+    "male": 74795,
+    "female": 72267
+  },
+  {
+    "province_key": "antalya",
+    "district_key": "dosemealti",
+    "district_name": "Döşemealtı",
+    "total": 97121,
+    "male": 51506,
+    "female": 45615
+  },
+  {
+    "province_key": "antalya",
+    "district_key": "aksu",
+    "district_name": "Aksu",
+    "total": 87070,
+    "male": 44515,
+    "female": 42555
+  },
+  {
+    "province_key": "antalya",
+    "district_key": "kumluca",
+    "district_name": "Kumluca",
+    "total": 75588,
+    "male": 38154,
+    "female": 37434
+  },
+  {
+    "province_key": "antalya",
+    "district_key": "kas",
+    "district_name": "Kaş",
+    "total": 63957,
+    "male": 33024,
+    "female": 30933
+  },
+  {
+    "province_key": "antalya",
+    "district_key": "korkuteli",
+    "district_name": "Korkuteli",
+    "total": 58381,
+    "male": 29384,
+    "female": 28997
+  },
+  {
+    "province_key": "antalya",
+    "district_key": "gazipasa",
+    "district_name": "Gazipaşa",
+    "total": 55850,
+    "male": 28161,
+    "female": 27689
+  },
+  {
+    "province_key": "antalya",
+    "district_key": "finike",
+    "district_name": "Finike",
+    "total": 52436,
+    "male": 26287,
+    "female": 26149
+  },
+  {
+    "province_key": "antalya",
+    "district_key": "kemer",
+    "district_name": "Kemer",
+    "total": 52339,
+    "male": 26978,
+    "female": 25361
+  },
+  {
+    "province_key": "antalya",
+    "district_key": "elmali",
+    "district_name": "Elmalı",
+    "total": 41550,
+    "male": 21993,
+    "female": 19557
+  },
+  {
+    "province_key": "antalya",
+    "district_key": "demre",
+    "district_name": "Demre",
+    "total": 28075,
+    "male": 14401,
+    "female": 13674
+  },
+  {
+    "province_key": "antalya",
+    "district_key": "akseki",
+    "district_name": "Akseki",
+    "total": 10609,
+    "male": 5570,
+    "female": 5039
+  },
+  {
+    "province_key": "antalya",
+    "district_key": "gundogmus",
+    "district_name": "Gündoğmuş",
+    "total": 6953,
+    "male": 3473,
+    "female": 3480
+  },
+  {
+    "province_key": "antalya",
+    "district_key": "ibradi",
+    "district_name": "İbradı",
+    "total": 3256,
+    "male": 1701,
+    "female": 1555
+  },
+  {
+    "province_key": "ardahan",
+    "district_key": "merkez",
+    "district_name": "Merkez",
+    "total": 42136,
+    "male": 21701,
+    "female": 20435
+  },
+  {
+    "province_key": "ardahan",
+    "district_key": "gole",
+    "district_name": "Göle",
+    "total": 22038,
+    "male": 11539,
+    "female": 10499
+  },
+  {
+    "province_key": "ardahan",
+    "district_key": "cildir",
+    "district_name": "Çıldır",
+    "total": 8048,
+    "male": 4226,
+    "female": 3822
+  },
+  {
+    "province_key": "ardahan",
+    "district_key": "hanak",
+    "district_name": "Hanak",
+    "total": 7668,
+    "male": 4041,
+    "female": 3627
+  },
+  {
+    "province_key": "ardahan",
+    "district_key": "posof",
+    "district_name": "Posof",
+    "total": 5976,
+    "male": 3132,
+    "female": 2844
+  },
+  {
+    "province_key": "ardahan",
+    "district_key": "damal",
+    "district_name": "Damal",
+    "total": 4526,
+    "male": 2420,
+    "female": 2106
+  },
+  {
+    "province_key": "artvin",
+    "district_key": "merkez",
+    "district_name": "Merkez",
+    "total": 35710,
+    "male": 17366,
+    "female": 18344
+  },
+  {
+    "province_key": "artvin",
+    "district_key": "hopa",
+    "district_name": "Hopa",
+    "total": 27844,
+    "male": 13877,
+    "female": 13967
+  },
+  {
+    "province_key": "artvin",
+    "district_key": "arhavi",
+    "district_name": "Arhavi",
+    "total": 22025,
+    "male": 10869,
+    "female": 11156
+  },
+  {
+    "province_key": "artvin",
+    "district_key": "borcka",
+    "district_name": "Borçka",
+    "total": 21628,
+    "male": 11046,
+    "female": 10582
+  },
+  {
+    "province_key": "artvin",
+    "district_key": "yusufeli",
+    "district_name": "Yusufeli",
+    "total": 17564,
+    "male": 8823,
+    "female": 8741
+  },
+  {
+    "province_key": "artvin",
+    "district_key": "savsat",
+    "district_name": "Şavşat",
+    "total": 16151,
+    "male": 8094,
+    "female": 8057
+  },
+  {
+    "province_key": "artvin",
+    "district_key": "ardanuc",
+    "district_name": "Ardanuç",
+    "total": 10889,
+    "male": 5713,
+    "female": 5176
+  },
+  {
+    "province_key": "artvin",
+    "district_key": "kemalpasa",
+    "district_name": "Kemalpaşa",
+    "total": 9263,
+    "male": 4744,
+    "female": 4519
+  },
+  {
+    "province_key": "artvin",
+    "district_key": "murgul",
+    "district_name": "Murgul",
+    "total": 6457,
+    "male": 3374,
+    "female": 3083
+  },
+  {
+    "province_key": "aydin",
+    "district_key": "efeler",
+    "district_name": "Efeler",
+    "total": 310241,
+    "male": 151973,
+    "female": 158268
+  },
+  {
+    "province_key": "aydin",
+    "district_key": "nazilli",
+    "district_name": "Nazilli",
+    "total": 162156,
+    "male": 79958,
+    "female": 82198
+  },
+  {
+    "province_key": "aydin",
+    "district_key": "kusadasi",
+    "district_name": "Kuşadası",
+    "total": 141431,
+    "male": 69796,
+    "female": 71635
+  },
+  {
+    "province_key": "aydin",
+    "district_key": "soke",
+    "district_name": "Söke",
+    "total": 123843,
+    "male": 61886,
+    "female": 61957
+  },
+  {
+    "province_key": "aydin",
+    "district_key": "didim",
+    "district_name": "Didim",
+    "total": 103141,
+    "male": 51930,
+    "female": 51211
+  },
+  {
+    "province_key": "aydin",
+    "district_key": "incirliova",
+    "district_name": "İncirliova",
+    "total": 58230,
+    "male": 28807,
+    "female": 29423
+  },
+  {
+    "province_key": "aydin",
+    "district_key": "cine",
+    "district_name": "Çine",
+    "total": 47906,
+    "male": 23789,
+    "female": 24117
+  },
+  {
+    "province_key": "aydin",
+    "district_key": "germencik",
+    "district_name": "Germencik",
+    "total": 44697,
+    "male": 22284,
+    "female": 22413
+  },
+  {
+    "province_key": "aydin",
+    "district_key": "bozdogan",
+    "district_name": "Bozdoğan",
+    "total": 31624,
+    "male": 15845,
+    "female": 15779
+  },
+  {
+    "province_key": "aydin",
+    "district_key": "kosk",
+    "district_name": "Köşk",
+    "total": 28307,
+    "male": 14406,
+    "female": 13901
+  },
+  {
+    "province_key": "aydin",
+    "district_key": "kuyucak",
+    "district_name": "Kuyucak",
+    "total": 26196,
+    "male": 13294,
+    "female": 12902
+  },
+  {
+    "province_key": "aydin",
+    "district_key": "kocarli",
+    "district_name": "Koçarlı",
+    "total": 22234,
+    "male": 11249,
+    "female": 10985
+  },
+  {
+    "province_key": "aydin",
+    "district_key": "sultanhisar",
+    "district_name": "Sultanhisar",
+    "total": 19791,
+    "male": 9594,
+    "female": 10197
+  },
+  {
+    "province_key": "aydin",
+    "district_key": "karacasu",
+    "district_name": "Karacasu",
+    "total": 17225,
+    "male": 8532,
+    "female": 8693
+  },
+  {
+    "province_key": "aydin",
+    "district_key": "buharkent",
+    "district_name": "Buharkent",
+    "total": 13137,
+    "male": 6460,
+    "female": 6677
+  },
+  {
+    "province_key": "aydin",
+    "district_key": "yenipazar",
+    "district_name": "Yenipazar",
+    "total": 11596,
+    "male": 5597,
+    "female": 5999
+  },
+  {
+    "province_key": "aydin",
+    "district_key": "karpuzlu",
+    "district_name": "Karpuzlu",
+    "total": 10352,
+    "male": 5136,
+    "female": 5216
+  },
+  {
+    "province_key": "balikesir",
+    "district_key": "karesi",
+    "district_name": "Karesi",
+    "total": 189444,
+    "male": 91626,
+    "female": 97818
+  },
+  {
+    "province_key": "balikesir",
+    "district_key": "altieylul",
+    "district_name": "Altıeylül",
+    "total": 188858,
+    "male": 95949,
+    "female": 92909
+  },
+  {
+    "province_key": "balikesir",
+    "district_key": "edremit",
+    "district_name": "Edremit",
+    "total": 176251,
+    "male": 85582,
+    "female": 90669
+  },
+  {
+    "province_key": "balikesir",
+    "district_key": "bandirma",
+    "district_name": "Bandırma",
+    "total": 169476,
+    "male": 85389,
+    "female": 84087
+  },
+  {
+    "province_key": "balikesir",
+    "district_key": "ayvalik",
+    "district_name": "Ayvalık",
+    "total": 75815,
+    "male": 36786,
+    "female": 39029
+  },
+  {
+    "province_key": "balikesir",
+    "district_key": "gonen",
+    "district_name": "Gönen",
+    "total": 75730,
+    "male": 38034,
+    "female": 37696
+  },
+  {
+    "province_key": "balikesir",
+    "district_key": "burhaniye",
+    "district_name": "Burhaniye",
+    "total": 68370,
+    "male": 34308,
+    "female": 34062
+  },
+  {
+    "province_key": "balikesir",
+    "district_key": "bigadic",
+    "district_name": "Bigadiç",
+    "total": 49275,
+    "male": 24793,
+    "female": 24482
+  },
+  {
+    "province_key": "balikesir",
+    "district_key": "susurluk",
+    "district_name": "Susurluk",
+    "total": 37676,
+    "male": 18709,
+    "female": 18967
+  },
+  {
+    "province_key": "balikesir",
+    "district_key": "dursunbey",
+    "district_name": "Dursunbey",
+    "total": 32168,
+    "male": 15885,
+    "female": 16283
+  },
+  {
+    "province_key": "balikesir",
+    "district_key": "erdek",
+    "district_name": "Erdek",
+    "total": 32080,
+    "male": 16095,
+    "female": 15985
+  },
+  {
+    "province_key": "balikesir",
+    "district_key": "sindirgi",
+    "district_name": "Sındırgı",
+    "total": 31482,
+    "male": 15308,
+    "female": 16174
+  },
+  {
+    "province_key": "balikesir",
+    "district_key": "ivrindi",
+    "district_name": "İvrindi",
+    "total": 31295,
+    "male": 15668,
+    "female": 15627
+  },
+  {
+    "province_key": "balikesir",
+    "district_key": "havran",
+    "district_name": "Havran",
+    "total": 28152,
+    "male": 14001,
+    "female": 14151
+  },
+  {
+    "province_key": "balikesir",
+    "district_key": "kepsut",
+    "district_name": "Kepsut",
+    "total": 21386,
+    "male": 11897,
+    "female": 9489
+  },
+  {
+    "province_key": "balikesir",
+    "district_key": "gomec",
+    "district_name": "Gömeç",
+    "total": 19020,
+    "male": 9482,
+    "female": 9538
+  },
+  {
+    "province_key": "balikesir",
+    "district_key": "manyas",
+    "district_name": "Manyas",
+    "total": 17650,
+    "male": 8739,
+    "female": 8911
+  },
+  {
+    "province_key": "balikesir",
+    "district_key": "savastepe",
+    "district_name": "Savaştepe",
+    "total": 16266,
+    "male": 8171,
+    "female": 8095
+  },
+  {
+    "province_key": "balikesir",
+    "district_key": "balya",
+    "district_name": "Balya",
+    "total": 12296,
+    "male": 6189,
+    "female": 6107
+  },
+  {
+    "province_key": "balikesir",
+    "district_key": "marmara",
+    "district_name": "Marmara",
+    "total": 11827,
+    "male": 6260,
+    "female": 5567
+  },
+  {
+    "province_key": "bartin",
+    "district_key": "merkez",
+    "district_name": "Merkez",
+    "total": 163766,
+    "male": 80466,
+    "female": 83300
+  },
+  {
+    "province_key": "bartin",
+    "district_key": "ulus",
+    "district_name": "Ulus",
+    "total": 22876,
+    "male": 11692,
+    "female": 11184
+  },
+  {
+    "province_key": "bartin",
+    "district_key": "amasra",
+    "district_name": "Amasra",
+    "total": 13705,
+    "male": 6976,
+    "female": 6729
+  },
+  {
+    "province_key": "bartin",
+    "district_key": "kurucasile",
+    "district_name": "Kurucaşile",
+    "total": 6316,
+    "male": 3260,
+    "female": 3056
+  },
+  {
+    "province_key": "batman",
+    "district_key": "merkez",
+    "district_name": "Merkez",
+    "total": 517785,
+    "male": 259906,
+    "female": 257879
+  },
+  {
+    "province_key": "batman",
+    "district_key": "kozluk",
+    "district_name": "Kozluk",
+    "total": 58781,
+    "male": 29755,
+    "female": 29026
+  },
+  {
+    "province_key": "batman",
+    "district_key": "besiri",
+    "district_name": "Beşiri",
+    "total": 31864,
+    "male": 17654,
+    "female": 14210
+  },
+  {
+    "province_key": "batman",
+    "district_key": "sason",
+    "district_name": "Sason",
+    "total": 28150,
+    "male": 14677,
+    "female": 13473
+  },
+  {
+    "province_key": "batman",
+    "district_key": "gercus",
+    "district_name": "Gercüş",
+    "total": 18894,
+    "male": 9719,
+    "female": 9175
+  },
+  {
+    "province_key": "batman",
+    "district_key": "hasankeyf",
+    "district_name": "Hasankeyf",
+    "total": 7152,
+    "male": 3671,
+    "female": 3481
+  },
+  {
+    "province_key": "bayburt",
+    "district_key": "merkez",
+    "district_name": "Merkez",
+    "total": 68715,
+    "male": 34821,
+    "female": 33894
+  },
+  {
+    "province_key": "bayburt",
+    "district_key": "demirozu",
+    "district_name": "Demirözü",
+    "total": 8139,
+    "male": 4167,
+    "female": 3972
+  },
+  {
+    "province_key": "bayburt",
+    "district_key": "aydintepe",
+    "district_name": "Aydıntepe",
+    "total": 5982,
+    "male": 3010,
+    "female": 2972
+  },
+  {
+    "province_key": "bilecik",
+    "district_key": "merkez",
+    "district_name": "Merkez",
+    "total": 82863,
+    "male": 41839,
+    "female": 41024
+  },
+  {
+    "province_key": "bilecik",
+    "district_key": "bozuyuk",
+    "district_name": "Bozüyük",
+    "total": 81332,
+    "male": 40965,
+    "female": 40367
+  },
+  {
+    "province_key": "bilecik",
+    "district_key": "osmaneli",
+    "district_name": "Osmaneli",
+    "total": 22025,
+    "male": 11075,
+    "female": 10950
+  },
+  {
+    "province_key": "bilecik",
+    "district_key": "sogut",
+    "district_name": "Söğüt",
+    "total": 18284,
+    "male": 9117,
+    "female": 9167
+  },
+  {
+    "province_key": "bilecik",
+    "district_key": "golpazari",
+    "district_name": "Gölpazarı",
+    "total": 10049,
+    "male": 5668,
+    "female": 4381
+  },
+  {
+    "province_key": "bilecik",
+    "district_key": "pazaryeri",
+    "district_name": "Pazaryeri",
+    "total": 9671,
+    "male": 4807,
+    "female": 4864
+  },
+  {
+    "province_key": "bilecik",
+    "district_key": "yenipazar",
+    "district_name": "Yenipazar",
+    "total": 2692,
+    "male": 1311,
+    "female": 1381
+  },
+  {
+    "province_key": "bilecik",
+    "district_key": "inhisar",
+    "district_name": "İnhisar",
+    "total": 2079,
+    "male": 1051,
+    "female": 1028
+  },
+  {
+    "province_key": "bingol",
+    "district_key": "merkez",
+    "district_name": "Merkez",
+    "total": 175438,
+    "male": 86604,
+    "female": 88834
+  },
+  {
+    "province_key": "bingol",
+    "district_key": "solhan",
+    "district_name": "Solhan",
+    "total": 33233,
+    "male": 16712,
+    "female": 16521
+  },
+  {
+    "province_key": "bingol",
+    "district_key": "genc",
+    "district_name": "Genç",
+    "total": 31654,
+    "male": 16421,
+    "female": 15233
+  },
+  {
+    "province_key": "bingol",
+    "district_key": "karliova",
+    "district_name": "Karlıova",
+    "total": 25265,
+    "male": 12933,
+    "female": 12332
+  },
+  {
+    "province_key": "bingol",
+    "district_key": "adakli",
+    "district_name": "Adaklı",
+    "total": 7491,
+    "male": 3901,
+    "female": 3590
+  },
+  {
+    "province_key": "bingol",
+    "district_key": "kigi",
+    "district_name": "Kiğı",
+    "total": 4487,
+    "male": 2541,
+    "female": 1946
+  },
+  {
+    "province_key": "bingol",
+    "district_key": "yedisu",
+    "district_name": "Yedisu",
+    "total": 2842,
+    "male": 1582,
+    "female": 1260
+  },
+  {
+    "province_key": "bingol",
+    "district_key": "yayladere",
+    "district_name": "Yayladere",
+    "total": 1889,
+    "male": 1137,
+    "female": 752
+  },
+  {
+    "province_key": "bitlis",
+    "district_key": "tatvan",
+    "district_name": "Tatvan",
+    "total": 105045,
+    "male": 54264,
+    "female": 50781
+  },
+  {
+    "province_key": "bitlis",
+    "district_key": "merkez",
+    "district_name": "Merkez",
+    "total": 74904,
+    "male": 38366,
+    "female": 36538
+  },
+  {
+    "province_key": "bitlis",
+    "district_key": "guroymak",
+    "district_name": "Güroymak",
+    "total": 49372,
+    "male": 25597,
+    "female": 23775
+  },
+  {
+    "province_key": "bitlis",
+    "district_key": "ahlat",
+    "district_name": "Ahlat",
+    "total": 45637,
+    "male": 24303,
+    "female": 21334
+  },
+  {
+    "province_key": "bitlis",
+    "district_key": "hizan",
+    "district_name": "Hizan",
+    "total": 29948,
+    "male": 15246,
+    "female": 14702
+  },
+  {
+    "province_key": "bitlis",
+    "district_key": "adilcevaz",
+    "district_name": "Adilcevaz",
+    "total": 28769,
+    "male": 14720,
+    "female": 14049
+  },
+  {
+    "province_key": "bitlis",
+    "district_key": "mutki",
+    "district_name": "Mutki",
+    "total": 26748,
+    "male": 14105,
+    "female": 12643
+  },
+  {
+    "province_key": "bolu",
+    "district_key": "merkez",
+    "district_name": "Merkez",
+    "total": 222589,
+    "male": 108661,
+    "female": 113928
+  },
+  {
+    "province_key": "bolu",
+    "district_key": "gerede",
+    "district_name": "Gerede",
+    "total": 37196,
+    "male": 19806,
+    "female": 17390
+  },
+  {
+    "province_key": "bolu",
+    "district_key": "mudurnu",
+    "district_name": "Mudurnu",
+    "total": 18101,
+    "male": 9361,
+    "female": 8740
+  },
+  {
+    "province_key": "bolu",
+    "district_key": "goynuk",
+    "district_name": "Göynük",
+    "total": 14257,
+    "male": 7424,
+    "female": 6833
+  },
+  {
+    "province_key": "bolu",
+    "district_key": "mengen",
+    "district_name": "Mengen",
+    "total": 14152,
+    "male": 7192,
+    "female": 6960
+  },
+  {
+    "province_key": "bolu",
+    "district_key": "yenicaga",
+    "district_name": "Yeniçağa",
+    "total": 6443,
+    "male": 3256,
+    "female": 3187
+  },
+  {
+    "province_key": "bolu",
+    "district_key": "dortdivan",
+    "district_name": "Dörtdivan",
+    "total": 6214,
+    "male": 3110,
+    "female": 3104
+  },
+  {
+    "province_key": "bolu",
+    "district_key": "seben",
+    "district_name": "Seben",
+    "total": 4438,
+    "male": 2171,
+    "female": 2267
+  },
+  {
+    "province_key": "bolu",
+    "district_key": "kibriscik",
+    "district_name": "Kıbrıscık",
+    "total": 3783,
+    "male": 2008,
+    "female": 1775
+  },
+  {
+    "province_key": "burdur",
+    "district_key": "merkez",
+    "district_name": "Merkez",
+    "total": 120832,
+    "male": 62111,
+    "female": 58721
+  },
+  {
+    "province_key": "burdur",
+    "district_key": "bucak",
+    "district_name": "Bucak",
+    "total": 68312,
+    "male": 34045,
+    "female": 34267
+  },
+  {
+    "province_key": "burdur",
+    "district_key": "golhisar",
+    "district_name": "Gölhisar",
+    "total": 23969,
+    "male": 11899,
+    "female": 12070
+  },
+  {
+    "province_key": "burdur",
+    "district_key": "yesilova",
+    "district_name": "Yeşilova",
+    "total": 13915,
+    "male": 6753,
+    "female": 7162
+  },
+  {
+    "province_key": "burdur",
+    "district_key": "cavdir",
+    "district_name": "Çavdır",
+    "total": 12539,
+    "male": 6263,
+    "female": 6276
+  },
+  {
+    "province_key": "burdur",
+    "district_key": "tefenni",
+    "district_name": "Tefenni",
+    "total": 9514,
+    "male": 4704,
+    "female": 4810
+  },
+  {
+    "province_key": "burdur",
+    "district_key": "karamanli",
+    "district_name": "Karamanlı",
+    "total": 8097,
+    "male": 3997,
+    "female": 4100
+  },
+  {
+    "province_key": "burdur",
+    "district_key": "aglasun",
+    "district_name": "Ağlasun",
+    "total": 7347,
+    "male": 3666,
+    "female": 3681
+  },
+  {
+    "province_key": "burdur",
+    "district_key": "altinyayla",
+    "district_name": "Altınyayla",
+    "total": 5060,
+    "male": 2552,
+    "female": 2508
+  },
+  {
+    "province_key": "burdur",
+    "district_key": "celtikci",
+    "district_name": "Çeltikçi",
+    "total": 4914,
+    "male": 2343,
+    "female": 2571
+  },
+  {
+    "province_key": "burdur",
+    "district_key": "kemer",
+    "district_name": "Kemer",
+    "total": 2727,
+    "male": 1356,
+    "female": 1371
+  },
+  {
+    "province_key": "bursa",
+    "district_key": "osmangazi",
+    "district_name": "Osmangazi",
+    "total": 886111,
+    "male": 443448,
+    "female": 442663
+  },
+  {
+    "province_key": "bursa",
+    "district_key": "yildirim",
+    "district_name": "Yıldırım",
+    "total": 654589,
+    "male": 328402,
+    "female": 326187
+  },
+  {
+    "province_key": "bursa",
+    "district_key": "nilufer",
+    "district_name": "Nilüfer",
+    "total": 578059,
+    "male": 284545,
+    "female": 293514
+  },
+  {
+    "province_key": "bursa",
+    "district_key": "inegol",
+    "district_name": "İnegöl",
+    "total": 306004,
+    "male": 154061,
+    "female": 151943
+  },
+  {
+    "province_key": "bursa",
+    "district_key": "gemlik",
+    "district_name": "Gemlik",
+    "total": 124400,
+    "male": 62434,
+    "female": 61966
+  },
+  {
+    "province_key": "bursa",
+    "district_key": "mudanya",
+    "district_name": "Mudanya",
+    "total": 112225,
+    "male": 54145,
+    "female": 58080
+  },
+  {
+    "province_key": "bursa",
+    "district_key": "gursu",
+    "district_name": "Gürsu",
+    "total": 105799,
+    "male": 53738,
+    "female": 52061
+  },
+  {
+    "province_key": "bursa",
+    "district_key": "mustafakemalpasa",
+    "district_name": "Mustafakemalpaşa",
+    "total": 103652,
+    "male": 51588,
+    "female": 52064
+  },
+  {
+    "province_key": "bursa",
+    "district_key": "karacabey",
+    "district_name": "Karacabey",
+    "total": 86543,
+    "male": 43376,
+    "female": 43167
+  },
+  {
+    "province_key": "bursa",
+    "district_key": "orhangazi",
+    "district_name": "Orhangazi",
+    "total": 81997,
+    "male": 41153,
+    "female": 40844
+  },
+  {
+    "province_key": "bursa",
+    "district_key": "kestel",
+    "district_name": "Kestel",
+    "total": 77374,
+    "male": 38808,
+    "female": 38566
+  },
+  {
+    "province_key": "bursa",
+    "district_key": "yenisehir",
+    "district_name": "Yenişehir",
+    "total": 55609,
+    "male": 27586,
+    "female": 28023
+  },
+  {
+    "province_key": "bursa",
+    "district_key": "iznik",
+    "district_name": "İznik",
+    "total": 45510,
+    "male": 22396,
+    "female": 23114
+  },
+  {
+    "province_key": "bursa",
+    "district_key": "orhaneli",
+    "district_name": "Orhaneli",
+    "total": 18963,
+    "male": 9465,
+    "female": 9498
+  },
+  {
+    "province_key": "bursa",
+    "district_key": "keles",
+    "district_name": "Keles",
+    "total": 10939,
+    "male": 5542,
+    "female": 5397
+  },
+  {
+    "province_key": "bursa",
+    "district_key": "buyukorhan",
+    "district_name": "Büyükorhan",
+    "total": 9148,
+    "male": 4550,
+    "female": 4598
+  },
+  {
+    "province_key": "bursa",
+    "district_key": "harmancik",
+    "district_name": "Harmancık",
+    "total": 6089,
+    "male": 2975,
+    "female": 3114
+  },
+  {
+    "province_key": "canakkale",
+    "district_key": "merkez",
+    "district_name": "Merkez",
+    "total": 208613,
+    "male": 101242,
+    "female": 107371
+  },
+  {
+    "province_key": "canakkale",
+    "district_key": "biga",
+    "district_name": "Biga",
+    "total": 94526,
+    "male": 46885,
+    "female": 47641
+  },
+  {
+    "province_key": "canakkale",
+    "district_key": "can",
+    "district_name": "Çan",
+    "total": 46612,
+    "male": 23299,
+    "female": 23313
+  },
+  {
+    "province_key": "canakkale",
+    "district_key": "gelibolu",
+    "district_name": "Gelibolu",
+    "total": 44689,
+    "male": 22899,
+    "female": 21790
+  },
+  {
+    "province_key": "canakkale",
+    "district_key": "ayvacik",
+    "district_name": "Ayvacık",
+    "total": 35411,
+    "male": 17886,
+    "female": 17525
+  },
+  {
+    "province_key": "canakkale",
+    "district_key": "ezine",
+    "district_name": "Ezine",
+    "total": 31894,
+    "male": 15934,
+    "female": 15960
+  },
+  {
+    "province_key": "canakkale",
+    "district_key": "lapseki",
+    "district_name": "Lapseki",
+    "total": 30654,
+    "male": 15169,
+    "female": 15485
+  },
+  {
+    "province_key": "canakkale",
+    "district_key": "yenice",
+    "district_name": "Yenice",
+    "total": 29636,
+    "male": 14629,
+    "female": 15007
+  },
+  {
+    "province_key": "canakkale",
+    "district_key": "bayramic",
+    "district_name": "Bayramiç",
+    "total": 28480,
+    "male": 14072,
+    "female": 14408
+  },
+  {
+    "province_key": "canakkale",
+    "district_key": "gokceada",
+    "district_name": "Gökçeada",
+    "total": 11331,
+    "male": 6145,
+    "female": 5186
+  },
+  {
+    "province_key": "canakkale",
+    "district_key": "eceabat",
+    "district_name": "Eceabat",
+    "total": 8746,
+    "male": 4436,
+    "female": 4310
+  },
+  {
+    "province_key": "canakkale",
+    "district_key": "bozcaada",
+    "district_name": "Bozcaada",
+    "total": 3384,
+    "male": 1813,
+    "female": 1571
+  },
+  {
+    "province_key": "cankiri",
+    "district_key": "merkez",
+    "district_name": "Merkez",
+    "total": 99287,
+    "male": 48554,
+    "female": 50733
+  },
+  {
+    "province_key": "cankiri",
+    "district_key": "orta",
+    "district_name": "Orta",
+    "total": 17223,
+    "male": 9211,
+    "female": 8012
+  },
+  {
+    "province_key": "cankiri",
+    "district_key": "cerkes",
+    "district_name": "Çerkeş",
+    "total": 16927,
+    "male": 8723,
+    "female": 8204
+  },
+  {
+    "province_key": "cankiri",
+    "district_key": "ilgaz",
+    "district_name": "Ilgaz",
+    "total": 13948,
+    "male": 6979,
+    "female": 6969
+  },
+  {
+    "province_key": "cankiri",
+    "district_key": "sabanozu",
+    "district_name": "Şabanözü",
+    "total": 12493,
+    "male": 6327,
+    "female": 6166
+  },
+  {
+    "province_key": "cankiri",
+    "district_key": "kursunlu",
+    "district_name": "Kurşunlu",
+    "total": 9130,
+    "male": 4726,
+    "female": 4404
+  },
+  {
+    "province_key": "cankiri",
+    "district_key": "yaprakli",
+    "district_name": "Yapraklı",
+    "total": 7002,
+    "male": 3499,
+    "female": 3503
+  },
+  {
+    "province_key": "cankiri",
+    "district_key": "kizilirmak",
+    "district_name": "Kızılırmak",
+    "total": 6830,
+    "male": 3446,
+    "female": 3384
+  },
+  {
+    "province_key": "cankiri",
+    "district_key": "eldivan",
+    "district_name": "Eldivan",
+    "total": 6198,
+    "male": 3148,
+    "female": 3050
+  },
+  {
+    "province_key": "cankiri",
+    "district_key": "atkaracalar",
+    "district_name": "Atkaracalar",
+    "total": 5063,
+    "male": 2594,
+    "female": 2469
+  },
+  {
+    "province_key": "cankiri",
+    "district_key": "korgun",
+    "district_name": "Korgun",
+    "total": 4239,
+    "male": 2169,
+    "female": 2070
+  },
+  {
+    "province_key": "cankiri",
+    "district_key": "bayramoren",
+    "district_name": "Bayramören",
+    "total": 2209,
+    "male": 1191,
+    "female": 1018
+  },
+  {
+    "province_key": "corum",
+    "district_key": "merkez",
+    "district_name": "Merkez",
+    "total": 299565,
+    "male": 147664,
+    "female": 151901
+  },
+  {
+    "province_key": "corum",
+    "district_key": "sungurlu",
+    "district_name": "Sungurlu",
+    "total": 49079,
+    "male": 25514,
+    "female": 23565
+  },
+  {
+    "province_key": "corum",
+    "district_key": "osmancik",
+    "district_name": "Osmancık",
+    "total": 42673,
+    "male": 21047,
+    "female": 21626
+  },
+  {
+    "province_key": "corum",
+    "district_key": "alaca",
+    "district_name": "Alaca",
+    "total": 28989,
+    "male": 14408,
+    "female": 14581
+  },
+  {
+    "province_key": "corum",
+    "district_key": "iskilip",
+    "district_name": "İskilip",
+    "total": 28132,
+    "male": 13914,
+    "female": 14218
+  },
+  {
+    "province_key": "corum",
+    "district_key": "kargi",
+    "district_name": "Kargı",
+    "total": 15119,
+    "male": 7341,
+    "female": 7778
+  },
+  {
+    "province_key": "corum",
+    "district_key": "bayat",
+    "district_name": "Bayat",
+    "total": 13312,
+    "male": 6437,
+    "female": 6875
+  },
+  {
+    "province_key": "corum",
+    "district_key": "mecitozu",
+    "district_name": "Mecitözü",
+    "total": 12911,
+    "male": 6656,
+    "female": 6255
+  },
+  {
+    "province_key": "corum",
+    "district_key": "ortakoy",
+    "district_name": "Ortaköy",
+    "total": 6491,
+    "male": 3282,
+    "female": 3209
+  },
+  {
+    "province_key": "corum",
+    "district_key": "ugurludag",
+    "district_name": "Uğurludağ",
+    "total": 5992,
+    "male": 3127,
+    "female": 2865
+  },
+  {
+    "province_key": "corum",
+    "district_key": "dodurga",
+    "district_name": "Dodurga",
+    "total": 5036,
+    "male": 2470,
+    "female": 2566
+  },
+  {
+    "province_key": "corum",
+    "district_key": "oguzlar",
+    "district_name": "Oğuzlar",
+    "total": 4610,
+    "male": 2259,
+    "female": 2351
+  },
+  {
+    "province_key": "corum",
+    "district_key": "lacin",
+    "district_name": "Laçin",
+    "total": 4094,
+    "male": 2133,
+    "female": 1961
+  },
+  {
+    "province_key": "corum",
+    "district_key": "bogazkale",
+    "district_name": "Boğazkale",
+    "total": 3587,
+    "male": 1833,
+    "female": 1754
+  },
+  {
+    "province_key": "denizli",
+    "district_key": "merkezefendi",
+    "district_name": "Merkezefendi",
+    "total": 351085,
+    "male": 172378,
+    "female": 178707
+  },
+  {
+    "province_key": "denizli",
+    "district_key": "pamukkale",
+    "district_name": "Pamukkale",
+    "total": 343071,
+    "male": 168943,
+    "female": 174128
+  },
+  {
+    "province_key": "denizli",
+    "district_key": "civril",
+    "district_name": "Çivril",
+    "total": 59689,
+    "male": 29596,
+    "female": 30093
+  },
+  {
+    "province_key": "denizli",
+    "district_key": "acipayam",
+    "district_name": "Acıpayam",
+    "total": 54769,
+    "male": 27547,
+    "female": 27222
+  },
+  {
+    "province_key": "denizli",
+    "district_key": "tavas",
+    "district_name": "Tavas",
+    "total": 40104,
+    "male": 19908,
+    "female": 20196
+  },
+  {
+    "province_key": "denizli",
+    "district_key": "honaz",
+    "district_name": "Honaz",
+    "total": 34468,
+    "male": 19420,
+    "female": 15048
+  },
+  {
+    "province_key": "denizli",
+    "district_key": "saraykoy",
+    "district_name": "Sarayköy",
+    "total": 30883,
+    "male": 15564,
+    "female": 15319
+  },
+  {
+    "province_key": "denizli",
+    "district_key": "buldan",
+    "district_name": "Buldan",
+    "total": 26231,
+    "male": 12896,
+    "female": 13335
+  },
+  {
+    "province_key": "denizli",
+    "district_key": "kale",
+    "district_name": "Kale",
+    "total": 18855,
+    "male": 9518,
+    "female": 9337
+  },
+  {
+    "province_key": "denizli",
+    "district_key": "cameli",
+    "district_name": "Çameli",
+    "total": 17447,
+    "male": 8845,
+    "female": 8602
+  },
+  {
+    "province_key": "denizli",
+    "district_key": "cal",
+    "district_name": "Çal",
+    "total": 17277,
+    "male": 8554,
+    "female": 8723
+  },
+  {
+    "province_key": "denizli",
+    "district_key": "serinhisar",
+    "district_name": "Serinhisar",
+    "total": 14661,
+    "male": 7327,
+    "female": 7334
+  },
+  {
+    "province_key": "denizli",
+    "district_key": "bozkurt",
+    "district_name": "Bozkurt",
+    "total": 11176,
+    "male": 5289,
+    "female": 5887
+  },
+  {
+    "province_key": "denizli",
+    "district_key": "guney",
+    "district_name": "Güney",
+    "total": 9043,
+    "male": 4500,
+    "female": 4543
+  },
+  {
+    "province_key": "denizli",
+    "district_key": "cardak",
+    "district_name": "Çardak",
+    "total": 8497,
+    "male": 4327,
+    "female": 4170
+  },
+  {
+    "province_key": "denizli",
+    "district_key": "bekilli",
+    "district_name": "Bekilli",
+    "total": 6243,
+    "male": 3031,
+    "female": 3212
+  },
+  {
+    "province_key": "denizli",
+    "district_key": "babadag",
+    "district_name": "Babadağ",
+    "total": 6199,
+    "male": 3221,
+    "female": 2978
+  },
+  {
+    "province_key": "denizli",
+    "district_key": "beyagac",
+    "district_name": "Beyağaç",
+    "total": 6011,
+    "male": 3056,
+    "female": 2955
+  },
+  {
+    "province_key": "denizli",
+    "district_key": "baklan",
+    "district_name": "Baklan",
+    "total": 5266,
+    "male": 2653,
+    "female": 2613
+  },
+  {
+    "province_key": "diyarbakir",
+    "district_key": "kayapinar",
+    "district_name": "Kayapınar",
+    "total": 454311,
+    "male": 229998,
+    "female": 224313
+  },
+  {
+    "province_key": "diyarbakir",
+    "district_key": "baglar",
+    "district_name": "Bağlar",
+    "total": 402275,
+    "male": 201145,
+    "female": 201130
+  },
+  {
+    "province_key": "diyarbakir",
+    "district_key": "yenisehir",
+    "district_name": "Yenişehir",
+    "total": 232622,
+    "male": 116643,
+    "female": 115979
+  },
+  {
+    "province_key": "diyarbakir",
+    "district_key": "ergani",
+    "district_name": "Ergani",
+    "total": 141098,
+    "male": 71573,
+    "female": 69525
+  },
+  {
+    "province_key": "diyarbakir",
+    "district_key": "bismil",
+    "district_name": "Bismil",
+    "total": 119815,
+    "male": 60155,
+    "female": 59660
+  },
+  {
+    "province_key": "diyarbakir",
+    "district_key": "sur",
+    "district_name": "Sur",
+    "total": 97961,
+    "male": 49960,
+    "female": 48001
+  },
+  {
+    "province_key": "diyarbakir",
+    "district_key": "silvan",
+    "district_name": "Silvan",
+    "total": 86752,
+    "male": 44054,
+    "female": 42698
+  },
+  {
+    "province_key": "diyarbakir",
+    "district_key": "cinar",
+    "district_name": "Çınar",
+    "total": 79114,
+    "male": 39921,
+    "female": 39193
+  },
+  {
+    "province_key": "diyarbakir",
+    "district_key": "cermik",
+    "district_name": "Çermik",
+    "total": 49299,
+    "male": 24856,
+    "female": 24443
+  },
+  {
+    "province_key": "diyarbakir",
+    "district_key": "dicle",
+    "district_name": "Dicle",
+    "total": 35948,
+    "male": 18399,
+    "female": 17549
+  },
+  {
+    "province_key": "diyarbakir",
+    "district_key": "kulp",
+    "district_name": "Kulp",
+    "total": 33973,
+    "male": 17406,
+    "female": 16567
+  },
+  {
+    "province_key": "diyarbakir",
+    "district_key": "hani",
+    "district_name": "Hani",
+    "total": 32285,
+    "male": 16676,
+    "female": 15609
+  },
+  {
+    "province_key": "diyarbakir",
+    "district_key": "lice",
+    "district_name": "Lice",
+    "total": 24060,
+    "male": 12729,
+    "female": 11331
+  },
+  {
+    "province_key": "diyarbakir",
+    "district_key": "egil",
+    "district_name": "Eğil",
+    "total": 21674,
+    "male": 11133,
+    "female": 10541
+  },
+  {
+    "province_key": "diyarbakir",
+    "district_key": "hazro",
+    "district_name": "Hazro",
+    "total": 16024,
+    "male": 8266,
+    "female": 7758
+  },
+  {
+    "province_key": "diyarbakir",
+    "district_key": "kocakoy",
+    "district_name": "Kocaköy",
+    "total": 15088,
+    "male": 7744,
+    "female": 7344
+  },
+  {
+    "province_key": "diyarbakir",
+    "district_key": "cungus",
+    "district_name": "Çüngüş",
+    "total": 10057,
+    "male": 5105,
+    "female": 4952
+  },
+  {
+    "province_key": "duzce",
+    "district_key": "merkez",
+    "district_name": "Merkez",
+    "total": 267249,
+    "male": 131399,
+    "female": 135850
+  },
+  {
+    "province_key": "duzce",
+    "district_key": "akcakoca",
+    "district_name": "Akçakoca",
+    "total": 41134,
+    "male": 20239,
+    "female": 20895
+  },
+  {
+    "province_key": "duzce",
+    "district_key": "golyaka",
+    "district_name": "Gölyaka",
+    "total": 20840,
+    "male": 10650,
+    "female": 10190
+  },
+  {
+    "province_key": "duzce",
+    "district_key": "kaynasli",
+    "district_name": "Kaynaşlı",
+    "total": 20379,
+    "male": 10409,
+    "female": 9970
+  },
+  {
+    "province_key": "duzce",
+    "district_key": "cilimli",
+    "district_name": "Çilimli",
+    "total": 19022,
+    "male": 10864,
+    "female": 8158
+  },
+  {
+    "province_key": "duzce",
+    "district_key": "gumusova",
+    "district_name": "Gümüşova",
+    "total": 17344,
+    "male": 8795,
+    "female": 8549
+  },
+  {
+    "province_key": "duzce",
+    "district_key": "cumayeri",
+    "district_name": "Cumayeri",
+    "total": 16162,
+    "male": 8158,
+    "female": 8004
+  },
+  {
+    "province_key": "duzce",
+    "district_key": "yigilca",
+    "district_name": "Yığılca",
+    "total": 13492,
+    "male": 7161,
+    "female": 6331
+  },
+  {
+    "province_key": "edirne",
+    "district_key": "merkez",
+    "district_name": "Merkez",
+    "total": 200753,
+    "male": 100523,
+    "female": 100230
+  },
+  {
+    "province_key": "edirne",
+    "district_key": "kesan",
+    "district_name": "Keşan",
+    "total": 85259,
+    "male": 42478,
+    "female": 42781
+  },
+  {
+    "province_key": "edirne",
+    "district_key": "uzunkopru",
+    "district_name": "Uzunköprü",
+    "total": 59085,
+    "male": 29499,
+    "female": 29586
+  },
+  {
+    "province_key": "edirne",
+    "district_key": "ipsala",
+    "district_name": "İpsala",
+    "total": 25278,
+    "male": 12976,
+    "female": 12302
+  },
+  {
+    "province_key": "edirne",
+    "district_key": "havsa",
+    "district_name": "Havsa",
+    "total": 17302,
+    "male": 8696,
+    "female": 8606
+  },
+  {
+    "province_key": "edirne",
+    "district_key": "meric",
+    "district_name": "Meriç",
+    "total": 12329,
+    "male": 6276,
+    "female": 6053
+  },
+  {
+    "province_key": "edirne",
+    "district_key": "enez",
+    "district_name": "Enez",
+    "total": 10399,
+    "male": 5347,
+    "female": 5052
+  },
+  {
+    "province_key": "edirne",
+    "district_key": "suloglu",
+    "district_name": "Süloğlu",
+    "total": 6101,
+    "male": 3377,
+    "female": 2724
+  },
+  {
+    "province_key": "edirne",
+    "district_key": "lalapasa",
+    "district_name": "Lalapaşa",
+    "total": 5932,
+    "male": 3231,
+    "female": 2701
+  },
+  {
+    "province_key": "elazig",
+    "district_key": "merkez",
+    "district_name": "Merkez",
+    "total": 463686,
+    "male": 227169,
+    "female": 236517
+  },
+  {
+    "province_key": "elazig",
+    "district_key": "kovancilar",
+    "district_name": "Kovancılar",
+    "total": 37874,
+    "male": 18957,
+    "female": 18917
+  },
+  {
+    "province_key": "elazig",
+    "district_key": "karakocan",
+    "district_name": "Karakoçan",
+    "total": 28320,
+    "male": 14132,
+    "female": 14188
+  },
+  {
+    "province_key": "elazig",
+    "district_key": "palu",
+    "district_name": "Palu",
+    "total": 17872,
+    "male": 9291,
+    "female": 8581
+  },
+  {
+    "province_key": "elazig",
+    "district_key": "baskil",
+    "district_name": "Baskil",
+    "total": 13397,
+    "male": 6912,
+    "female": 6485
+  },
+  {
+    "province_key": "elazig",
+    "district_key": "aricak",
+    "district_name": "Arıcak",
+    "total": 12340,
+    "male": 6401,
+    "female": 5939
+  },
+  {
+    "province_key": "elazig",
+    "district_key": "maden",
+    "district_name": "Maden",
+    "total": 9139,
+    "male": 4773,
+    "female": 4366
+  },
+  {
+    "province_key": "elazig",
+    "district_key": "sivrice",
+    "district_name": "Sivrice",
+    "total": 8070,
+    "male": 3823,
+    "female": 4247
+  },
+  {
+    "province_key": "elazig",
+    "district_key": "keban",
+    "district_name": "Keban",
+    "total": 7112,
+    "male": 3527,
+    "female": 3585
+  },
+  {
+    "province_key": "elazig",
+    "district_key": "alacakaya",
+    "district_name": "Alacakaya",
+    "total": 5336,
+    "male": 2819,
+    "female": 2517
+  },
+  {
+    "province_key": "elazig",
+    "district_key": "agin",
+    "district_name": "Ağın",
+    "total": 2532,
+    "male": 1287,
+    "female": 1245
+  },
+  {
+    "province_key": "erzincan",
+    "district_key": "merkez",
+    "district_name": "Merkez",
+    "total": 169506,
+    "male": 85176,
+    "female": 84330
+  },
+  {
+    "province_key": "erzincan",
+    "district_key": "tercan",
+    "district_name": "Tercan",
+    "total": 16145,
+    "male": 8533,
+    "female": 7612
+  },
+  {
+    "province_key": "erzincan",
+    "district_key": "uzumlu",
+    "district_name": "Üzümlü",
+    "total": 13960,
+    "male": 7181,
+    "female": 6779
+  },
+  {
+    "province_key": "erzincan",
+    "district_key": "refahiye",
+    "district_name": "Refahiye",
+    "total": 10954,
+    "male": 5794,
+    "female": 5160
+  },
+  {
+    "province_key": "erzincan",
+    "district_key": "ilic",
+    "district_name": "İliç",
+    "total": 8543,
+    "male": 4446,
+    "female": 4097
+  },
+  {
+    "province_key": "erzincan",
+    "district_key": "cayirli",
+    "district_name": "Çayırlı",
+    "total": 7491,
+    "male": 3927,
+    "female": 3564
+  },
+  {
+    "province_key": "erzincan",
+    "district_key": "kemah",
+    "district_name": "Kemah",
+    "total": 6419,
+    "male": 3377,
+    "female": 3042
+  },
+  {
+    "province_key": "erzincan",
+    "district_key": "kemaliye",
+    "district_name": "Kemaliye",
+    "total": 4484,
+    "male": 2380,
+    "female": 2104
+  },
+  {
+    "province_key": "erzincan",
+    "district_key": "otlukbeli",
+    "district_name": "Otlukbeli",
+    "total": 2123,
+    "male": 1113,
+    "female": 1010
+  },
+  {
+    "province_key": "erzurum",
+    "district_key": "yakutiye",
+    "district_name": "Yakutiye",
+    "total": 189149,
+    "male": 89683,
+    "female": 99466
+  },
+  {
+    "province_key": "erzurum",
+    "district_key": "palandoken",
+    "district_name": "Palandöken",
+    "total": 181922,
+    "male": 88838,
+    "female": 93084
+  },
+  {
+    "province_key": "erzurum",
+    "district_key": "aziziye",
+    "district_name": "Aziziye",
+    "total": 71827,
+    "male": 38925,
+    "female": 32902
+  },
+  {
+    "province_key": "erzurum",
+    "district_key": "horasan",
+    "district_name": "Horasan",
+    "total": 34896,
+    "male": 17747,
+    "female": 17149
+  },
+  {
+    "province_key": "erzurum",
+    "district_key": "oltu",
+    "district_name": "Oltu",
+    "total": 29765,
+    "male": 14862,
+    "female": 14903
+  },
+  {
+    "province_key": "erzurum",
+    "district_key": "pasinler",
+    "district_name": "Pasinler",
+    "total": 25401,
+    "male": 12973,
+    "female": 12428
+  },
+  {
+    "province_key": "erzurum",
+    "district_key": "hinis",
+    "district_name": "Hınıs",
+    "total": 23011,
+    "male": 11621,
+    "female": 11390
+  },
+  {
+    "province_key": "erzurum",
+    "district_key": "karayazi",
+    "district_name": "Karayazı",
+    "total": 22570,
+    "male": 11602,
+    "female": 10968
+  },
+  {
+    "province_key": "erzurum",
+    "district_key": "tekman",
+    "district_name": "Tekman",
+    "total": 20826,
+    "male": 10616,
+    "female": 10210
+  },
+  {
+    "province_key": "erzurum",
+    "district_key": "askale",
+    "district_name": "Aşkale",
+    "total": 19983,
+    "male": 10130,
+    "female": 9853
+  },
+  {
+    "province_key": "erzurum",
+    "district_key": "karacoban",
+    "district_name": "Karaçoban",
+    "total": 19922,
+    "male": 10161,
+    "female": 9761
+  },
+  {
+    "province_key": "erzurum",
+    "district_key": "senkaya",
+    "district_name": "Şenkaya",
+    "total": 14918,
+    "male": 7598,
+    "female": 7320
+  },
+  {
+    "province_key": "erzurum",
+    "district_key": "cat",
+    "district_name": "Çat",
+    "total": 14015,
+    "male": 7367,
+    "female": 6648
+  },
+  {
+    "province_key": "erzurum",
+    "district_key": "ispir",
+    "district_name": "İspir",
+    "total": 13984,
+    "male": 7114,
+    "female": 6870
+  },
+  {
+    "province_key": "erzurum",
+    "district_key": "koprukoy",
+    "district_name": "Köprüköy",
+    "total": 12903,
+    "male": 6697,
+    "female": 6206
+  },
+  {
+    "province_key": "erzurum",
+    "district_key": "tortum",
+    "district_name": "Tortum",
+    "total": 12881,
+    "male": 6444,
+    "female": 6437
+  },
+  {
+    "province_key": "erzurum",
+    "district_key": "narman",
+    "district_name": "Narman",
+    "total": 11119,
+    "male": 5604,
+    "female": 5515
+  },
+  {
+    "province_key": "erzurum",
+    "district_key": "uzundere",
+    "district_name": "Uzundere",
+    "total": 8263,
+    "male": 4162,
+    "female": 4101
+  },
+  {
+    "province_key": "erzurum",
+    "district_key": "olur",
+    "district_name": "Olur",
+    "total": 5985,
+    "male": 3006,
+    "female": 2979
+  },
+  {
+    "province_key": "erzurum",
+    "district_key": "pazaryolu",
+    "district_name": "Pazaryolu",
+    "total": 3537,
+    "male": 1782,
+    "female": 1755
+  },
+  {
+    "province_key": "eskisehir",
+    "district_key": "odunpazari",
+    "district_name": "Odunpazarı",
+    "total": 431652,
+    "male": 211812,
+    "female": 219840
+  },
+  {
+    "province_key": "eskisehir",
+    "district_key": "tepebasi",
+    "district_name": "Tepebaşı",
+    "total": 398129,
+    "male": 198188,
+    "female": 199941
+  },
+  {
+    "province_key": "eskisehir",
+    "district_key": "sivrihisar",
+    "district_name": "Sivrihisar",
+    "total": 20189,
+    "male": 10464,
+    "female": 9725
+  },
+  {
+    "province_key": "eskisehir",
+    "district_key": "cifteler",
+    "district_name": "Çifteler",
+    "total": 14487,
+    "male": 7441,
+    "female": 7046
+  },
+  {
+    "province_key": "eskisehir",
+    "district_key": "seyitgazi",
+    "district_name": "Seyitgazi",
+    "total": 12565,
+    "male": 6679,
+    "female": 5886
+  },
+  {
+    "province_key": "eskisehir",
+    "district_key": "alpu",
+    "district_name": "Alpu",
+    "total": 9725,
+    "male": 5190,
+    "female": 4535
+  },
+  {
+    "province_key": "eskisehir",
+    "district_key": "mihaliccik",
+    "district_name": "Mihalıççık",
+    "total": 7605,
+    "male": 4043,
+    "female": 3562
+  },
+  {
+    "province_key": "eskisehir",
+    "district_key": "mahmudiye",
+    "district_name": "Mahmudiye",
+    "total": 7407,
+    "male": 3881,
+    "female": 3526
+  },
+  {
+    "province_key": "eskisehir",
+    "district_key": "inonu",
+    "district_name": "İnönü",
+    "total": 6114,
+    "male": 3225,
+    "female": 2889
+  },
+  {
+    "province_key": "eskisehir",
+    "district_key": "beylikova",
+    "district_name": "Beylikova",
+    "total": 5611,
+    "male": 2911,
+    "female": 2700
+  },
+  {
+    "province_key": "eskisehir",
+    "district_key": "gunyuzu",
+    "district_name": "Günyüzü",
+    "total": 5008,
+    "male": 2526,
+    "female": 2482
+  },
+  {
+    "province_key": "eskisehir",
+    "district_key": "saricakaya",
+    "district_name": "Sarıcakaya",
+    "total": 4477,
+    "male": 2258,
+    "female": 2219
+  },
+  {
+    "province_key": "eskisehir",
+    "district_key": "mihalgazi",
+    "district_name": "Mihalgazi",
+    "total": 2861,
+    "male": 1448,
+    "female": 1413
+  },
+  {
+    "province_key": "eskisehir",
+    "district_key": "han",
+    "district_name": "Han",
+    "total": 2126,
+    "male": 1114,
+    "female": 1012
+  },
+  {
+    "province_key": "gaziantep",
+    "district_key": "sahinbey",
+    "district_name": "Şahinbey",
+    "total": 957792,
+    "male": 478554,
+    "female": 479238
+  },
+  {
+    "province_key": "gaziantep",
+    "district_key": "sehitkamil",
+    "district_name": "Şehitkamil",
+    "total": 905880,
+    "male": 458018,
+    "female": 447862
+  },
+  {
+    "province_key": "gaziantep",
+    "district_key": "nizip",
+    "district_name": "Nizip",
+    "total": 152660,
+    "male": 76873,
+    "female": 75787
+  },
+  {
+    "province_key": "gaziantep",
+    "district_key": "islahiye",
+    "district_name": "İslahiye",
+    "total": 66107,
+    "male": 34313,
+    "female": 31794
+  },
+  {
+    "province_key": "gaziantep",
+    "district_key": "nurdagi",
+    "district_name": "Nurdağı",
+    "total": 38269,
+    "male": 19596,
+    "female": 18673
+  },
+  {
+    "province_key": "gaziantep",
+    "district_key": "oguzeli",
+    "district_name": "Oğuzeli",
+    "total": 36644,
+    "male": 19005,
+    "female": 17639
+  },
+  {
+    "province_key": "gaziantep",
+    "district_key": "araban",
+    "district_name": "Araban",
+    "total": 32540,
+    "male": 16342,
+    "female": 16198
+  },
+  {
+    "province_key": "gaziantep",
+    "district_key": "yavuzeli",
+    "district_name": "Yavuzeli",
+    "total": 23436,
+    "male": 12038,
+    "female": 11398
+  },
+  {
+    "province_key": "gaziantep",
+    "district_key": "karkamis",
+    "district_name": "Karkamış",
+    "total": 9087,
+    "male": 4818,
+    "female": 4269
+  },
+  {
+    "province_key": "giresun",
+    "district_key": "merkez",
+    "district_name": "Merkez",
+    "total": 143915,
+    "male": 69933,
+    "female": 73982
+  },
+  {
+    "province_key": "giresun",
+    "district_key": "bulancak",
+    "district_name": "Bulancak",
+    "total": 70397,
+    "male": 35102,
+    "female": 35295
+  },
+  {
+    "province_key": "giresun",
+    "district_key": "espiye",
+    "district_name": "Espiye",
+    "total": 39182,
+    "male": 21033,
+    "female": 18149
+  },
+  {
+    "province_key": "giresun",
+    "district_key": "tirebolu",
+    "district_name": "Tirebolu",
+    "total": 32124,
+    "male": 15959,
+    "female": 16165
+  },
+  {
+    "province_key": "giresun",
+    "district_key": "gorele",
+    "district_name": "Görele",
+    "total": 31536,
+    "male": 15758,
+    "female": 15778
+  },
+  {
+    "province_key": "giresun",
+    "district_key": "kesap",
+    "district_name": "Keşap",
+    "total": 20859,
+    "male": 10264,
+    "female": 10595
+  },
+  {
+    "province_key": "giresun",
+    "district_key": "dereli",
+    "district_name": "Dereli",
+    "total": 20100,
+    "male": 10467,
+    "female": 9633
+  },
+  {
+    "province_key": "giresun",
+    "district_key": "sebinkarahisar",
+    "district_name": "Şebinkarahisar",
+    "total": 19130,
+    "male": 9686,
+    "female": 9444
+  },
+  {
+    "province_key": "giresun",
+    "district_key": "piraziz",
+    "district_name": "Piraziz",
+    "total": 15109,
+    "male": 7495,
+    "female": 7614
+  },
+  {
+    "province_key": "giresun",
+    "district_key": "yaglidere",
+    "district_name": "Yağlıdere",
+    "total": 14688,
+    "male": 7452,
+    "female": 7236
+  },
+  {
+    "province_key": "giresun",
+    "district_key": "eynesil",
+    "district_name": "Eynesil",
+    "total": 12548,
+    "male": 6048,
+    "female": 6500
+  },
+  {
+    "province_key": "giresun",
+    "district_key": "alucra",
+    "district_name": "Alucra",
+    "total": 8473,
+    "male": 4284,
+    "female": 4189
+  },
+  {
+    "province_key": "giresun",
+    "district_key": "guce",
+    "district_name": "Güce",
+    "total": 8194,
+    "male": 4182,
+    "female": 4012
+  },
+  {
+    "province_key": "giresun",
+    "district_key": "dogankent",
+    "district_name": "Doğankent",
+    "total": 7327,
+    "male": 3787,
+    "female": 3540
+  },
+  {
+    "province_key": "giresun",
+    "district_key": "canakci",
+    "district_name": "Çanakçı",
+    "total": 5783,
+    "male": 2972,
+    "female": 2811
+  },
+  {
+    "province_key": "giresun",
+    "district_key": "camoluk",
+    "district_name": "Çamoluk",
+    "total": 5709,
+    "male": 3016,
+    "female": 2693
+  },
+  {
+    "province_key": "gumushane",
+    "district_key": "merkez",
+    "district_name": "Merkez",
+    "total": 54697,
+    "male": 26996,
+    "female": 27701
+  },
+  {
+    "province_key": "gumushane",
+    "district_key": "kelkit",
+    "district_name": "Kelkit",
+    "total": 38520,
+    "male": 19484,
+    "female": 19036
+  },
+  {
+    "province_key": "gumushane",
+    "district_key": "siran",
+    "district_name": "Şiran",
+    "total": 18377,
+    "male": 9247,
+    "female": 9130
+  },
+  {
+    "province_key": "gumushane",
+    "district_key": "kurtun",
+    "district_name": "Kürtün",
+    "total": 11327,
+    "male": 5852,
+    "female": 5475
+  },
+  {
+    "province_key": "gumushane",
+    "district_key": "torul",
+    "district_name": "Torul",
+    "total": 9779,
+    "male": 4923,
+    "female": 4856
+  },
+  {
+    "province_key": "gumushane",
+    "district_key": "kose",
+    "district_name": "Köse",
+    "total": 6107,
+    "male": 3097,
+    "female": 3010
+  },
+  {
+    "province_key": "hakkari",
+    "district_key": "yuksekova",
+    "district_name": "Yüksekova",
+    "total": 121314,
+    "male": 62176,
+    "female": 59138
+  },
+  {
+    "province_key": "hakkari",
+    "district_key": "merkez",
+    "district_name": "Merkez",
+    "total": 76165,
+    "male": 39477,
+    "female": 36688
+  },
+  {
+    "province_key": "hakkari",
+    "district_key": "semdinli",
+    "district_name": "Şemdinli",
+    "total": 43034,
+    "male": 22319,
+    "female": 20715
+  },
+  {
+    "province_key": "hakkari",
+    "district_key": "derecik",
+    "district_name": "Derecik",
+    "total": 24869,
+    "male": 13367,
+    "female": 11502
+  },
+  {
+    "province_key": "hakkari",
+    "district_key": "cukurca",
+    "district_name": "Çukurca",
+    "total": 14299,
+    "male": 8902,
+    "female": 5397
+  },
+  {
+    "province_key": "hatay",
+    "district_key": "antakya",
+    "district_name": "Antakya",
+    "total": 301855,
+    "male": 153264,
+    "female": 148591
+  },
+  {
+    "province_key": "hatay",
+    "district_key": "iskenderun",
+    "district_name": "İskenderun",
+    "total": 228149,
+    "male": 114565,
+    "female": 113584
+  },
+  {
+    "province_key": "hatay",
+    "district_key": "defne",
+    "district_name": "Defne",
+    "total": 139605,
+    "male": 69933,
+    "female": 69672
+  },
+  {
+    "province_key": "hatay",
+    "district_key": "dortyol",
+    "district_name": "Dörtyol",
+    "total": 132987,
+    "male": 66964,
+    "female": 66023
+  },
+  {
+    "province_key": "hatay",
+    "district_key": "samandag",
+    "district_name": "Samandağ",
+    "total": 122952,
+    "male": 61130,
+    "female": 61822
+  },
+  {
+    "province_key": "hatay",
+    "district_key": "reyhanli",
+    "district_name": "Reyhanlı",
+    "total": 117645,
+    "male": 59394,
+    "female": 58251
+  },
+  {
+    "province_key": "hatay",
+    "district_key": "arsuz",
+    "district_name": "Arsuz",
+    "total": 115077,
+    "male": 58334,
+    "female": 56743
+  },
+  {
+    "province_key": "hatay",
+    "district_key": "kirikhan",
+    "district_name": "Kırıkhan",
+    "total": 108200,
+    "male": 54826,
+    "female": 53374
+  },
+  {
+    "province_key": "hatay",
+    "district_key": "altinozu",
+    "district_name": "Altınözü",
+    "total": 69834,
+    "male": 35557,
+    "female": 34277
+  },
+  {
+    "province_key": "hatay",
+    "district_key": "hassa",
+    "district_name": "Hassa",
+    "total": 57457,
+    "male": 29391,
+    "female": 28066
+  },
+  {
+    "province_key": "hatay",
+    "district_key": "payas",
+    "district_name": "Payas",
+    "total": 44530,
+    "male": 22553,
+    "female": 21977
+  },
+  {
+    "province_key": "hatay",
+    "district_key": "erzin",
+    "district_name": "Erzin",
+    "total": 43103,
+    "male": 21710,
+    "female": 21393
+  },
+  {
+    "province_key": "hatay",
+    "district_key": "yayladagi",
+    "district_name": "Yayladağı",
+    "total": 42019,
+    "male": 22003,
+    "female": 20016
+  },
+  {
+    "province_key": "hatay",
+    "district_key": "belen",
+    "district_name": "Belen",
+    "total": 37876,
+    "male": 19181,
+    "female": 18695
+  },
+  {
+    "province_key": "hatay",
+    "district_key": "kumlu",
+    "district_name": "Kumlu",
+    "total": 16242,
+    "male": 8580,
+    "female": 7662
+  },
+  {
+    "province_key": "igdir",
+    "district_key": "merkez",
+    "district_name": "Merkez",
+    "total": 152455,
+    "male": 78093,
+    "female": 74362
+  },
+  {
+    "province_key": "igdir",
+    "district_key": "tuzluca",
+    "district_name": "Tuzluca",
+    "total": 21525,
+    "male": 11322,
+    "female": 10203
+  },
+  {
+    "province_key": "igdir",
+    "district_key": "aralik",
+    "district_name": "Aralık",
+    "total": 18477,
+    "male": 9954,
+    "female": 8523
+  },
+  {
+    "province_key": "igdir",
+    "district_key": "karakoyunlu",
+    "district_name": "Karakoyunlu",
+    "total": 12614,
+    "male": 6538,
+    "female": 6076
+  },
+  {
+    "province_key": "isparta",
+    "district_key": "merkez",
+    "district_name": "Merkez",
+    "total": 273638,
+    "male": 134133,
+    "female": 139505
+  },
+  {
+    "province_key": "isparta",
+    "district_key": "yalvac",
+    "district_name": "Yalvaç",
+    "total": 44596,
+    "male": 22272,
+    "female": 22324
+  },
+  {
+    "province_key": "isparta",
+    "district_key": "egirdir",
+    "district_name": "Eğirdir",
+    "total": 29200,
+    "male": 14580,
+    "female": 14620
+  },
+  {
+    "province_key": "isparta",
+    "district_key": "sarkikaraagac",
+    "district_name": "Şarkikaraağaç",
+    "total": 24310,
+    "male": 11825,
+    "female": 12485
+  },
+  {
+    "province_key": "isparta",
+    "district_key": "keciborlu",
+    "district_name": "Keçiborlu",
+    "total": 14033,
+    "male": 7194,
+    "female": 6839
+  },
+  {
+    "province_key": "isparta",
+    "district_key": "gelendost",
+    "district_name": "Gelendost",
+    "total": 13985,
+    "male": 6913,
+    "female": 7072
+  },
+  {
+    "province_key": "isparta",
+    "district_key": "senirkent",
+    "district_name": "Senirkent",
+    "total": 10331,
+    "male": 5060,
+    "female": 5271
+  },
+  {
+    "province_key": "isparta",
+    "district_key": "sutculer",
+    "district_name": "Sütçüler",
+    "total": 9228,
+    "male": 4679,
+    "female": 4549
+  },
+  {
+    "province_key": "isparta",
+    "district_key": "gonen",
+    "district_name": "Gönen",
+    "total": 7065,
+    "male": 3543,
+    "female": 3522
+  },
+  {
+    "province_key": "isparta",
+    "district_key": "uluborlu",
+    "district_name": "Uluborlu",
+    "total": 6287,
+    "male": 3191,
+    "female": 3096
+  },
+  {
+    "province_key": "isparta",
+    "district_key": "atabey",
+    "district_name": "Atabey",
+    "total": 6204,
+    "male": 3047,
+    "female": 3157
+  },
+  {
+    "province_key": "isparta",
+    "district_key": "aksu",
+    "district_name": "Aksu",
+    "total": 4073,
+    "male": 2088,
+    "female": 1985
+  },
+  {
+    "province_key": "isparta",
+    "district_key": "yenisarbademli",
+    "district_name": "Yenişarbademli",
+    "total": 2353,
+    "male": 1199,
+    "female": 1154
+  },
+  {
+    "province_key": "istanbul",
+    "district_key": "esenyurt",
+    "district_name": "Esenyurt",
+    "total": 1003905,
+    "male": 510615,
+    "female": 493290
+  },
+  {
+    "province_key": "istanbul",
+    "district_key": "kucukcekmece",
+    "district_name": "Küçükçekmece",
+    "total": 785270,
+    "male": 390065,
+    "female": 395205
+  },
+  {
+    "province_key": "istanbul",
+    "district_key": "pendik",
+    "district_name": "Pendik",
+    "total": 752033,
+    "male": 377519,
+    "female": 374514
+  },
+  {
+    "province_key": "istanbul",
+    "district_key": "umraniye",
+    "district_name": "Ümraniye",
+    "total": 728913,
+    "male": 363243,
+    "female": 365670
+  },
+  {
+    "province_key": "istanbul",
+    "district_key": "bagcilar",
+    "district_name": "Bağcılar",
+    "total": 707635,
+    "male": 358360,
+    "female": 349275
+  },
+  {
+    "province_key": "istanbul",
+    "district_key": "bahcelievler",
+    "district_name": "Bahçelievler",
+    "total": 539035,
+    "male": 267888,
+    "female": 271147
+  },
+  {
+    "province_key": "istanbul",
+    "district_key": "basaksehir",
+    "district_name": "Başakşehir",
+    "total": 536797,
+    "male": 267284,
+    "female": 269513
+  },
+  {
+    "province_key": "istanbul",
+    "district_key": "sultangazi",
+    "district_name": "Sultangazi",
+    "total": 529306,
+    "male": 267882,
+    "female": 261424
+  },
+  {
+    "province_key": "istanbul",
+    "district_key": "maltepe",
+    "district_name": "Maltepe",
+    "total": 525044,
+    "male": 262763,
+    "female": 262281
+  },
+  {
+    "province_key": "istanbul",
+    "district_key": "uskudar",
+    "district_name": "Üsküdar",
+    "total": 514294,
+    "male": 249762,
+    "female": 264532
+  },
+  {
+    "province_key": "istanbul",
+    "district_key": "sancaktepe",
+    "district_name": "Sancaktepe",
+    "total": 507500,
+    "male": 256134,
+    "female": 251366
+  },
+  {
+    "province_key": "istanbul",
+    "district_key": "gaziosmanpasa",
+    "district_name": "Gaziosmanpaşa",
+    "total": 478395,
+    "male": 240927,
+    "female": 237468
+  },
+  {
+    "province_key": "istanbul",
+    "district_key": "kartal",
+    "district_name": "Kartal",
+    "total": 475630,
+    "male": 233101,
+    "female": 242529
+  },
+  {
+    "province_key": "istanbul",
+    "district_key": "kadikoy",
+    "district_name": "Kadıköy",
+    "total": 458573,
+    "male": 205934,
+    "female": 252639
+  },
+  {
+    "province_key": "istanbul",
+    "district_key": "kagithane",
+    "district_name": "Kağıthane",
+    "total": 446420,
+    "male": 224442,
+    "female": 221978
+  },
+  {
+    "province_key": "istanbul",
+    "district_key": "avcilar",
+    "district_name": "Avcılar",
+    "total": 440663,
+    "male": 220680,
+    "female": 219983
+  },
+  {
+    "province_key": "istanbul",
+    "district_key": "eyupsultan",
+    "district_name": "Eyüpsultan",
+    "total": 425216,
+    "male": 211553,
+    "female": 213663
+  },
+  {
+    "province_key": "istanbul",
+    "district_key": "beylikduzu",
+    "district_name": "Beylikdüzü",
+    "total": 422988,
+    "male": 205541,
+    "female": 217447
+  },
+  {
+    "province_key": "istanbul",
+    "district_key": "esenler",
+    "district_name": "Esenler",
+    "total": 419878,
+    "male": 214611,
+    "female": 205267
+  },
+  {
+    "province_key": "istanbul",
+    "district_key": "atasehir",
+    "district_name": "Ataşehir",
+    "total": 412125,
+    "male": 200837,
+    "female": 211288
+  },
+  {
+    "province_key": "istanbul",
+    "district_key": "sultanbeyli",
+    "district_name": "Sultanbeyli",
+    "total": 378908,
+    "male": 192802,
+    "female": 186106
+  },
+  {
+    "province_key": "istanbul",
+    "district_key": "arnavutkoy",
+    "district_name": "Arnavutköy",
+    "total": 358469,
+    "male": 185054,
+    "female": 173415
+  },
+  {
+    "province_key": "istanbul",
+    "district_key": "fatih",
+    "district_name": "Fatih",
+    "total": 351786,
+    "male": 175623,
+    "female": 176163
+  },
+  {
+    "province_key": "istanbul",
+    "district_key": "sariyer",
+    "district_name": "Sarıyer",
+    "total": 344883,
+    "male": 169406,
+    "female": 175477
+  },
+  {
+    "province_key": "istanbul",
+    "district_key": "cekmekoy",
+    "district_name": "Çekmeköy",
+    "total": 315959,
+    "male": 156858,
+    "female": 159101
+  },
+  {
+    "province_key": "istanbul",
+    "district_key": "tuzla",
+    "district_name": "Tuzla",
+    "total": 313865,
+    "male": 157743,
+    "female": 156122
+  },
+  {
+    "province_key": "istanbul",
+    "district_key": "buyukcekmece",
+    "district_name": "Büyükçekmece",
+    "total": 283239,
+    "male": 139094,
+    "female": 144145
+  },
+  {
+    "province_key": "istanbul",
+    "district_key": "zeytinburnu",
+    "district_name": "Zeytinburnu",
+    "total": 275471,
+    "male": 134925,
+    "female": 140546
+  },
+  {
+    "province_key": "istanbul",
+    "district_key": "bayrampasa",
+    "district_name": "Bayrampaşa",
+    "total": 272978,
+    "male": 138544,
+    "female": 134434
+  },
+  {
+    "province_key": "istanbul",
+    "district_key": "sisli",
+    "district_name": "Şişli",
+    "total": 261959,
+    "male": 126056,
+    "female": 135903
+  },
+  {
+    "province_key": "istanbul",
+    "district_key": "gungoren",
+    "district_name": "Güngören",
+    "total": 251242,
+    "male": 126408,
+    "female": 124834
+  },
+  {
+    "province_key": "istanbul",
+    "district_key": "beykoz",
+    "district_name": "Beykoz",
+    "total": 246833,
+    "male": 121727,
+    "female": 125106
+  },
+  {
+    "province_key": "istanbul",
+    "district_key": "silivri",
+    "district_name": "Silivri",
+    "total": 240029,
+    "male": 135456,
+    "female": 104573
+  },
+  {
+    "province_key": "istanbul",
+    "district_key": "bakirkoy",
+    "district_name": "Bakırköy",
+    "total": 218204,
+    "male": 101484,
+    "female": 116720
+  },
+  {
+    "province_key": "istanbul",
+    "district_key": "beyoglu",
+    "district_name": "Beyoğlu",
+    "total": 215991,
+    "male": 111254,
+    "female": 104737
+  },
+  {
+    "province_key": "istanbul",
+    "district_key": "besiktas",
+    "district_name": "Beşiktaş",
+    "total": 165895,
+    "male": 73690,
+    "female": 92205
+  },
+  {
+    "province_key": "istanbul",
+    "district_key": "catalca",
+    "district_name": "Çatalca",
+    "total": 81143,
+    "male": 41538,
+    "female": 39605
+  },
+  {
+    "province_key": "istanbul",
+    "district_key": "sile",
+    "district_name": "Şile",
+    "total": 50090,
+    "male": 25579,
+    "female": 24511
+  },
+  {
+    "province_key": "istanbul",
+    "district_key": "adalar",
+    "district_name": "Adalar",
+    "total": 17489,
+    "male": 8962,
+    "female": 8527
+  },
+  {
+    "province_key": "izmir",
+    "district_key": "buca",
+    "district_name": "Buca",
+    "total": 520941,
+    "male": 257974,
+    "female": 262967
+  },
+  {
+    "province_key": "izmir",
+    "district_key": "karabaglar",
+    "district_name": "Karabağlar",
+    "total": 467572,
+    "male": 229510,
+    "female": 238062
+  },
+  {
+    "province_key": "izmir",
+    "district_key": "bornova",
+    "district_name": "Bornova",
+    "total": 452479,
+    "male": 222442,
+    "female": 230037
+  },
+  {
+    "province_key": "izmir",
+    "district_key": "karsiyaka",
+    "district_name": "Karşıyaka",
+    "total": 339624,
+    "male": 157706,
+    "female": 181918
+  },
+  {
+    "province_key": "izmir",
+    "district_key": "konak",
+    "district_name": "Konak",
+    "total": 317399,
+    "male": 154319,
+    "female": 163080
+  },
+  {
+    "province_key": "izmir",
+    "district_key": "bayrakli",
+    "district_name": "Bayraklı",
+    "total": 296481,
+    "male": 145915,
+    "female": 150566
+  },
+  {
+    "province_key": "izmir",
+    "district_key": "torbali",
+    "district_name": "Torbalı",
+    "total": 224133,
+    "male": 112575,
+    "female": 111558
+  },
+  {
+    "province_key": "izmir",
+    "district_key": "menemen",
+    "district_name": "Menemen",
+    "total": 220510,
+    "male": 111820,
+    "female": 108690
+  },
+  {
+    "province_key": "izmir",
+    "district_key": "cigli",
+    "district_name": "Çiğli",
+    "total": 216430,
+    "male": 106957,
+    "female": 109473
+  },
+  {
+    "province_key": "izmir",
+    "district_key": "gaziemir",
+    "district_name": "Gaziemir",
+    "total": 137220,
+    "male": 68495,
+    "female": 68725
+  },
+  {
+    "province_key": "izmir",
+    "district_key": "odemis",
+    "district_name": "Ödemiş",
+    "total": 132548,
+    "male": 66326,
+    "female": 66222
+  },
+  {
+    "province_key": "izmir",
+    "district_key": "kemalpasa",
+    "district_name": "Kemalpaşa",
+    "total": 122840,
+    "male": 62487,
+    "female": 60353
+  },
+  {
+    "province_key": "izmir",
+    "district_key": "menderes",
+    "district_name": "Menderes",
+    "total": 112853,
+    "male": 56571,
+    "female": 56282
+  },
+  {
+    "province_key": "izmir",
+    "district_key": "aliaga",
+    "district_name": "Aliağa",
+    "total": 110892,
+    "male": 60541,
+    "female": 50351
+  },
+  {
+    "province_key": "izmir",
+    "district_key": "bergama",
+    "district_name": "Bergama",
+    "total": 107549,
+    "male": 53894,
+    "female": 53655
+  },
+  {
+    "province_key": "izmir",
+    "district_key": "tire",
+    "district_name": "Tire",
+    "total": 87571,
+    "male": 43091,
+    "female": 44480
+  },
+  {
+    "province_key": "izmir",
+    "district_key": "urla",
+    "district_name": "Urla",
+    "total": 82021,
+    "male": 40558,
+    "female": 41463
+  },
+  {
+    "province_key": "izmir",
+    "district_key": "balcova",
+    "district_name": "Balçova",
+    "total": 75743,
+    "male": 36731,
+    "female": 39012
+  },
+  {
+    "province_key": "izmir",
+    "district_key": "seferihisar",
+    "district_name": "Seferihisar",
+    "total": 63712,
+    "male": 31531,
+    "female": 32181
+  },
+  {
+    "province_key": "izmir",
+    "district_key": "narlidere",
+    "district_name": "Narlıdere",
+    "total": 61320,
+    "male": 29740,
+    "female": 31580
+  },
+  {
+    "province_key": "izmir",
+    "district_key": "cesme",
+    "district_name": "Çeşme",
+    "total": 51902,
+    "male": 26110,
+    "female": 25792
+  },
+  {
+    "province_key": "izmir",
+    "district_key": "dikili",
+    "district_name": "Dikili",
+    "total": 49138,
+    "male": 24394,
+    "female": 24744
+  },
+  {
+    "province_key": "izmir",
+    "district_key": "kiraz",
+    "district_name": "Kiraz",
+    "total": 43340,
+    "male": 21968,
+    "female": 21372
+  },
+  {
+    "province_key": "izmir",
+    "district_key": "bayindir",
+    "district_name": "Bayındır",
+    "total": 39971,
+    "male": 19939,
+    "female": 20032
+  },
+  {
+    "province_key": "izmir",
+    "district_key": "guzelbahce",
+    "district_name": "Güzelbahçe",
+    "total": 39474,
+    "male": 18894,
+    "female": 20580
+  },
+  {
+    "province_key": "izmir",
+    "district_key": "selcuk",
+    "district_name": "Selçuk",
+    "total": 38578,
+    "male": 19221,
+    "female": 19357
+  },
+  {
+    "province_key": "izmir",
+    "district_key": "foca",
+    "district_name": "Foça",
+    "total": 37711,
+    "male": 20718,
+    "female": 16993
+  },
+  {
+    "province_key": "izmir",
+    "district_key": "kinik",
+    "district_name": "Kınık",
+    "total": 28604,
+    "male": 14308,
+    "female": 14296
+  },
+  {
+    "province_key": "izmir",
+    "district_key": "karaburun",
+    "district_name": "Karaburun",
+    "total": 13725,
+    "male": 7039,
+    "female": 6686
+  },
+  {
+    "province_key": "izmir",
+    "district_key": "beydag",
+    "district_name": "Beydağ",
+    "total": 11904,
+    "male": 5964,
+    "female": 5940
+  },
+  {
+    "province_key": "kahramanmaras",
+    "district_key": "onikisubat",
+    "district_name": "Onikişubat",
+    "total": 447591,
+    "male": 224307,
+    "female": 223284
+  },
+  {
+    "province_key": "kahramanmaras",
+    "district_key": "dulkadiroglu",
+    "district_name": "Dulkadiroğlu",
+    "total": 213930,
+    "male": 109645,
+    "female": 104285
+  },
+  {
+    "province_key": "kahramanmaras",
+    "district_key": "elbistan",
+    "district_name": "Elbistan",
+    "total": 132036,
+    "male": 67288,
+    "female": 64748
+  },
+  {
+    "province_key": "kahramanmaras",
+    "district_key": "turkoglu",
+    "district_name": "Türkoğlu",
+    "total": 81055,
+    "male": 44096,
+    "female": 36959
+  },
+  {
+    "province_key": "kahramanmaras",
+    "district_key": "afsin",
+    "district_name": "Afşin",
+    "total": 80124,
+    "male": 40843,
+    "female": 39281
+  },
+  {
+    "province_key": "kahramanmaras",
+    "district_key": "pazarcik",
+    "district_name": "Pazarcık",
+    "total": 66777,
+    "male": 33776,
+    "female": 33001
+  },
+  {
+    "province_key": "kahramanmaras",
+    "district_key": "goksun",
+    "district_name": "Göksun",
+    "total": 49145,
+    "male": 24969,
+    "female": 24176
+  },
+  {
+    "province_key": "kahramanmaras",
+    "district_key": "andirin",
+    "district_name": "Andırın",
+    "total": 31609,
+    "male": 16251,
+    "female": 15358
+  },
+  {
+    "province_key": "kahramanmaras",
+    "district_key": "caglayancerit",
+    "district_name": "Çağlayancerit",
+    "total": 22440,
+    "male": 11531,
+    "female": 10909
+  },
+  {
+    "province_key": "kahramanmaras",
+    "district_key": "nurhak",
+    "district_name": "Nurhak",
+    "total": 11675,
+    "male": 6112,
+    "female": 5563
+  },
+  {
+    "province_key": "kahramanmaras",
+    "district_key": "ekinozu",
+    "district_name": "Ekinözü",
+    "total": 9896,
+    "male": 5256,
+    "female": 4640
+  },
+  {
+    "province_key": "karabuk",
+    "district_key": "merkez",
+    "district_name": "Merkez",
+    "total": 135819,
+    "male": 67958,
+    "female": 67861
+  },
+  {
+    "province_key": "karabuk",
+    "district_key": "safranbolu",
+    "district_name": "Safranbolu",
+    "total": 69592,
+    "male": 35237,
+    "female": 34355
+  },
+  {
+    "province_key": "karabuk",
+    "district_key": "yenice",
+    "district_name": "Yenice",
+    "total": 18984,
+    "male": 9643,
+    "female": 9341
+  },
+  {
+    "province_key": "karabuk",
+    "district_key": "eskipazar",
+    "district_name": "Eskipazar",
+    "total": 12570,
+    "male": 6626,
+    "female": 5944
+  },
+  {
+    "province_key": "karabuk",
+    "district_key": "eflani",
+    "district_name": "Eflani",
+    "total": 8663,
+    "male": 4434,
+    "female": 4229
+  },
+  {
+    "province_key": "karabuk",
+    "district_key": "ovacik",
+    "district_name": "Ovacık",
+    "total": 3986,
+    "male": 2123,
+    "female": 1863
+  },
+  {
+    "province_key": "karaman",
+    "district_key": "merkez",
+    "district_name": "Merkez",
+    "total": 207973,
+    "male": 102936,
+    "female": 105037
+  },
+  {
+    "province_key": "karaman",
+    "district_key": "ermenek",
+    "district_name": "Ermenek",
+    "total": 27629,
+    "male": 14104,
+    "female": 13525
+  },
+  {
+    "province_key": "karaman",
+    "district_key": "sariveliler",
+    "district_name": "Sarıveliler",
+    "total": 11594,
+    "male": 6042,
+    "female": 5552
+  },
+  {
+    "province_key": "karaman",
+    "district_key": "ayranci",
+    "district_name": "Ayrancı",
+    "total": 7127,
+    "male": 3724,
+    "female": 3403
+  },
+  {
+    "province_key": "karaman",
+    "district_key": "kazimkarabekir",
+    "district_name": "Kazımkarabekir",
+    "total": 4679,
+    "male": 2327,
+    "female": 2352
+  },
+  {
+    "province_key": "karaman",
+    "district_key": "basyayla",
+    "district_name": "Başyayla",
+    "total": 3353,
+    "male": 1772,
+    "female": 1581
+  },
+  {
+    "province_key": "kars",
+    "district_key": "merkez",
+    "district_name": "Merkez",
+    "total": 121154,
+    "male": 61520,
+    "female": 59634
+  },
+  {
+    "province_key": "kars",
+    "district_key": "kagizman",
+    "district_name": "Kağızman",
+    "total": 42717,
+    "male": 21717,
+    "female": 21000
+  },
+  {
+    "province_key": "kars",
+    "district_key": "sarikamis",
+    "district_name": "Sarıkamış",
+    "total": 35518,
+    "male": 18494,
+    "female": 17024
+  },
+  {
+    "province_key": "kars",
+    "district_key": "selim",
+    "district_name": "Selim",
+    "total": 20476,
+    "male": 10596,
+    "female": 9880
+  },
+  {
+    "province_key": "kars",
+    "district_key": "digor",
+    "district_name": "Digor",
+    "total": 17557,
+    "male": 9228,
+    "female": 8329
+  },
+  {
+    "province_key": "kars",
+    "district_key": "arpacay",
+    "district_name": "Arpaçay",
+    "total": 13770,
+    "male": 7224,
+    "female": 6546
+  },
+  {
+    "province_key": "kars",
+    "district_key": "akyaka",
+    "district_name": "Akyaka",
+    "total": 9382,
+    "male": 5124,
+    "female": 4258
+  },
+  {
+    "province_key": "kars",
+    "district_key": "susuz",
+    "district_name": "Susuz",
+    "total": 8417,
+    "male": 4379,
+    "female": 4038
+  },
+  {
+    "province_key": "kastamonu",
+    "district_key": "merkez",
+    "district_name": "Merkez",
+    "total": 158953,
+    "male": 77505,
+    "female": 81448
+  },
+  {
+    "province_key": "kastamonu",
+    "district_key": "tosya",
+    "district_name": "Tosya",
+    "total": 39091,
+    "male": 18991,
+    "female": 20100
+  },
+  {
+    "province_key": "kastamonu",
+    "district_key": "taskopru",
+    "district_name": "Taşköprü",
+    "total": 36544,
+    "male": 18145,
+    "female": 18399
+  },
+  {
+    "province_key": "kastamonu",
+    "district_key": "cide",
+    "district_name": "Cide",
+    "total": 22496,
+    "male": 11339,
+    "female": 11157
+  },
+  {
+    "province_key": "kastamonu",
+    "district_key": "inebolu",
+    "district_name": "İnebolu",
+    "total": 19678,
+    "male": 9738,
+    "female": 9940
+  },
+  {
+    "province_key": "kastamonu",
+    "district_key": "arac",
+    "district_name": "Araç",
+    "total": 18121,
+    "male": 9292,
+    "female": 8829
+  },
+  {
+    "province_key": "kastamonu",
+    "district_key": "devrekani",
+    "district_name": "Devrekani",
+    "total": 12033,
+    "male": 6152,
+    "female": 5881
+  },
+  {
+    "province_key": "kastamonu",
+    "district_key": "bozkurt",
+    "district_name": "Bozkurt",
+    "total": 9250,
+    "male": 4652,
+    "female": 4598
+  },
+  {
+    "province_key": "kastamonu",
+    "district_key": "daday",
+    "district_name": "Daday",
+    "total": 7736,
+    "male": 3919,
+    "female": 3817
+  },
+  {
+    "province_key": "kastamonu",
+    "district_key": "azdavay",
+    "district_name": "Azdavay",
+    "total": 7266,
+    "male": 3715,
+    "female": 3551
+  },
+  {
+    "province_key": "kastamonu",
+    "district_key": "catalzeytin",
+    "district_name": "Çatalzeytin",
+    "total": 7185,
+    "male": 3546,
+    "female": 3639
+  },
+  {
+    "province_key": "kastamonu",
+    "district_key": "pinarbasi",
+    "district_name": "Pınarbaşı",
+    "total": 5782,
+    "male": 3032,
+    "female": 2750
+  },
+  {
+    "province_key": "kastamonu",
+    "district_key": "kure",
+    "district_name": "Küre",
+    "total": 5108,
+    "male": 2690,
+    "female": 2418
+  },
+  {
+    "province_key": "kastamonu",
+    "district_key": "doganyurt",
+    "district_name": "Doğanyurt",
+    "total": 5057,
+    "male": 2620,
+    "female": 2437
+  },
+  {
+    "province_key": "kastamonu",
+    "district_key": "ihsangazi",
+    "district_name": "İhsangazi",
+    "total": 4976,
+    "male": 2439,
+    "female": 2537
+  },
+  {
+    "province_key": "kastamonu",
+    "district_key": "seydiler",
+    "district_name": "Seydiler",
+    "total": 4639,
+    "male": 2335,
+    "female": 2304
+  },
+  {
+    "province_key": "kastamonu",
+    "district_key": "abana",
+    "district_name": "Abana",
+    "total": 4474,
+    "male": 2332,
+    "female": 2142
+  },
+  {
+    "province_key": "kastamonu",
+    "district_key": "hanonu",
+    "district_name": "Hanönü",
+    "total": 4286,
+    "male": 2203,
+    "female": 2083
+  },
+  {
+    "province_key": "kastamonu",
+    "district_key": "senpazar",
+    "district_name": "Şenpazar",
+    "total": 4083,
+    "male": 2119,
+    "female": 1964
+  },
+  {
+    "province_key": "kastamonu",
+    "district_key": "agli",
+    "district_name": "Ağlı",
+    "total": 3176,
+    "male": 1626,
+    "female": 1550
+  },
+  {
+    "province_key": "kayseri",
+    "district_key": "melikgazi",
+    "district_name": "Melikgazi",
+    "total": 593262,
+    "male": 294030,
+    "female": 299232
+  },
+  {
+    "province_key": "kayseri",
+    "district_key": "kocasinan",
+    "district_name": "Kocasinan",
+    "total": 421472,
+    "male": 209809,
+    "female": 211663
+  },
+  {
+    "province_key": "kayseri",
+    "district_key": "talas",
+    "district_name": "Talas",
+    "total": 173657,
+    "male": 84865,
+    "female": 88792
+  },
+  {
+    "province_key": "kayseri",
+    "district_key": "develi",
+    "district_name": "Develi",
+    "total": 67818,
+    "male": 33892,
+    "female": 33926
+  },
+  {
+    "province_key": "kayseri",
+    "district_key": "yahyali",
+    "district_name": "Yahyalı",
+    "total": 35207,
+    "male": 17813,
+    "female": 17394
+  },
+  {
+    "province_key": "kayseri",
+    "district_key": "bunyan",
+    "district_name": "Bünyan",
+    "total": 30362,
+    "male": 17853,
+    "female": 12509
+  },
+  {
+    "province_key": "kayseri",
+    "district_key": "incesu",
+    "district_name": "İncesu",
+    "total": 29780,
+    "male": 15245,
+    "female": 14535
+  },
+  {
+    "province_key": "kayseri",
+    "district_key": "pinarbasi",
+    "district_name": "Pınarbaşı",
+    "total": 20598,
+    "male": 11037,
+    "female": 9561
+  },
+  {
+    "province_key": "kayseri",
+    "district_key": "tomarza",
+    "district_name": "Tomarza",
+    "total": 20156,
+    "male": 10230,
+    "female": 9926
+  },
+  {
+    "province_key": "kayseri",
+    "district_key": "yesilhisar",
+    "district_name": "Yeşilhisar",
+    "total": 15409,
+    "male": 7803,
+    "female": 7606
+  },
+  {
+    "province_key": "kayseri",
+    "district_key": "hacilar",
+    "district_name": "Hacılar",
+    "total": 13701,
+    "male": 6985,
+    "female": 6716
+  },
+  {
+    "province_key": "kayseri",
+    "district_key": "sarioglan",
+    "district_name": "Sarıoğlan",
+    "total": 13510,
+    "male": 6866,
+    "female": 6644
+  },
+  {
+    "province_key": "kayseri",
+    "district_key": "sariz",
+    "district_name": "Sarız",
+    "total": 9213,
+    "male": 4776,
+    "female": 4437
+  },
+  {
+    "province_key": "kayseri",
+    "district_key": "felahiye",
+    "district_name": "Felahiye",
+    "total": 5529,
+    "male": 2824,
+    "female": 2705
+  },
+  {
+    "province_key": "kayseri",
+    "district_key": "akkisla",
+    "district_name": "Akkışla",
+    "total": 5440,
+    "male": 2798,
+    "female": 2642
+  },
+  {
+    "province_key": "kayseri",
+    "district_key": "ozvatan",
+    "district_name": "Özvatan",
+    "total": 3877,
+    "male": 2010,
+    "female": 1867
+  },
+  {
+    "province_key": "kilis",
+    "district_key": "merkez",
+    "district_name": "Merkez",
+    "total": 135430,
+    "male": 68123,
+    "female": 67307
+  },
+  {
+    "province_key": "kilis",
+    "district_key": "musabeyli",
+    "district_name": "Musabeyli",
+    "total": 11692,
+    "male": 6095,
+    "female": 5597
+  },
+  {
+    "province_key": "kilis",
+    "district_key": "elbeyli",
+    "district_name": "Elbeyli",
+    "total": 5273,
+    "male": 2921,
+    "female": 2352
+  },
+  {
+    "province_key": "kilis",
+    "district_key": "polateli",
+    "district_name": "Polateli",
+    "total": 4968,
+    "male": 2588,
+    "female": 2380
+  },
+  {
+    "province_key": "kirikkale",
+    "district_key": "merkez",
+    "district_name": "Merkez",
+    "total": 192821,
+    "male": 94624,
+    "female": 98197
+  },
+  {
+    "province_key": "kirikkale",
+    "district_key": "yahsihan",
+    "district_name": "Yahşihan",
+    "total": 39137,
+    "male": 19133,
+    "female": 20004
+  },
+  {
+    "province_key": "kirikkale",
+    "district_key": "keskin",
+    "district_name": "Keskin",
+    "total": 15841,
+    "male": 9265,
+    "female": 6576
+  },
+  {
+    "province_key": "kirikkale",
+    "district_key": "delice",
+    "district_name": "Delice",
+    "total": 10577,
+    "male": 6328,
+    "female": 4249
+  },
+  {
+    "province_key": "kirikkale",
+    "district_key": "bahsili",
+    "district_name": "Bahşılı",
+    "total": 7353,
+    "male": 3686,
+    "female": 3667
+  },
+  {
+    "province_key": "kirikkale",
+    "district_key": "baliseyh",
+    "district_name": "Balışeyh",
+    "total": 5888,
+    "male": 3225,
+    "female": 2663
+  },
+  {
+    "province_key": "kirikkale",
+    "district_key": "sulakyurt",
+    "district_name": "Sulakyurt",
+    "total": 5564,
+    "male": 2876,
+    "female": 2688
+  },
+  {
+    "province_key": "kirikkale",
+    "district_key": "karakecili",
+    "district_name": "Karakeçili",
+    "total": 3062,
+    "male": 1591,
+    "female": 1471
+  },
+  {
+    "province_key": "kirikkale",
+    "district_key": "celebi",
+    "district_name": "Çelebi",
+    "total": 2587,
+    "male": 1376,
+    "female": 1211
+  },
+  {
+    "province_key": "kirklareli",
+    "district_key": "luleburgaz",
+    "district_name": "Lüleburgaz",
+    "total": 157136,
+    "male": 78705,
+    "female": 78431
+  },
+  {
+    "province_key": "kirklareli",
+    "district_key": "merkez",
+    "district_name": "Merkez",
+    "total": 114710,
+    "male": 57560,
+    "female": 57150
+  },
+  {
+    "province_key": "kirklareli",
+    "district_key": "babaeski",
+    "district_name": "Babaeski",
+    "total": 46355,
+    "male": 23321,
+    "female": 23034
+  },
+  {
+    "province_key": "kirklareli",
+    "district_key": "vize",
+    "district_name": "Vize",
+    "total": 28769,
+    "male": 14854,
+    "female": 13915
+  },
+  {
+    "province_key": "kirklareli",
+    "district_key": "pinarhisar",
+    "district_name": "Pınarhisar",
+    "total": 17694,
+    "male": 9191,
+    "female": 8503
+  },
+  {
+    "province_key": "kirklareli",
+    "district_key": "demirkoy",
+    "district_name": "Demirköy",
+    "total": 9364,
+    "male": 5249,
+    "female": 4115
+  },
+  {
+    "province_key": "kirklareli",
+    "district_key": "pehlivankoy",
+    "district_name": "Pehlivanköy",
+    "total": 3276,
+    "male": 1678,
+    "female": 1598
+  },
+  {
+    "province_key": "kirklareli",
+    "district_key": "kofcaz",
+    "district_name": "Kofçaz",
+    "total": 2291,
+    "male": 1320,
+    "female": 971
+  },
+  {
+    "province_key": "kirsehir",
+    "district_key": "merkez",
+    "district_name": "Merkez",
+    "total": 163368,
+    "male": 80996,
+    "female": 82372
+  },
+  {
+    "province_key": "kirsehir",
+    "district_key": "kaman",
+    "district_name": "Kaman",
+    "total": 33354,
+    "male": 16768,
+    "female": 16586
+  },
+  {
+    "province_key": "kirsehir",
+    "district_key": "mucur",
+    "district_name": "Mucur",
+    "total": 17920,
+    "male": 9007,
+    "female": 8913
+  },
+  {
+    "province_key": "kirsehir",
+    "district_key": "cicekdagi",
+    "district_name": "Çiçekdağı",
+    "total": 13350,
+    "male": 6532,
+    "female": 6818
+  },
+  {
+    "province_key": "kirsehir",
+    "district_key": "akpinar",
+    "district_name": "Akpınar",
+    "total": 6435,
+    "male": 3272,
+    "female": 3163
+  },
+  {
+    "province_key": "kirsehir",
+    "district_key": "boztepe",
+    "district_name": "Boztepe",
+    "total": 5049,
+    "male": 2633,
+    "female": 2416
+  },
+  {
+    "province_key": "kirsehir",
+    "district_key": "akcakent",
+    "district_name": "Akçakent",
+    "total": 3301,
+    "male": 1668,
+    "female": 1633
+  },
+  {
+    "province_key": "kocaeli",
+    "district_key": "gebze",
+    "district_name": "Gebze",
+    "total": 414960,
+    "male": 209814,
+    "female": 205146
+  },
+  {
+    "province_key": "kocaeli",
+    "district_key": "izmit",
+    "district_name": "İzmit",
+    "total": 381254,
+    "male": 188033,
+    "female": 193221
+  },
+  {
+    "province_key": "kocaeli",
+    "district_key": "darica",
+    "district_name": "Darıca",
+    "total": 235632,
+    "male": 118726,
+    "female": 116906
+  },
+  {
+    "province_key": "kocaeli",
+    "district_key": "korfez",
+    "district_name": "Körfez",
+    "total": 183077,
+    "male": 91819,
+    "female": 91258
+  },
+  {
+    "province_key": "kocaeli",
+    "district_key": "golcuk",
+    "district_name": "Gölcük",
+    "total": 181227,
+    "male": 91030,
+    "female": 90197
+  },
+  {
+    "province_key": "kocaeli",
+    "district_key": "cayirova",
+    "district_name": "Çayırova",
+    "total": 162262,
+    "male": 82430,
+    "female": 79832
+  },
+  {
+    "province_key": "kocaeli",
+    "district_key": "kartepe",
+    "district_name": "Kartepe",
+    "total": 154377,
+    "male": 78261,
+    "female": 76116
+  },
+  {
+    "province_key": "kocaeli",
+    "district_key": "derince",
+    "district_name": "Derince",
+    "total": 147892,
+    "male": 73952,
+    "female": 73940
+  },
+  {
+    "province_key": "kocaeli",
+    "district_key": "basiskele",
+    "district_name": "Başiskele",
+    "total": 131387,
+    "male": 65746,
+    "female": 65641
+  },
+  {
+    "province_key": "kocaeli",
+    "district_key": "karamursel",
+    "district_name": "Karamürsel",
+    "total": 59488,
+    "male": 29634,
+    "female": 29854
+  },
+  {
+    "province_key": "kocaeli",
+    "district_key": "dilovasi",
+    "district_name": "Dilovası",
+    "total": 55355,
+    "male": 28567,
+    "female": 26788
+  },
+  {
+    "province_key": "kocaeli",
+    "district_key": "kandira",
+    "district_name": "Kandıra",
+    "total": 54260,
+    "male": 30741,
+    "female": 23519
+  },
+  {
+    "province_key": "konya",
+    "district_key": "selcuklu",
+    "district_name": "Selçuklu",
+    "total": 703449,
+    "male": 343284,
+    "female": 360165
+  },
+  {
+    "province_key": "konya",
+    "district_key": "karatay",
+    "district_name": "Karatay",
+    "total": 395499,
+    "male": 197936,
+    "female": 197563
+  },
+  {
+    "province_key": "konya",
+    "district_key": "meram",
+    "district_name": "Meram",
+    "total": 349685,
+    "male": 172911,
+    "female": 176774
+  },
+  {
+    "province_key": "konya",
+    "district_key": "eregli",
+    "district_name": "Ereğli",
+    "total": 158010,
+    "male": 81571,
+    "female": 76439
+  },
+  {
+    "province_key": "konya",
+    "district_key": "aksehir",
+    "district_name": "Akşehir",
+    "total": 93613,
+    "male": 45717,
+    "female": 47896
+  },
+  {
+    "province_key": "konya",
+    "district_key": "beysehir",
+    "district_name": "Beyşehir",
+    "total": 80353,
+    "male": 39743,
+    "female": 40610
+  },
+  {
+    "province_key": "konya",
+    "district_key": "cumra",
+    "district_name": "Çumra",
+    "total": 68803,
+    "male": 34606,
+    "female": 34197
+  },
+  {
+    "province_key": "konya",
+    "district_key": "seydisehir",
+    "district_name": "Seydişehir",
+    "total": 66079,
+    "male": 33135,
+    "female": 32944
+  },
+  {
+    "province_key": "konya",
+    "district_key": "ilgin",
+    "district_name": "Ilgın",
+    "total": 53167,
+    "male": 26427,
+    "female": 26740
+  },
+  {
+    "province_key": "konya",
+    "district_key": "karapinar",
+    "district_name": "Karapınar",
+    "total": 51756,
+    "male": 26489,
+    "female": 25267
+  },
+  {
+    "province_key": "konya",
+    "district_key": "kulu",
+    "district_name": "Kulu",
+    "total": 51732,
+    "male": 25715,
+    "female": 26017
+  },
+  {
+    "province_key": "konya",
+    "district_key": "cihanbeyli",
+    "district_name": "Cihanbeyli",
+    "total": 49126,
+    "male": 24805,
+    "female": 24321
+  },
+  {
+    "province_key": "konya",
+    "district_key": "kadinhani",
+    "district_name": "Kadınhanı",
+    "total": 31478,
+    "male": 16033,
+    "female": 15445
+  },
+  {
+    "province_key": "konya",
+    "district_key": "sarayonu",
+    "district_name": "Sarayönü",
+    "total": 28401,
+    "male": 14372,
+    "female": 14029
+  },
+  {
+    "province_key": "konya",
+    "district_key": "bozkir",
+    "district_name": "Bozkır",
+    "total": 24704,
+    "male": 12126,
+    "female": 12578
+  },
+  {
+    "province_key": "konya",
+    "district_key": "yunak",
+    "district_name": "Yunak",
+    "total": 20259,
+    "male": 10351,
+    "female": 9908
+  },
+  {
+    "province_key": "konya",
+    "district_key": "huyuk",
+    "district_name": "Hüyük",
+    "total": 14878,
+    "male": 7277,
+    "female": 7601
+  },
+  {
+    "province_key": "konya",
+    "district_key": "altinekin",
+    "district_name": "Altınekin",
+    "total": 14374,
+    "male": 7402,
+    "female": 6972
+  },
+  {
+    "province_key": "konya",
+    "district_key": "doganhisar",
+    "district_name": "Doğanhisar",
+    "total": 14097,
+    "male": 6786,
+    "female": 7311
+  },
+  {
+    "province_key": "konya",
+    "district_key": "hadim",
+    "district_name": "Hadim",
+    "total": 10621,
+    "male": 5323,
+    "female": 5298
+  },
+  {
+    "province_key": "konya",
+    "district_key": "celtik",
+    "district_name": "Çeltik",
+    "total": 9482,
+    "male": 4864,
+    "female": 4618
+  },
+  {
+    "province_key": "konya",
+    "district_key": "guneysinir",
+    "district_name": "Güneysınır",
+    "total": 9237,
+    "male": 4615,
+    "female": 4622
+  },
+  {
+    "province_key": "konya",
+    "district_key": "emirgazi",
+    "district_name": "Emirgazi",
+    "total": 7647,
+    "male": 3997,
+    "female": 3650
+  },
+  {
+    "province_key": "konya",
+    "district_key": "tuzlukcu",
+    "district_name": "Tuzlukçu",
+    "total": 6052,
+    "male": 2999,
+    "female": 3053
+  },
+  {
+    "province_key": "konya",
+    "district_key": "akoren",
+    "district_name": "Akören",
+    "total": 5744,
+    "male": 2882,
+    "female": 2862
+  },
+  {
+    "province_key": "konya",
+    "district_key": "taskent",
+    "district_name": "Taşkent",
+    "total": 5669,
+    "male": 2784,
+    "female": 2885
+  },
+  {
+    "province_key": "konya",
+    "district_key": "derebucak",
+    "district_name": "Derebucak",
+    "total": 5353,
+    "male": 2685,
+    "female": 2668
+  },
+  {
+    "province_key": "konya",
+    "district_key": "ahirli",
+    "district_name": "Ahırlı",
+    "total": 4536,
+    "male": 2279,
+    "female": 2257
+  },
+  {
+    "province_key": "konya",
+    "district_key": "derbent",
+    "district_name": "Derbent",
+    "total": 3954,
+    "male": 1910,
+    "female": 2044
+  },
+  {
+    "province_key": "konya",
+    "district_key": "halkapinar",
+    "district_name": "Halkapınar",
+    "total": 3947,
+    "male": 1979,
+    "female": 1968
+  },
+  {
+    "province_key": "konya",
+    "district_key": "yalihuyuk",
+    "district_name": "Yalıhüyük",
+    "total": 1704,
+    "male": 847,
+    "female": 857
+  },
+  {
+    "province_key": "kutahya",
+    "district_key": "merkez",
+    "district_name": "Merkez",
+    "total": 277000,
+    "male": 137222,
+    "female": 139778
+  },
+  {
+    "province_key": "kutahya",
+    "district_key": "tavsanli",
+    "district_name": "Tavşanlı",
+    "total": 100882,
+    "male": 50163,
+    "female": 50719
+  },
+  {
+    "province_key": "kutahya",
+    "district_key": "simav",
+    "district_name": "Simav",
+    "total": 60886,
+    "male": 29537,
+    "female": 31349
+  },
+  {
+    "province_key": "kutahya",
+    "district_key": "gediz",
+    "district_name": "Gediz",
+    "total": 48539,
+    "male": 23505,
+    "female": 25034
+  },
+  {
+    "province_key": "kutahya",
+    "district_key": "emet",
+    "district_name": "Emet",
+    "total": 17352,
+    "male": 8360,
+    "female": 8992
+  },
+  {
+    "province_key": "kutahya",
+    "district_key": "altintas",
+    "district_name": "Altıntaş",
+    "total": 14739,
+    "male": 7419,
+    "female": 7320
+  },
+  {
+    "province_key": "kutahya",
+    "district_key": "domanic",
+    "district_name": "Domaniç",
+    "total": 13900,
+    "male": 6946,
+    "female": 6954
+  },
+  {
+    "province_key": "kutahya",
+    "district_key": "hisarcik",
+    "district_name": "Hisarcık",
+    "total": 10799,
+    "male": 5255,
+    "female": 5544
+  },
+  {
+    "province_key": "kutahya",
+    "district_key": "aslanapa",
+    "district_name": "Aslanapa",
+    "total": 7813,
+    "male": 3961,
+    "female": 3852
+  },
+  {
+    "province_key": "kutahya",
+    "district_key": "saphane",
+    "district_name": "Şaphane",
+    "total": 5540,
+    "male": 2612,
+    "female": 2928
+  },
+  {
+    "province_key": "kutahya",
+    "district_key": "cavdarhisar",
+    "district_name": "Çavdarhisar",
+    "total": 5503,
+    "male": 2675,
+    "female": 2828
+  },
+  {
+    "province_key": "kutahya",
+    "district_key": "pazarlar",
+    "district_name": "Pazarlar",
+    "total": 4713,
+    "male": 2297,
+    "female": 2416
+  },
+  {
+    "province_key": "kutahya",
+    "district_key": "dumlupinar",
+    "district_name": "Dumlupınar",
+    "total": 2812,
+    "male": 1423,
+    "female": 1389
+  },
+  {
+    "province_key": "malatya",
+    "district_key": "yesilyurt",
+    "district_name": "Yeşilyurt",
+    "total": 309890,
+    "male": 153750,
+    "female": 156140
+  },
+  {
+    "province_key": "malatya",
+    "district_key": "battalgazi",
+    "district_name": "Battalgazi",
+    "total": 274563,
+    "male": 134954,
+    "female": 139609
+  },
+  {
+    "province_key": "malatya",
+    "district_key": "dogansehir",
+    "district_name": "Doğanşehir",
+    "total": 36037,
+    "male": 18640,
+    "female": 17397
+  },
+  {
+    "province_key": "malatya",
+    "district_key": "akcadag",
+    "district_name": "Akçadağ",
+    "total": 31479,
+    "male": 18075,
+    "female": 13404
+  },
+  {
+    "province_key": "malatya",
+    "district_key": "darende",
+    "district_name": "Darende",
+    "total": 24806,
+    "male": 12609,
+    "female": 12197
+  },
+  {
+    "province_key": "malatya",
+    "district_key": "hekimhan",
+    "district_name": "Hekimhan",
+    "total": 17116,
+    "male": 8869,
+    "female": 8247
+  },
+  {
+    "province_key": "malatya",
+    "district_key": "yazihan",
+    "district_name": "Yazıhan",
+    "total": 13937,
+    "male": 7295,
+    "female": 6642
+  },
+  {
+    "province_key": "malatya",
+    "district_key": "puturge",
+    "district_name": "Pütürge",
+    "total": 12372,
+    "male": 6265,
+    "female": 6107
+  },
+  {
+    "province_key": "malatya",
+    "district_key": "arapgir",
+    "district_name": "Arapgir",
+    "total": 9917,
+    "male": 5142,
+    "female": 4775
+  },
+  {
+    "province_key": "malatya",
+    "district_key": "kale",
+    "district_name": "Kale",
+    "total": 7462,
+    "male": 3684,
+    "female": 3778
+  },
+  {
+    "province_key": "malatya",
+    "district_key": "kuluncak",
+    "district_name": "Kuluncak",
+    "total": 7414,
+    "male": 3819,
+    "female": 3595
+  },
+  {
+    "province_key": "malatya",
+    "district_key": "arguvan",
+    "district_name": "Arguvan",
+    "total": 6859,
+    "male": 3540,
+    "female": 3319
+  },
+  {
+    "province_key": "malatya",
+    "district_key": "doganyol",
+    "district_name": "Doğanyol",
+    "total": 4002,
+    "male": 2044,
+    "female": 1958
+  },
+  {
+    "province_key": "manisa",
+    "district_key": "yunusemre",
+    "district_name": "Yunusemre",
+    "total": 270355,
+    "male": 134487,
+    "female": 135868
+  },
+  {
+    "province_key": "manisa",
+    "district_key": "akhisar",
+    "district_name": "Akhisar",
+    "total": 181472,
+    "male": 91022,
+    "female": 90450
+  },
+  {
+    "province_key": "manisa",
+    "district_key": "turgutlu",
+    "district_name": "Turgutlu",
+    "total": 179326,
+    "male": 90101,
+    "female": 89225
+  },
+  {
+    "province_key": "manisa",
+    "district_key": "sehzadeler",
+    "district_name": "Şehzadeler",
+    "total": 168582,
+    "male": 87494,
+    "female": 81088
+  },
+  {
+    "province_key": "manisa",
+    "district_key": "salihli",
+    "district_name": "Salihli",
+    "total": 165007,
+    "male": 81653,
+    "female": 83354
+  },
+  {
+    "province_key": "manisa",
+    "district_key": "soma",
+    "district_name": "Soma",
+    "total": 110188,
+    "male": 54972,
+    "female": 55216
+  },
+  {
+    "province_key": "manisa",
+    "district_key": "alasehir",
+    "district_name": "Alaşehir",
+    "total": 104565,
+    "male": 52909,
+    "female": 51656
+  },
+  {
+    "province_key": "manisa",
+    "district_key": "saruhanli",
+    "district_name": "Saruhanlı",
+    "total": 58475,
+    "male": 29427,
+    "female": 29048
+  },
+  {
+    "province_key": "manisa",
+    "district_key": "kula",
+    "district_name": "Kula",
+    "total": 43015,
+    "male": 21150,
+    "female": 21865
+  },
+  {
+    "province_key": "manisa",
+    "district_key": "kirkagac",
+    "district_name": "Kırkağaç",
+    "total": 37363,
+    "male": 18721,
+    "female": 18642
+  },
+  {
+    "province_key": "manisa",
+    "district_key": "demirci",
+    "district_name": "Demirci",
+    "total": 35629,
+    "male": 17975,
+    "female": 17654
+  },
+  {
+    "province_key": "manisa",
+    "district_key": "sarigol",
+    "district_name": "Sarıgöl",
+    "total": 34786,
+    "male": 17130,
+    "female": 17656
+  },
+  {
+    "province_key": "manisa",
+    "district_key": "gordes",
+    "district_name": "Gördes",
+    "total": 25456,
+    "male": 12487,
+    "female": 12969
+  },
+  {
+    "province_key": "manisa",
+    "district_key": "selendi",
+    "district_name": "Selendi",
+    "total": 18568,
+    "male": 9320,
+    "female": 9248
+  },
+  {
+    "province_key": "manisa",
+    "district_key": "ahmetli",
+    "district_name": "Ahmetli",
+    "total": 17612,
+    "male": 8770,
+    "female": 8842
+  },
+  {
+    "province_key": "manisa",
+    "district_key": "golmarmara",
+    "district_name": "Gölmarmara",
+    "total": 15140,
+    "male": 7564,
+    "female": 7576
+  },
+  {
+    "province_key": "manisa",
+    "district_key": "koprubasi",
+    "district_name": "Köprübaşı",
+    "total": 12217,
+    "male": 6011,
+    "female": 6206
+  },
+  {
+    "province_key": "mardin",
+    "district_key": "kiziltepe",
+    "district_name": "Kızıltepe",
+    "total": 275217,
+    "male": 138776,
+    "female": 136441
+  },
+  {
+    "province_key": "mardin",
+    "district_key": "artuklu",
+    "district_name": "Artuklu",
+    "total": 198718,
+    "male": 99554,
+    "female": 99164
+  },
+  {
+    "province_key": "mardin",
+    "district_key": "midyat",
+    "district_name": "Midyat",
+    "total": 125791,
+    "male": 62906,
+    "female": 62885
+  },
+  {
+    "province_key": "mardin",
+    "district_key": "nusaybin",
+    "district_name": "Nusaybin",
+    "total": 119559,
+    "male": 59516,
+    "female": 60043
+  },
+  {
+    "province_key": "mardin",
+    "district_key": "derik",
+    "district_name": "Derik",
+    "total": 61553,
+    "male": 30916,
+    "female": 30637
+  },
+  {
+    "province_key": "mardin",
+    "district_key": "mazidagi",
+    "district_name": "Mazıdağı",
+    "total": 37381,
+    "male": 19073,
+    "female": 18308
+  },
+  {
+    "province_key": "mardin",
+    "district_key": "dargecit",
+    "district_name": "Dargeçit",
+    "total": 26675,
+    "male": 13271,
+    "female": 13404
+  },
+  {
+    "province_key": "mardin",
+    "district_key": "savur",
+    "district_name": "Savur",
+    "total": 23404,
+    "male": 11719,
+    "female": 11685
+  },
+  {
+    "province_key": "mardin",
+    "district_key": "yesilli",
+    "district_name": "Yeşilli",
+    "total": 21166,
+    "male": 10708,
+    "female": 10458
+  },
+  {
+    "province_key": "mardin",
+    "district_key": "omerli",
+    "district_name": "Ömerli",
+    "total": 14112,
+    "male": 7338,
+    "female": 6774
+  },
+  {
+    "province_key": "mersin",
+    "district_key": "tarsus",
+    "district_name": "Tarsus",
+    "total": 358510,
+    "male": 179795,
+    "female": 178715
+  },
+  {
+    "province_key": "mersin",
+    "district_key": "toroslar",
+    "district_name": "Toroslar",
+    "total": 322971,
+    "male": 161803,
+    "female": 161168
+  },
+  {
+    "province_key": "mersin",
+    "district_key": "yenisehir",
+    "district_name": "Yenişehir",
+    "total": 281358,
+    "male": 134081,
+    "female": 147277
+  },
+  {
+    "province_key": "mersin",
+    "district_key": "akdeniz",
+    "district_name": "Akdeniz",
+    "total": 254292,
+    "male": 130304,
+    "female": 123988
+  },
+  {
+    "province_key": "mersin",
+    "district_key": "mezitli",
+    "district_name": "Mezitli",
+    "total": 233140,
+    "male": 112407,
+    "female": 120733
+  },
+  {
+    "province_key": "mersin",
+    "district_key": "erdemli",
+    "district_name": "Erdemli",
+    "total": 157566,
+    "male": 78768,
+    "female": 78798
+  },
+  {
+    "province_key": "mersin",
+    "district_key": "silifke",
+    "district_name": "Silifke",
+    "total": 139610,
+    "male": 70965,
+    "female": 68645
+  },
+  {
+    "province_key": "mersin",
+    "district_key": "anamur",
+    "district_name": "Anamur",
+    "total": 66952,
+    "male": 33790,
+    "female": 33162
+  },
+  {
+    "province_key": "mersin",
+    "district_key": "mut",
+    "district_name": "Mut",
+    "total": 62758,
+    "male": 31543,
+    "female": 31215
+  },
+  {
+    "province_key": "mersin",
+    "district_key": "gulnar",
+    "district_name": "Gülnar",
+    "total": 32785,
+    "male": 19954,
+    "female": 12831
+  },
+  {
+    "province_key": "mersin",
+    "district_key": "bozyazi",
+    "district_name": "Bozyazı",
+    "total": 26832,
+    "male": 13480,
+    "female": 13352
+  },
+  {
+    "province_key": "mersin",
+    "district_key": "aydincik",
+    "district_name": "Aydıncık",
+    "total": 11271,
+    "male": 5754,
+    "female": 5517
+  },
+  {
+    "province_key": "mersin",
+    "district_key": "camliyayla",
+    "district_name": "Çamlıyayla",
+    "total": 8383,
+    "male": 4448,
+    "female": 3935
+  },
+  {
+    "province_key": "mugla",
+    "district_key": "bodrum",
+    "district_name": "Bodrum",
+    "total": 207196,
+    "male": 106238,
+    "female": 100958
+  },
+  {
+    "province_key": "mugla",
+    "district_key": "fethiye",
+    "district_name": "Fethiye",
+    "total": 187332,
+    "male": 93083,
+    "female": 94249
+  },
+  {
+    "province_key": "mugla",
+    "district_key": "milas",
+    "district_name": "Milas",
+    "total": 152275,
+    "male": 77172,
+    "female": 75103
+  },
+  {
+    "province_key": "mugla",
+    "district_key": "mentese",
+    "district_name": "Menteşe",
+    "total": 126288,
+    "male": 63382,
+    "female": 62906
+  },
+  {
+    "province_key": "mugla",
+    "district_key": "marmaris",
+    "district_name": "Marmaris",
+    "total": 97373,
+    "male": 50728,
+    "female": 46645
+  },
+  {
+    "province_key": "mugla",
+    "district_key": "seydikemer",
+    "district_name": "Seydikemer",
+    "total": 65648,
+    "male": 34401,
+    "female": 31247
+  },
+  {
+    "province_key": "mugla",
+    "district_key": "ortaca",
+    "district_name": "Ortaca",
+    "total": 58704,
+    "male": 29212,
+    "female": 29492
+  },
+  {
+    "province_key": "mugla",
+    "district_key": "dalaman",
+    "district_name": "Dalaman",
+    "total": 53327,
+    "male": 28022,
+    "female": 25305
+  },
+  {
+    "province_key": "mugla",
+    "district_key": "yatagan",
+    "district_name": "Yatağan",
+    "total": 45024,
+    "male": 22724,
+    "female": 22300
+  },
+  {
+    "province_key": "mugla",
+    "district_key": "koycegiz",
+    "district_name": "Köyceğiz",
+    "total": 41810,
+    "male": 21016,
+    "female": 20794
+  },
+  {
+    "province_key": "mugla",
+    "district_key": "ula",
+    "district_name": "Ula",
+    "total": 27649,
+    "male": 14023,
+    "female": 13626
+  },
+  {
+    "province_key": "mugla",
+    "district_key": "datca",
+    "district_name": "Datça",
+    "total": 26067,
+    "male": 13101,
+    "female": 12966
+  },
+  {
+    "province_key": "mugla",
+    "district_key": "kavaklidere",
+    "district_name": "Kavaklıdere",
+    "total": 10854,
+    "male": 5526,
+    "female": 5328
+  },
+  {
+    "province_key": "mus",
+    "district_key": "merkez",
+    "district_name": "Merkez",
+    "total": 203810,
+    "male": 103224,
+    "female": 100586
+  },
+  {
+    "province_key": "mus",
+    "district_key": "bulanik",
+    "district_name": "Bulanık",
+    "total": 68983,
+    "male": 35081,
+    "female": 33902
+  },
+  {
+    "province_key": "mus",
+    "district_key": "malazgirt",
+    "district_name": "Malazgirt",
+    "total": 40595,
+    "male": 20794,
+    "female": 19801
+  },
+  {
+    "province_key": "mus",
+    "district_key": "varto",
+    "district_name": "Varto",
+    "total": 28804,
+    "male": 14378,
+    "female": 14426
+  },
+  {
+    "province_key": "mus",
+    "district_key": "haskoy",
+    "district_name": "Hasköy",
+    "total": 27684,
+    "male": 14320,
+    "female": 13364
+  },
+  {
+    "province_key": "mus",
+    "district_key": "korkut",
+    "district_name": "Korkut",
+    "total": 19251,
+    "male": 9813,
+    "female": 9438
+  },
+  {
+    "province_key": "nevsehir",
+    "district_key": "merkez",
+    "district_name": "Merkez",
+    "total": 163126,
+    "male": 79811,
+    "female": 83315
+  },
+  {
+    "province_key": "nevsehir",
+    "district_key": "urgup",
+    "district_name": "Ürgüp",
+    "total": 39979,
+    "male": 19437,
+    "female": 20542
+  },
+  {
+    "province_key": "nevsehir",
+    "district_key": "avanos",
+    "district_name": "Avanos",
+    "total": 32093,
+    "male": 15968,
+    "female": 16125
+  },
+  {
+    "province_key": "nevsehir",
+    "district_key": "gulsehir",
+    "district_name": "Gülşehir",
+    "total": 21173,
+    "male": 10426,
+    "female": 10747
+  },
+  {
+    "province_key": "nevsehir",
+    "district_key": "derinkuyu",
+    "district_name": "Derinkuyu",
+    "total": 21107,
+    "male": 10705,
+    "female": 10402
+  },
+  {
+    "province_key": "nevsehir",
+    "district_key": "acigol",
+    "district_name": "Acıgöl",
+    "total": 19430,
+    "male": 10004,
+    "female": 9426
+  },
+  {
+    "province_key": "nevsehir",
+    "district_key": "kozakli",
+    "district_name": "Kozaklı",
+    "total": 12678,
+    "male": 6242,
+    "female": 6436
+  },
+  {
+    "province_key": "nevsehir",
+    "district_key": "hacibektas",
+    "district_name": "Hacıbektaş",
+    "total": 10564,
+    "male": 5222,
+    "female": 5342
+  },
+  {
+    "province_key": "nigde",
+    "district_key": "merkez",
+    "district_name": "Merkez",
+    "total": 244326,
+    "male": 121778,
+    "female": 122548
+  },
+  {
+    "province_key": "nigde",
+    "district_key": "bor",
+    "district_name": "Bor",
+    "total": 62594,
+    "male": 31064,
+    "female": 31530
+  },
+  {
+    "province_key": "nigde",
+    "district_key": "ciftlik",
+    "district_name": "Çiftlik",
+    "total": 25157,
+    "male": 13059,
+    "female": 12098
+  },
+  {
+    "province_key": "nigde",
+    "district_key": "ulukisla",
+    "district_name": "Ulukışla",
+    "total": 18780,
+    "male": 9626,
+    "female": 9154
+  },
+  {
+    "province_key": "nigde",
+    "district_key": "altunhisar",
+    "district_name": "Altunhisar",
+    "total": 12004,
+    "male": 6265,
+    "female": 5739
+  },
+  {
+    "province_key": "nigde",
+    "district_key": "camardi",
+    "district_name": "Çamardı",
+    "total": 11631,
+    "male": 5710,
+    "female": 5921
+  },
+  {
+    "province_key": "ordu",
+    "district_key": "altinordu",
+    "district_name": "Altınordu",
+    "total": 239714,
+    "male": 115942,
+    "female": 123772
+  },
+  {
+    "province_key": "ordu",
+    "district_key": "unye",
+    "district_name": "Ünye",
+    "total": 135914,
+    "male": 67536,
+    "female": 68378
+  },
+  {
+    "province_key": "ordu",
+    "district_key": "fatsa",
+    "district_name": "Fatsa",
+    "total": 129844,
+    "male": 64302,
+    "female": 65542
+  },
+  {
+    "province_key": "ordu",
+    "district_key": "persembe",
+    "district_name": "Perşembe",
+    "total": 30053,
+    "male": 15682,
+    "female": 14371
+  },
+  {
+    "province_key": "ordu",
+    "district_key": "kumru",
+    "district_name": "Kumru",
+    "total": 27638,
+    "male": 13916,
+    "female": 13722
+  },
+  {
+    "province_key": "ordu",
+    "district_key": "korgan",
+    "district_name": "Korgan",
+    "total": 26428,
+    "male": 13430,
+    "female": 12998
+  },
+  {
+    "province_key": "ordu",
+    "district_key": "golkoy",
+    "district_name": "Gölköy",
+    "total": 24780,
+    "male": 12634,
+    "female": 12146
+  },
+  {
+    "province_key": "ordu",
+    "district_key": "akkus",
+    "district_name": "Akkuş",
+    "total": 20465,
+    "male": 10769,
+    "female": 9696
+  },
+  {
+    "province_key": "ordu",
+    "district_key": "aybasti",
+    "district_name": "Aybastı",
+    "total": 19784,
+    "male": 9836,
+    "female": 9948
+  },
+  {
+    "province_key": "ordu",
+    "district_key": "ulubey",
+    "district_name": "Ulubey",
+    "total": 18027,
+    "male": 9441,
+    "female": 8586
+  },
+  {
+    "province_key": "ordu",
+    "district_key": "catalpinar",
+    "district_name": "Çatalpınar",
+    "total": 12888,
+    "male": 6537,
+    "female": 6351
+  },
+  {
+    "province_key": "ordu",
+    "district_key": "ikizce",
+    "district_name": "İkizce",
+    "total": 12537,
+    "male": 6523,
+    "female": 6014
+  },
+  {
+    "province_key": "ordu",
+    "district_key": "gurgentepe",
+    "district_name": "Gürgentepe",
+    "total": 12499,
+    "male": 6390,
+    "female": 6109
+  },
+  {
+    "province_key": "ordu",
+    "district_key": "mesudiye",
+    "district_name": "Mesudiye",
+    "total": 11829,
+    "male": 6133,
+    "female": 5696
+  },
+  {
+    "province_key": "ordu",
+    "district_key": "caybasi",
+    "district_name": "Çaybaşı",
+    "total": 11656,
+    "male": 5965,
+    "female": 5691
+  },
+  {
+    "province_key": "ordu",
+    "district_key": "kabatas",
+    "district_name": "Kabataş",
+    "total": 9949,
+    "male": 5008,
+    "female": 4941
+  },
+  {
+    "province_key": "ordu",
+    "district_key": "gulyali",
+    "district_name": "Gülyalı",
+    "total": 8881,
+    "male": 4557,
+    "female": 4324
+  },
+  {
+    "province_key": "ordu",
+    "district_key": "camas",
+    "district_name": "Çamaş",
+    "total": 8407,
+    "male": 4339,
+    "female": 4068
+  },
+  {
+    "province_key": "ordu",
+    "district_key": "kabaduz",
+    "district_name": "Kabadüz",
+    "total": 6794,
+    "male": 3836,
+    "female": 2958
+  },
+  {
+    "province_key": "osmaniye",
+    "district_key": "merkez",
+    "district_name": "Merkez",
+    "total": 284895,
+    "male": 141693,
+    "female": 143202
+  },
+  {
+    "province_key": "osmaniye",
+    "district_key": "kadirli",
+    "district_name": "Kadirli",
+    "total": 127644,
+    "male": 63761,
+    "female": 63883
+  },
+  {
+    "province_key": "osmaniye",
+    "district_key": "duzici",
+    "district_name": "Düziçi",
+    "total": 88274,
+    "male": 44339,
+    "female": 43935
+  },
+  {
+    "province_key": "osmaniye",
+    "district_key": "bahce",
+    "district_name": "Bahçe",
+    "total": 22989,
+    "male": 11567,
+    "female": 11422
+  },
+  {
+    "province_key": "osmaniye",
+    "district_key": "toprakkale",
+    "district_name": "Toprakkale",
+    "total": 22358,
+    "male": 13323,
+    "female": 9035
+  },
+  {
+    "province_key": "osmaniye",
+    "district_key": "sumbas",
+    "district_name": "Sumbas",
+    "total": 13049,
+    "male": 6758,
+    "female": 6291
+  },
+  {
+    "province_key": "osmaniye",
+    "district_key": "hasanbeyli",
+    "district_name": "Hasanbeyli",
+    "total": 4914,
+    "male": 2541,
+    "female": 2373
+  },
+  {
+    "province_key": "rize",
+    "district_key": "merkez",
+    "district_name": "Merkez",
+    "total": 153597,
+    "male": 74544,
+    "female": 79053
+  },
+  {
+    "province_key": "rize",
+    "district_key": "ardesen",
+    "district_name": "Ardeşen",
+    "total": 43519,
+    "male": 21653,
+    "female": 21866
+  },
+  {
+    "province_key": "rize",
+    "district_key": "cayeli",
+    "district_name": "Çayeli",
+    "total": 42032,
+    "male": 21120,
+    "female": 20912
+  },
+  {
+    "province_key": "rize",
+    "district_key": "pazar",
+    "district_name": "Pazar",
+    "total": 32144,
+    "male": 16049,
+    "female": 16095
+  },
+  {
+    "province_key": "rize",
+    "district_key": "findikli",
+    "district_name": "Fındıklı",
+    "total": 16388,
+    "male": 8242,
+    "female": 8146
+  },
+  {
+    "province_key": "rize",
+    "district_key": "guneysu",
+    "district_name": "Güneysu",
+    "total": 15013,
+    "male": 7505,
+    "female": 7508
+  },
+  {
+    "province_key": "rize",
+    "district_key": "kalkandere",
+    "district_name": "Kalkandere",
+    "total": 13350,
+    "male": 8080,
+    "female": 5270
+  },
+  {
+    "province_key": "rize",
+    "district_key": "iyidere",
+    "district_name": "İyidere",
+    "total": 8495,
+    "male": 4457,
+    "female": 4038
+  },
+  {
+    "province_key": "rize",
+    "district_key": "camlihemsin",
+    "district_name": "Çamlıhemşin",
+    "total": 7051,
+    "male": 3642,
+    "female": 3409
+  },
+  {
+    "province_key": "rize",
+    "district_key": "derepazari",
+    "district_name": "Derepazarı",
+    "total": 6772,
+    "male": 3598,
+    "female": 3174
+  },
+  {
+    "province_key": "rize",
+    "district_key": "ikizdere",
+    "district_name": "İkizdere",
+    "total": 6287,
+    "male": 3465,
+    "female": 2822
+  },
+  {
+    "province_key": "rize",
+    "district_key": "hemsin",
+    "district_name": "Hemşin",
+    "total": 2299,
+    "male": 1194,
+    "female": 1105
+  },
+  {
+    "province_key": "sakarya",
+    "district_key": "adapazari",
+    "district_name": "Adapazarı",
+    "total": 284006,
+    "male": 141202,
+    "female": 142804
+  },
+  {
+    "province_key": "sakarya",
+    "district_key": "serdivan",
+    "district_name": "Serdivan",
+    "total": 168855,
+    "male": 82336,
+    "female": 86519
+  },
+  {
+    "province_key": "sakarya",
+    "district_key": "akyazi",
+    "district_name": "Akyazı",
+    "total": 99561,
+    "male": 49724,
+    "female": 49837
+  },
+  {
+    "province_key": "sakarya",
+    "district_key": "hendek",
+    "district_name": "Hendek",
+    "total": 93990,
+    "male": 46080,
+    "female": 47910
+  },
+  {
+    "province_key": "sakarya",
+    "district_key": "erenler",
+    "district_name": "Erenler",
+    "total": 92549,
+    "male": 46145,
+    "female": 46404
+  },
+  {
+    "province_key": "sakarya",
+    "district_key": "karasu",
+    "district_name": "Karasu",
+    "total": 75887,
+    "male": 37937,
+    "female": 37950
+  },
+  {
+    "province_key": "sakarya",
+    "district_key": "arifiye",
+    "district_name": "Arifiye",
+    "total": 55589,
+    "male": 29322,
+    "female": 26267
+  },
+  {
+    "province_key": "sakarya",
+    "district_key": "geyve",
+    "district_name": "Geyve",
+    "total": 51708,
+    "male": 26132,
+    "female": 25576
+  },
+  {
+    "province_key": "sakarya",
+    "district_key": "sapanca",
+    "district_name": "Sapanca",
+    "total": 47505,
+    "male": 23101,
+    "female": 24404
+  },
+  {
+    "province_key": "sakarya",
+    "district_key": "ferizli",
+    "district_name": "Ferizli",
+    "total": 36015,
+    "male": 21688,
+    "female": 14327
+  },
+  {
+    "province_key": "sakarya",
+    "district_key": "pamukova",
+    "district_name": "Pamukova",
+    "total": 31536,
+    "male": 15750,
+    "female": 15786
+  },
+  {
+    "province_key": "sakarya",
+    "district_key": "kaynarca",
+    "district_name": "Kaynarca",
+    "total": 25440,
+    "male": 13117,
+    "female": 12323
+  },
+  {
+    "province_key": "sakarya",
+    "district_key": "kocaali",
+    "district_name": "Kocaali",
+    "total": 24966,
+    "male": 12683,
+    "female": 12283
+  },
+  {
+    "province_key": "sakarya",
+    "district_key": "sogutlu",
+    "district_name": "Söğütlü",
+    "total": 15288,
+    "male": 7806,
+    "female": 7482
+  },
+  {
+    "province_key": "sakarya",
+    "district_key": "karapurcek",
+    "district_name": "Karapürçek",
+    "total": 13734,
+    "male": 6971,
+    "female": 6763
+  },
+  {
+    "province_key": "sakarya",
+    "district_key": "tarakli",
+    "district_name": "Taraklı",
+    "total": 7064,
+    "male": 3592,
+    "female": 3472
+  },
+  {
+    "province_key": "samsun",
+    "district_key": "ilkadim",
+    "district_name": "İlkadım",
+    "total": 330290,
+    "male": 161602,
+    "female": 168688
+  },
+  {
+    "province_key": "samsun",
+    "district_key": "atakum",
+    "district_name": "Atakum",
+    "total": 261809,
+    "male": 125727,
+    "female": 136082
+  },
+  {
+    "province_key": "samsun",
+    "district_key": "bafra",
+    "district_name": "Bafra",
+    "total": 143387,
+    "male": 71603,
+    "female": 71784
+  },
+  {
+    "province_key": "samsun",
+    "district_key": "carsamba",
+    "district_name": "Çarşamba",
+    "total": 143206,
+    "male": 71510,
+    "female": 71696
+  },
+  {
+    "province_key": "samsun",
+    "district_key": "canik",
+    "district_name": "Canik",
+    "total": 100247,
+    "male": 49950,
+    "female": 50297
+  },
+  {
+    "province_key": "samsun",
+    "district_key": "vezirkopru",
+    "district_name": "Vezirköprü",
+    "total": 87575,
+    "male": 43802,
+    "female": 43773
+  },
+  {
+    "province_key": "samsun",
+    "district_key": "terme",
+    "district_name": "Terme",
+    "total": 71348,
+    "male": 35559,
+    "female": 35789
+  },
+  {
+    "province_key": "samsun",
+    "district_key": "tekkekoy",
+    "district_name": "Tekkeköy",
+    "total": 59356,
+    "male": 29944,
+    "female": 29412
+  },
+  {
+    "province_key": "samsun",
+    "district_key": "havza",
+    "district_name": "Havza",
+    "total": 38103,
+    "male": 18837,
+    "female": 19266
+  },
+  {
+    "province_key": "samsun",
+    "district_key": "19mayis",
+    "district_name": "19 Mayıs",
+    "total": 28658,
+    "male": 14618,
+    "female": 14040
+  },
+  {
+    "province_key": "samsun",
+    "district_key": "kavak",
+    "district_name": "Kavak",
+    "total": 25370,
+    "male": 13705,
+    "female": 11665
+  },
+  {
+    "province_key": "samsun",
+    "district_key": "alacam",
+    "district_name": "Alaçam",
+    "total": 24560,
+    "male": 12276,
+    "female": 12284
+  },
+  {
+    "province_key": "samsun",
+    "district_key": "salipazari",
+    "district_name": "Salıpazarı",
+    "total": 19406,
+    "male": 10114,
+    "female": 9292
+  },
+  {
+    "province_key": "samsun",
+    "district_key": "ayvacik",
+    "district_name": "Ayvacık",
+    "total": 18557,
+    "male": 9818,
+    "female": 8739
+  },
+  {
+    "province_key": "samsun",
+    "district_key": "ladik",
+    "district_name": "Ladik",
+    "total": 15942,
+    "male": 7871,
+    "female": 8071
+  },
+  {
+    "province_key": "samsun",
+    "district_key": "asarcik",
+    "district_name": "Asarcık",
+    "total": 15673,
+    "male": 7917,
+    "female": 7756
+  },
+  {
+    "province_key": "samsun",
+    "district_key": "yakakent",
+    "district_name": "Yakakent",
+    "total": 8916,
+    "male": 4430,
+    "female": 4486
+  },
+  {
+    "province_key": "sanliurfa",
+    "district_key": "eyyubiye",
+    "district_name": "Eyyübiye",
+    "total": 414516,
+    "male": 209283,
+    "female": 205233
+  },
+  {
+    "province_key": "sanliurfa",
+    "district_key": "haliliye",
+    "district_name": "Haliliye",
+    "total": 395975,
+    "male": 198002,
+    "female": 197973
+  },
+  {
+    "province_key": "sanliurfa",
+    "district_key": "karakopru",
+    "district_name": "Karaköprü",
+    "total": 312031,
+    "male": 157383,
+    "female": 154648
+  },
+  {
+    "province_key": "sanliurfa",
+    "district_key": "siverek",
+    "district_name": "Siverek",
+    "total": 277399,
+    "male": 141330,
+    "female": 136069
+  },
+  {
+    "province_key": "sanliurfa",
+    "district_key": "viransehir",
+    "district_name": "Viranşehir",
+    "total": 215727,
+    "male": 107249,
+    "female": 108478
+  },
+  {
+    "province_key": "sanliurfa",
+    "district_key": "akcakale",
+    "district_name": "Akçakale",
+    "total": 131351,
+    "male": 67248,
+    "female": 64103
+  },
+  {
+    "province_key": "sanliurfa",
+    "district_key": "harran",
+    "district_name": "Harran",
+    "total": 101710,
+    "male": 51284,
+    "female": 50426
+  },
+  {
+    "province_key": "sanliurfa",
+    "district_key": "suruc",
+    "district_name": "Suruç",
+    "total": 98022,
+    "male": 50265,
+    "female": 47757
+  },
+  {
+    "province_key": "sanliurfa",
+    "district_key": "ceylanpinar",
+    "district_name": "Ceylanpınar",
+    "total": 93105,
+    "male": 47141,
+    "female": 45964
+  },
+  {
+    "province_key": "sanliurfa",
+    "district_key": "birecik",
+    "district_name": "Birecik",
+    "total": 91837,
+    "male": 46118,
+    "female": 45719
+  },
+  {
+    "province_key": "sanliurfa",
+    "district_key": "bozova",
+    "district_name": "Bozova",
+    "total": 50534,
+    "male": 25594,
+    "female": 24940
+  },
+  {
+    "province_key": "sanliurfa",
+    "district_key": "hilvan",
+    "district_name": "Hilvan",
+    "total": 41969,
+    "male": 21524,
+    "female": 20445
+  },
+  {
+    "province_key": "sanliurfa",
+    "district_key": "halfeti",
+    "district_name": "Halfeti",
+    "total": 41624,
+    "male": 20362,
+    "female": 21262
+  },
+  {
+    "province_key": "siirt",
+    "district_key": "merkez",
+    "district_name": "Merkez",
+    "total": 180837,
+    "male": 91061,
+    "female": 89776
+  },
+  {
+    "province_key": "siirt",
+    "district_key": "kurtalan",
+    "district_name": "Kurtalan",
+    "total": 60674,
+    "male": 31081,
+    "female": 29593
+  },
+  {
+    "province_key": "siirt",
+    "district_key": "pervari",
+    "district_name": "Pervari",
+    "total": 26437,
+    "male": 13460,
+    "female": 12977
+  },
+  {
+    "province_key": "siirt",
+    "district_key": "baykan",
+    "district_name": "Baykan",
+    "total": 23219,
+    "male": 12007,
+    "female": 11212
+  },
+  {
+    "province_key": "siirt",
+    "district_key": "sirvan",
+    "district_name": "Şirvan",
+    "total": 18773,
+    "male": 9759,
+    "female": 9014
+  },
+  {
+    "province_key": "siirt",
+    "district_key": "eruh",
+    "district_name": "Eruh",
+    "total": 18339,
+    "male": 9500,
+    "female": 8839
+  },
+  {
+    "province_key": "siirt",
+    "district_key": "tillo",
+    "district_name": "Tillo",
+    "total": 4090,
+    "male": 2180,
+    "female": 1910
+  },
+  {
+    "province_key": "sinop",
+    "district_key": "merkez",
+    "district_name": "Merkez",
+    "total": 70311,
+    "male": 34402,
+    "female": 35909
+  },
+  {
+    "province_key": "sinop",
+    "district_key": "boyabat",
+    "district_name": "Boyabat",
+    "total": 44901,
+    "male": 22226,
+    "female": 22675
+  },
+  {
+    "province_key": "sinop",
+    "district_key": "gerze",
+    "district_name": "Gerze",
+    "total": 30701,
+    "male": 15201,
+    "female": 15500
+  },
+  {
+    "province_key": "sinop",
+    "district_key": "ayancik",
+    "district_name": "Ayancık",
+    "total": 23818,
+    "male": 11968,
+    "female": 11850
+  },
+  {
+    "province_key": "sinop",
+    "district_key": "duragan",
+    "district_name": "Durağan",
+    "total": 16788,
+    "male": 8517,
+    "female": 8271
+  },
+  {
+    "province_key": "sinop",
+    "district_key": "turkeli",
+    "district_name": "Türkeli",
+    "total": 16298,
+    "male": 8095,
+    "female": 8203
+  },
+  {
+    "province_key": "sinop",
+    "district_key": "erfelek",
+    "district_name": "Erfelek",
+    "total": 12565,
+    "male": 6378,
+    "female": 6187
+  },
+  {
+    "province_key": "sinop",
+    "district_key": "sarayduzu",
+    "district_name": "Saraydüzü",
+    "total": 5656,
+    "male": 2912,
+    "female": 2744
+  },
+  {
+    "province_key": "sinop",
+    "district_key": "dikmen",
+    "district_name": "Dikmen",
+    "total": 4810,
+    "male": 2527,
+    "female": 2283
+  },
+  {
+    "province_key": "sirnak",
+    "district_key": "cizre",
+    "district_name": "Cizre",
+    "total": 166290,
+    "male": 84116,
+    "female": 82174
+  },
+  {
+    "province_key": "sirnak",
+    "district_key": "silopi",
+    "district_name": "Silopi",
+    "total": 152610,
+    "male": 77894,
+    "female": 74716
+  },
+  {
+    "province_key": "sirnak",
+    "district_key": "merkez",
+    "district_name": "Merkez",
+    "total": 105697,
+    "male": 56275,
+    "female": 49422
+  },
+  {
+    "province_key": "sirnak",
+    "district_key": "idil",
+    "district_name": "İdil",
+    "total": 76548,
+    "male": 38533,
+    "female": 38015
+  },
+  {
+    "province_key": "sirnak",
+    "district_key": "uludere",
+    "district_name": "Uludere",
+    "total": 45988,
+    "male": 25839,
+    "female": 20149
+  },
+  {
+    "province_key": "sirnak",
+    "district_key": "beytussebap",
+    "district_name": "Beytüşşebap",
+    "total": 13971,
+    "male": 7735,
+    "female": 6236
+  },
+  {
+    "province_key": "sirnak",
+    "district_key": "guclukonak",
+    "district_name": "Güçlükonak",
+    "total": 12562,
+    "male": 6594,
+    "female": 5968
+  },
+  {
+    "province_key": "sivas",
+    "district_key": "merkez",
+    "district_name": "Merkez",
+    "total": 393912,
+    "male": 194259,
+    "female": 199653
+  },
+  {
+    "province_key": "sivas",
+    "district_key": "sarkisla",
+    "district_name": "Şarkışla",
+    "total": 37282,
+    "male": 18537,
+    "female": 18745
+  },
+  {
+    "province_key": "sivas",
+    "district_key": "yildizeli",
+    "district_name": "Yıldızeli",
+    "total": 26567,
+    "male": 13760,
+    "female": 12807
+  },
+  {
+    "province_key": "sivas",
+    "district_key": "susehri",
+    "district_name": "Suşehri",
+    "total": 25056,
+    "male": 12243,
+    "female": 12813
+  },
+  {
+    "province_key": "sivas",
+    "district_key": "gemerek",
+    "district_name": "Gemerek",
+    "total": 21342,
+    "male": 10696,
+    "female": 10646
+  },
+  {
+    "province_key": "sivas",
+    "district_key": "zara",
+    "district_name": "Zara",
+    "total": 21340,
+    "male": 10974,
+    "female": 10366
+  },
+  {
+    "province_key": "sivas",
+    "district_key": "kangal",
+    "district_name": "Kangal",
+    "total": 19406,
+    "male": 10280,
+    "female": 9126
+  },
+  {
+    "province_key": "sivas",
+    "district_key": "gurun",
+    "district_name": "Gürün",
+    "total": 17062,
+    "male": 8681,
+    "female": 8381
+  },
+  {
+    "province_key": "sivas",
+    "district_key": "divrigi",
+    "district_name": "Divriği",
+    "total": 15657,
+    "male": 8189,
+    "female": 7468
+  },
+  {
+    "province_key": "sivas",
+    "district_key": "koyulhisar",
+    "district_name": "Koyulhisar",
+    "total": 11782,
+    "male": 5955,
+    "female": 5827
+  },
+  {
+    "province_key": "sivas",
+    "district_key": "hafik",
+    "district_name": "Hafik",
+    "total": 8950,
+    "male": 4402,
+    "female": 4548
+  },
+  {
+    "province_key": "sivas",
+    "district_key": "altinyayla",
+    "district_name": "Altınyayla",
+    "total": 8245,
+    "male": 4274,
+    "female": 3971
+  },
+  {
+    "province_key": "sivas",
+    "district_key": "ulas",
+    "district_name": "Ulaş",
+    "total": 7603,
+    "male": 4087,
+    "female": 3516
+  },
+  {
+    "province_key": "sivas",
+    "district_key": "imranli",
+    "district_name": "İmranlı",
+    "total": 6788,
+    "male": 3612,
+    "female": 3176
+  },
+  {
+    "province_key": "sivas",
+    "district_key": "akincilar",
+    "district_name": "Akıncılar",
+    "total": 4641,
+    "male": 2371,
+    "female": 2270
+  },
+  {
+    "province_key": "sivas",
+    "district_key": "golova",
+    "district_name": "Gölova",
+    "total": 2998,
+    "male": 1564,
+    "female": 1434
+  },
+  {
+    "province_key": "sivas",
+    "district_key": "dogansar",
+    "district_name": "Doğanşar",
+    "total": 2770,
+    "male": 1384,
+    "female": 1386
+  },
+  {
+    "province_key": "tekirdag",
+    "district_key": "corlu",
+    "district_name": "Çorlu",
+    "total": 306939,
+    "male": 156533,
+    "female": 150406
+  },
+  {
+    "province_key": "tekirdag",
+    "district_key": "suleymanpasa",
+    "district_name": "Süleymanpaşa",
+    "total": 226582,
+    "male": 113785,
+    "female": 112797
+  },
+  {
+    "province_key": "tekirdag",
+    "district_key": "cerkezkoy",
+    "district_name": "Çerkezköy",
+    "total": 223975,
+    "male": 114961,
+    "female": 109014
+  },
+  {
+    "province_key": "tekirdag",
+    "district_key": "kapakli",
+    "district_name": "Kapaklı",
+    "total": 152509,
+    "male": 78345,
+    "female": 74164
+  },
+  {
+    "province_key": "tekirdag",
+    "district_key": "ergene",
+    "district_name": "Ergene",
+    "total": 68648,
+    "male": 35692,
+    "female": 32956
+  },
+  {
+    "province_key": "tekirdag",
+    "district_key": "saray",
+    "district_name": "Saray",
+    "total": 51468,
+    "male": 26032,
+    "female": 25436
+  },
+  {
+    "province_key": "tekirdag",
+    "district_key": "malkara",
+    "district_name": "Malkara",
+    "total": 50123,
+    "male": 25486,
+    "female": 24637
+  },
+  {
+    "province_key": "tekirdag",
+    "district_key": "sarkoy",
+    "district_name": "Şarköy",
+    "total": 34458,
+    "male": 17137,
+    "female": 17321
+  },
+  {
+    "province_key": "tekirdag",
+    "district_key": "marmaraereglisi",
+    "district_name": "Marmaraereğlisi",
+    "total": 33623,
+    "male": 17200,
+    "female": 16423
+  },
+  {
+    "province_key": "tekirdag",
+    "district_key": "muratli",
+    "district_name": "Muratlı",
+    "total": 30410,
+    "male": 15394,
+    "female": 15016
+  },
+  {
+    "province_key": "tekirdag",
+    "district_key": "hayrabolu",
+    "district_name": "Hayrabolu",
+    "total": 29706,
+    "male": 15241,
+    "female": 14465
+  },
+  {
+    "province_key": "tokat",
+    "district_key": "merkez",
+    "district_name": "Merkez",
+    "total": 201969,
+    "male": 99841,
+    "female": 102128
+  },
+  {
+    "province_key": "tokat",
+    "district_key": "erbaa",
+    "district_name": "Erbaa",
+    "total": 103409,
+    "male": 51420,
+    "female": 51989
+  },
+  {
+    "province_key": "tokat",
+    "district_key": "turhal",
+    "district_name": "Turhal",
+    "total": 77707,
+    "male": 37992,
+    "female": 39715
+  },
+  {
+    "province_key": "tokat",
+    "district_key": "niksar",
+    "district_name": "Niksar",
+    "total": 63594,
+    "male": 31646,
+    "female": 31948
+  },
+  {
+    "province_key": "tokat",
+    "district_key": "zile",
+    "district_name": "Zile",
+    "total": 52729,
+    "male": 26408,
+    "female": 26321
+  },
+  {
+    "province_key": "tokat",
+    "district_key": "resadiye",
+    "district_name": "Reşadiye",
+    "total": 43108,
+    "male": 22121,
+    "female": 20987
+  },
+  {
+    "province_key": "tokat",
+    "district_key": "almus",
+    "district_name": "Almus",
+    "total": 28135,
+    "male": 14602,
+    "female": 13533
+  },
+  {
+    "province_key": "tokat",
+    "district_key": "pazar",
+    "district_name": "Pazar",
+    "total": 12875,
+    "male": 6439,
+    "female": 6436
+  },
+  {
+    "province_key": "tokat",
+    "district_key": "basciftlik",
+    "district_name": "Başçiftlik",
+    "total": 8445,
+    "male": 4357,
+    "female": 4088
+  },
+  {
+    "province_key": "tokat",
+    "district_key": "yesilyurt",
+    "district_name": "Yeşilyurt",
+    "total": 8045,
+    "male": 4053,
+    "female": 3992
+  },
+  {
+    "province_key": "tokat",
+    "district_key": "artova",
+    "district_name": "Artova",
+    "total": 7589,
+    "male": 3781,
+    "female": 3808
+  },
+  {
+    "province_key": "tokat",
+    "district_key": "sulusaray",
+    "district_name": "Sulusaray",
+    "total": 6536,
+    "male": 3315,
+    "female": 3221
+  },
+  {
+    "province_key": "trabzon",
+    "district_key": "ortahisar",
+    "district_name": "Ortahisar",
+    "total": 335116,
+    "male": 163366,
+    "female": 171750
+  },
+  {
+    "province_key": "trabzon",
+    "district_key": "akcaabat",
+    "district_name": "Akçaabat",
+    "total": 131162,
+    "male": 64988,
+    "female": 66174
+  },
+  {
+    "province_key": "trabzon",
+    "district_key": "yomra",
+    "district_name": "Yomra",
+    "total": 51660,
+    "male": 25697,
+    "female": 25963
+  },
+  {
+    "province_key": "trabzon",
+    "district_key": "arakli",
+    "district_name": "Araklı",
+    "total": 49230,
+    "male": 24891,
+    "female": 24339
+  },
+  {
+    "province_key": "trabzon",
+    "district_key": "of",
+    "district_name": "Of",
+    "total": 43591,
+    "male": 21762,
+    "female": 21829
+  },
+  {
+    "province_key": "trabzon",
+    "district_key": "arsin",
+    "district_name": "Arsin",
+    "total": 31493,
+    "male": 15991,
+    "female": 15502
+  },
+  {
+    "province_key": "trabzon",
+    "district_key": "vakfikebir",
+    "district_name": "Vakfıkebir",
+    "total": 27278,
+    "male": 13387,
+    "female": 13891
+  },
+  {
+    "province_key": "trabzon",
+    "district_key": "surmene",
+    "district_name": "Sürmene",
+    "total": 25281,
+    "male": 12709,
+    "female": 12572
+  },
+  {
+    "province_key": "trabzon",
+    "district_key": "macka",
+    "district_name": "Maçka",
+    "total": 24931,
+    "male": 12777,
+    "female": 12154
+  },
+  {
+    "province_key": "trabzon",
+    "district_key": "besikduzu",
+    "district_name": "Beşikdüzü",
+    "total": 23246,
+    "male": 12062,
+    "female": 11184
+  },
+  {
+    "province_key": "trabzon",
+    "district_key": "carsibasi",
+    "district_name": "Çarşıbaşı",
+    "total": 15004,
+    "male": 7718,
+    "female": 7286
+  },
+  {
+    "province_key": "trabzon",
+    "district_key": "tonya",
+    "district_name": "Tonya",
+    "total": 13332,
+    "male": 6544,
+    "female": 6788
+  },
+  {
+    "province_key": "trabzon",
+    "district_key": "duzkoy",
+    "district_name": "Düzköy",
+    "total": 13105,
+    "male": 6539,
+    "female": 6566
+  },
+  {
+    "province_key": "trabzon",
+    "district_key": "caykara",
+    "district_name": "Çaykara",
+    "total": 12921,
+    "male": 6500,
+    "female": 6421
+  },
+  {
+    "province_key": "trabzon",
+    "district_key": "salpazari",
+    "district_name": "Şalpazarı",
+    "total": 10575,
+    "male": 5295,
+    "female": 5280
+  },
+  {
+    "province_key": "trabzon",
+    "district_key": "hayrat",
+    "district_name": "Hayrat",
+    "total": 7410,
+    "male": 3898,
+    "female": 3512
+  },
+  {
+    "province_key": "trabzon",
+    "district_key": "koprubasi",
+    "district_name": "Köprübaşı",
+    "total": 4271,
+    "male": 2247,
+    "female": 2024
+  },
+  {
+    "province_key": "trabzon",
+    "district_key": "dernekpazari",
+    "district_name": "Dernekpazarı",
+    "total": 3717,
+    "male": 1871,
+    "female": 1846
+  },
+  {
+    "province_key": "tunceli",
+    "district_key": "merkez",
+    "district_name": "Merkez",
+    "total": 41045,
+    "male": 20553,
+    "female": 20492
+  },
+  {
+    "province_key": "tunceli",
+    "district_key": "pertek",
+    "district_name": "Pertek",
+    "total": 10569,
+    "male": 5526,
+    "female": 5043
+  },
+  {
+    "province_key": "tunceli",
+    "district_key": "cemisgezek",
+    "district_name": "Çemişgezek",
+    "total": 7505,
+    "male": 3892,
+    "female": 3613
+  },
+  {
+    "province_key": "tunceli",
+    "district_key": "mazgirt",
+    "district_name": "Mazgirt",
+    "total": 7257,
+    "male": 3930,
+    "female": 3327
+  },
+  {
+    "province_key": "tunceli",
+    "district_key": "ovacik",
+    "district_name": "Ovacık",
+    "total": 6700,
+    "male": 3700,
+    "female": 3000
+  },
+  {
+    "province_key": "tunceli",
+    "district_key": "hozat",
+    "district_name": "Hozat",
+    "total": 5332,
+    "male": 2960,
+    "female": 2372
+  },
+  {
+    "province_key": "tunceli",
+    "district_key": "pulumur",
+    "district_name": "Pülümür",
+    "total": 3580,
+    "male": 2084,
+    "female": 1496
+  },
+  {
+    "province_key": "tunceli",
+    "district_key": "nazimiye",
+    "district_name": "Nazımiye",
+    "total": 3095,
+    "male": 1775,
+    "female": 1320
+  },
+  {
+    "province_key": "usak",
+    "district_key": "merkez",
+    "district_name": "Merkez",
+    "total": 265371,
+    "male": 131021,
+    "female": 134350
+  },
+  {
+    "province_key": "usak",
+    "district_key": "banaz",
+    "district_name": "Banaz",
+    "total": 34624,
+    "male": 17246,
+    "female": 17378
+  },
+  {
+    "province_key": "usak",
+    "district_key": "esme",
+    "district_name": "Eşme",
+    "total": 34444,
+    "male": 17202,
+    "female": 17242
+  },
+  {
+    "province_key": "usak",
+    "district_key": "sivasli",
+    "district_name": "Sivaslı",
+    "total": 19193,
+    "male": 9636,
+    "female": 9557
+  },
+  {
+    "province_key": "usak",
+    "district_key": "ulubey",
+    "district_name": "Ulubey",
+    "total": 11365,
+    "male": 5665,
+    "female": 5700
+  },
+  {
+    "province_key": "usak",
+    "district_key": "karahalli",
+    "district_name": "Karahallı",
+    "total": 9408,
+    "male": 4717,
+    "female": 4691
+  },
+  {
+    "province_key": "van",
+    "district_key": "ipekyolu",
+    "district_name": "İpekyolu",
+    "total": 362816,
+    "male": 179994,
+    "female": 182822
+  },
+  {
+    "province_key": "van",
+    "district_key": "ercis",
+    "district_name": "Erciş",
+    "total": 169040,
+    "male": 87053,
+    "female": 81987
+  },
+  {
+    "province_key": "van",
+    "district_key": "tusba",
+    "district_name": "Tuşba",
+    "total": 167758,
+    "male": 86255,
+    "female": 81503
+  },
+  {
+    "province_key": "van",
+    "district_key": "edremit",
+    "district_name": "Edremit",
+    "total": 132309,
+    "male": 66041,
+    "female": 66268
+  },
+  {
+    "province_key": "van",
+    "district_key": "ozalp",
+    "district_name": "Özalp",
+    "total": 51357,
+    "male": 26847,
+    "female": 24510
+  },
+  {
+    "province_key": "van",
+    "district_key": "caldiran",
+    "district_name": "Çaldıran",
+    "total": 50170,
+    "male": 26234,
+    "female": 23936
+  },
+  {
+    "province_key": "van",
+    "district_key": "muradiye",
+    "district_name": "Muradiye",
+    "total": 41402,
+    "male": 21389,
+    "female": 20013
+  },
+  {
+    "province_key": "van",
+    "district_key": "baskale",
+    "district_name": "Başkale",
+    "total": 37568,
+    "male": 20532,
+    "female": 17036
+  },
+  {
+    "province_key": "van",
+    "district_key": "gurpinar",
+    "district_name": "Gürpınar",
+    "total": 28505,
+    "male": 15194,
+    "female": 13311
+  },
+  {
+    "province_key": "van",
+    "district_key": "gevas",
+    "district_name": "Gevaş",
+    "total": 26253,
+    "male": 13305,
+    "female": 12948
+  },
+  {
+    "province_key": "van",
+    "district_key": "saray",
+    "district_name": "Saray",
+    "total": 17036,
+    "male": 9127,
+    "female": 7909
+  },
+  {
+    "province_key": "van",
+    "district_key": "catak",
+    "district_name": "Çatak",
+    "total": 16361,
+    "male": 8812,
+    "female": 7549
+  },
+  {
+    "province_key": "van",
+    "district_key": "bahcesaray",
+    "district_name": "Bahçesaray",
+    "total": 11438,
+    "male": 5761,
+    "female": 5677
+  },
+  {
+    "province_key": "yalova",
+    "district_key": "merkez",
+    "district_name": "Merkez",
+    "total": 157901,
+    "male": 77043,
+    "female": 80858
+  },
+  {
+    "province_key": "yalova",
+    "district_key": "ciftlikkoy",
+    "district_name": "Çiftlikköy",
+    "total": 58589,
+    "male": 29398,
+    "female": 29191
+  },
+  {
+    "province_key": "yalova",
+    "district_key": "cinarcik",
+    "district_name": "Çınarcık",
+    "total": 40174,
+    "male": 19671,
+    "female": 20503
+  },
+  {
+    "province_key": "yalova",
+    "district_key": "altinova",
+    "district_name": "Altınova",
+    "total": 35490,
+    "male": 19090,
+    "female": 16400
+  },
+  {
+    "province_key": "yalova",
+    "district_key": "armutlu",
+    "district_name": "Armutlu",
+    "total": 11984,
+    "male": 6053,
+    "female": 5931
+  },
+  {
+    "province_key": "yalova",
+    "district_key": "termal",
+    "district_name": "Termal",
+    "total": 7497,
+    "male": 4338,
+    "female": 3159
+  },
+  {
+    "province_key": "yozgat",
+    "district_key": "merkez",
+    "district_name": "Merkez",
+    "total": 109042,
+    "male": 55925,
+    "female": 53117
+  },
+  {
+    "province_key": "yozgat",
+    "district_key": "sorgun",
+    "district_name": "Sorgun",
+    "total": 80068,
+    "male": 40028,
+    "female": 40040
+  },
+  {
+    "province_key": "yozgat",
+    "district_key": "akdagmadeni",
+    "district_name": "Akdağmadeni",
+    "total": 39642,
+    "male": 20153,
+    "female": 19489
+  },
+  {
+    "province_key": "yozgat",
+    "district_key": "bogazliyan",
+    "district_name": "Boğazlıyan",
+    "total": 35316,
+    "male": 18298,
+    "female": 17018
+  },
+  {
+    "province_key": "yozgat",
+    "district_key": "yerkoy",
+    "district_name": "Yerköy",
+    "total": 33000,
+    "male": 16130,
+    "female": 16870
+  },
+  {
+    "province_key": "yozgat",
+    "district_key": "sarikaya",
+    "district_name": "Sarıkaya",
+    "total": 30785,
+    "male": 15373,
+    "female": 15412
+  },
+  {
+    "province_key": "yozgat",
+    "district_key": "cekerek",
+    "district_name": "Çekerek",
+    "total": 18426,
+    "male": 8964,
+    "female": 9462
+  },
+  {
+    "province_key": "yozgat",
+    "district_key": "sefaatli",
+    "district_name": "Şefaatli",
+    "total": 14008,
+    "male": 7009,
+    "female": 6999
+  },
+  {
+    "province_key": "yozgat",
+    "district_key": "saraykent",
+    "district_name": "Saraykent",
+    "total": 12605,
+    "male": 6400,
+    "female": 6205
+  },
+  {
+    "province_key": "yozgat",
+    "district_key": "cayiralan",
+    "district_name": "Çayıralan",
+    "total": 11777,
+    "male": 5879,
+    "female": 5898
+  },
+  {
+    "province_key": "yozgat",
+    "district_key": "kadisehri",
+    "district_name": "Kadışehri",
+    "total": 9854,
+    "male": 4933,
+    "female": 4921
+  },
+  {
+    "province_key": "yozgat",
+    "district_key": "aydincik",
+    "district_name": "Aydıncık",
+    "total": 9317,
+    "male": 4702,
+    "female": 4615
+  },
+  {
+    "province_key": "yozgat",
+    "district_key": "yenifakili",
+    "district_name": "Yenifakılı",
+    "total": 5008,
+    "male": 2543,
+    "female": 2465
+  },
+  {
+    "province_key": "yozgat",
+    "district_key": "candir",
+    "district_name": "Çandır",
+    "total": 4360,
+    "male": 2154,
+    "female": 2206
+  },
+  {
+    "province_key": "zonguldak",
+    "district_key": "eregli",
+    "district_name": "Ereğli",
+    "total": 173884,
+    "male": 86573,
+    "female": 87311
+  },
+  {
+    "province_key": "zonguldak",
+    "district_key": "merkez",
+    "district_name": "Merkez",
+    "total": 115279,
+    "male": 56464,
+    "female": 58815
+  },
+  {
+    "province_key": "zonguldak",
+    "district_key": "caycuma",
+    "district_name": "Çaycuma",
+    "total": 91796,
+    "male": 45691,
+    "female": 46105
+  },
+  {
+    "province_key": "zonguldak",
+    "district_key": "devrek",
+    "district_name": "Devrek",
+    "total": 56900,
+    "male": 28569,
+    "female": 28331
+  },
+  {
+    "province_key": "zonguldak",
+    "district_key": "kozlu",
+    "district_name": "Kozlu",
+    "total": 50616,
+    "male": 24360,
+    "female": 26256
+  },
+  {
+    "province_key": "zonguldak",
+    "district_key": "alapli",
+    "district_name": "Alaplı",
+    "total": 43217,
+    "male": 21672,
+    "female": 21545
+  },
+  {
+    "province_key": "zonguldak",
+    "district_key": "kilimli",
+    "district_name": "Kilimli",
+    "total": 32441,
+    "male": 16321,
+    "female": 16120
+  },
+  {
+    "province_key": "zonguldak",
+    "district_key": "gokcebey",
+    "district_name": "Gökçebey",
+    "total": 21070,
+    "male": 10596,
+    "female": 10474
+  }
+]

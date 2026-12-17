@@ -1,0 +1,45 @@
+{
+  "status": "dry_run",
+  "mode": "dry_run",
+  "started_at": "2026-12-07T20:57:14.639137+03:00",
+  "finished_at": "2026-12-07T20:57:14.641606+03:00",
+  "duration_sec": 0.0,
+  "steps": [
+    {
+      "key": "osm_download",
+      "name": "Türkiye OSM PBF İndirme",
+      "script": "fetch_turkey_osm_pbf.py",
+      "status": "dry_run_ok",
+      "duration_sec": 0.001,
+      "returncode": 0,
+      "error_tail": ""
+    },
+    {
+      "key": "pois_db",
+      "name": "Mekan (POI) R-Tree Veritabanı Derleme",
+      "script": "build_turkey_pois_db.py",
+      "status": "dry_run_ok",
+      "duration_sec": 0.001,
+      "returncode": 0,
+      "error_tail": ""
+    },
+    {
+      "key": "scales",
+      "name": "3 Kademeli Ölçek & Dolmuş Kalibrasyonu",
+      "script": "analyze_turkey_scales.py",
+      "status": "dry_run_ok",
+      "duration_sec": 0.001,
+      "returncode": 0,
+      "error_tail": ""
+    },
+    {
+      "key": "demographics",
+      "name": "TÜİK & HGM Demografi Veritabanı Derleme",
+      "script": "build_turkey_demographics_db.py",
+      "status": "dry_run_ok",
+      "duration_sec": 0.0,
+      "returncode": 0,
+      "error_tail": ""
+    }
+  ]
+}
